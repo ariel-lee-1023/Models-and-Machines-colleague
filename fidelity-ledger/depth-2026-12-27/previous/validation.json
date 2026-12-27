@@ -1,0 +1,234 @@
+{
+  "errors": [],
+  "warnings": [],
+  "facts": {
+    "skill_root": ".",
+    "discovery_entry": ".agents/skills/models-and-machines-colleague",
+    "layout": "published-repo",
+    "license": {
+      "spdx_id": "MIT",
+      "standard_text": true,
+      "copyright_notices": [
+        "Copyright (c) 2026 Ariel Lee"
+      ]
+    },
+    "master_body_tokens": 4370,
+    "master_budget": 5575,
+    "master_capabilities": 8,
+    "master_guideline": 4500,
+    "budget_kind": "advisory",
+    "references": {
+      "reference-agre-computation-and-human-experience.md": {
+        "tokens": 2062,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 14,
+        "budget": 8912
+      },
+      "reference-agre-rosenschein-interaction-agency.md": {
+        "tokens": 3325,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 22,
+        "budget": 10336
+      },
+      "reference-arthur-increasing-returns.md": {
+        "tokens": 5057,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 10,
+        "budget": 8043
+      },
+      "reference-arthur-nature-of-technology.md": {
+        "tokens": 4096,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 11,
+        "budget": 8275
+      },
+      "reference-bessis-mathematica.md": {
+        "tokens": 2815,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 19,
+        "budget": 9838
+      },
+      "reference-brooks-design-of-design.md": {
+        "tokens": 2277,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 28,
+        "budget": 11237
+      },
+      "reference-brooks-mythical-man-month.md": {
+        "tokens": 2050,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 15,
+        "budget": 9109
+      },
+      "reference-clark-natural-born-cyborgs.md": {
+        "tokens": 1745,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 8,
+        "budget": 7543
+      },
+      "reference-hadamard-mathematicians-mind.md": {
+        "tokens": 2711,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 9,
+        "budget": 7800
+      },
+      "reference-lee-coevolution.md": {
+        "tokens": 2176,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 14,
+        "budget": 8912
+      },
+      "reference-lee-plato-and-the-nerd.md": {
+        "tokens": 2249,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 12,
+        "budget": 8496
+      },
+      "reference-lee-seshia-embedded-systems.md": {
+        "tokens": 2582,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 17,
+        "budget": 9485
+      },
+      "reference-mackenzie-mechanizing-proof.md": {
+        "tokens": 1993,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 9,
+        "budget": 7800
+      },
+      "reference-meadows-randers-limits-to-growth.md": {
+        "tokens": 3354,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 8,
+        "budget": 7543
+      },
+      "reference-meadows-thinking-in-systems.md": {
+        "tokens": 3077,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 7,
+        "budget": 7269
+      },
+      "reference-simon-sciences-of-artificial.md": {
+        "tokens": 2056,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 8,
+        "budget": 7543
+      },
+      "reference-smith-reckoning-and-judgment.md": {
+        "tokens": 1862,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 13,
+        "budget": 8708
+      },
+      "reference-suchman-human-machine-reconfigurations.md": {
+        "tokens": 1785,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 15,
+        "budget": 9109
+      },
+      "reference-weizenbaum-computer-power-human-reason.md": {
+        "tokens": 2077,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 10,
+        "budget": 8043
+      },
+      "reference-wiener-human-use-human-beings.md": {
+        "tokens": 1668,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 11,
+        "budget": 8275
+      },
+      "reference-winograd-flores-computers-and-cognition.md": {
+        "tokens": 1978,
+        "guideline": 14000,
+        "cap": 14000,
+        "budget_kind": "advisory",
+        "depth": "study",
+        "type": "text",
+        "sections": 12,
+        "budget": 8496
+      }
+    },
+    "books": 21
+  }
+}

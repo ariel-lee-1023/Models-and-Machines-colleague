@@ -106,3 +106,7 @@ Nature emitted roughly four times its planning budget; broad reading ended after
 ## Source review · 27 December 2026
 
 The [review of all 21 references](source-review-2026-12-27.md) records the editions, source checks, corrections, direct-statement findings and body allocations for this revision. Its [reading intervals](review-2026-12-27/reading-ledger.json) belong to this pass alone. The earlier inventories and assessment records remain historical.
+
+## Second review of source coverage · 27 December 2026
+
+The [chapter map and evidence](depth-review-2026-12-27.md) supersede the preceding revision for the current references. The [reading intervals](depth-2026-12-27/reading-ledger.json) have their own source coordinates. The [current allocation](depth-allocation-2026-12-27.md) and [checks](depth-2026-12-27/verification-record.json) refer to the revised files. Earlier evidence and evaluations remain historical.

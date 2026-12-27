@@ -19,7 +19,7 @@
     "budget_kind": "advisory",
     "references": {
       "reference-agre-computation-and-human-experience.md": {
-        "tokens": 2062,
+        "tokens": 3960,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -29,7 +29,7 @@
         "budget": 8912
       },
       "reference-agre-rosenschein-interaction-agency.md": {
-        "tokens": 3325,
+        "tokens": 5639,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -39,7 +39,7 @@
         "budget": 10336
       },
       "reference-arthur-increasing-returns.md": {
-        "tokens": 5057,
+        "tokens": 8051,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -49,7 +49,7 @@
         "budget": 8043
       },
       "reference-arthur-nature-of-technology.md": {
-        "tokens": 4096,
+        "tokens": 7793,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -59,17 +59,17 @@
         "budget": 8275
       },
       "reference-bessis-mathematica.md": {
-        "tokens": 2815,
+        "tokens": 6096,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
         "depth": "study",
         "type": "text",
-        "sections": 19,
-        "budget": 9838
+        "sections": 20,
+        "budget": 10008
       },
       "reference-brooks-design-of-design.md": {
-        "tokens": 2277,
+        "tokens": 4803,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -79,7 +79,7 @@
         "budget": 11237
       },
       "reference-brooks-mythical-man-month.md": {
-        "tokens": 2050,
+        "tokens": 4817,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -89,7 +89,7 @@
         "budget": 9109
       },
       "reference-clark-natural-born-cyborgs.md": {
-        "tokens": 1745,
+        "tokens": 3849,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -99,7 +99,7 @@
         "budget": 7543
       },
       "reference-hadamard-mathematicians-mind.md": {
-        "tokens": 2711,
+        "tokens": 6067,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -109,7 +109,7 @@
         "budget": 7800
       },
       "reference-lee-coevolution.md": {
-        "tokens": 2176,
+        "tokens": 4407,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -119,7 +119,7 @@
         "budget": 8912
       },
       "reference-lee-plato-and-the-nerd.md": {
-        "tokens": 2249,
+        "tokens": 4479,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -129,7 +129,7 @@
         "budget": 8496
       },
       "reference-lee-seshia-embedded-systems.md": {
-        "tokens": 2582,
+        "tokens": 5812,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -139,7 +139,7 @@
         "budget": 9485
       },
       "reference-mackenzie-mechanizing-proof.md": {
-        "tokens": 1993,
+        "tokens": 4065,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -149,7 +149,7 @@
         "budget": 7800
       },
       "reference-meadows-randers-limits-to-growth.md": {
-        "tokens": 3354,
+        "tokens": 6818,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -159,7 +159,7 @@
         "budget": 7543
       },
       "reference-meadows-thinking-in-systems.md": {
-        "tokens": 3077,
+        "tokens": 5815,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -169,7 +169,7 @@
         "budget": 7269
       },
       "reference-simon-sciences-of-artificial.md": {
-        "tokens": 2056,
+        "tokens": 5182,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -179,7 +179,7 @@
         "budget": 7543
       },
       "reference-smith-reckoning-and-judgment.md": {
-        "tokens": 1862,
+        "tokens": 4459,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -189,7 +189,7 @@
         "budget": 8708
       },
       "reference-suchman-human-machine-reconfigurations.md": {
-        "tokens": 1785,
+        "tokens": 3818,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -199,7 +199,7 @@
         "budget": 9109
       },
       "reference-weizenbaum-computer-power-human-reason.md": {
-        "tokens": 2077,
+        "tokens": 4018,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -209,7 +209,7 @@
         "budget": 8043
       },
       "reference-wiener-human-use-human-beings.md": {
-        "tokens": 1668,
+        "tokens": 4092,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -219,7 +219,7 @@
         "budget": 8275
       },
       "reference-winograd-flores-computers-and-cognition.md": {
-        "tokens": 1978,
+        "tokens": 5156,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",

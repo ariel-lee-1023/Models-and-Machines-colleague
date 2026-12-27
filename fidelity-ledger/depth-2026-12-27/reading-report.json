@@ -1,0 +1,170 @@
+{
+  "S01": {
+    "unique_lines": 1145,
+    "repeated_lines": 0,
+    "input_tokens": 14297,
+    "unresolved": [],
+    "coverage_fraction": 0.06980855993171564,
+    "budget_alert": false
+  },
+  "S02": {
+    "unique_lines": 1458,
+    "repeated_lines": 0,
+    "input_tokens": 20004,
+    "unresolved": [],
+    "coverage_fraction": 0.03997916038279086,
+    "budget_alert": false
+  },
+  "S03": {
+    "unique_lines": 1147,
+    "repeated_lines": 0,
+    "input_tokens": 15339,
+    "unresolved": [],
+    "coverage_fraction": 0.18235294117647058,
+    "budget_alert": false
+  },
+  "S04": {
+    "unique_lines": 1067,
+    "repeated_lines": 0,
+    "input_tokens": 13946,
+    "unresolved": [],
+    "coverage_fraction": 0.08140688181887541,
+    "budget_alert": false
+  },
+  "S05": {
+    "unique_lines": 1956,
+    "repeated_lines": 0,
+    "input_tokens": 22941,
+    "unresolved": [],
+    "coverage_fraction": 0.09576968272620447,
+    "budget_alert": false
+  },
+  "S06": {
+    "unique_lines": 1075,
+    "repeated_lines": 0,
+    "input_tokens": 16863,
+    "unresolved": [],
+    "coverage_fraction": 0.06361323155216285,
+    "budget_alert": false
+  },
+  "S07": {
+    "unique_lines": 926,
+    "repeated_lines": 0,
+    "input_tokens": 14330,
+    "unresolved": [],
+    "coverage_fraction": 0.11027748005239967,
+    "budget_alert": false
+  },
+  "S08": {
+    "unique_lines": 1088,
+    "repeated_lines": 0,
+    "input_tokens": 18232,
+    "unresolved": [],
+    "coverage_fraction": 0.09820380900803322,
+    "budget_alert": false
+  },
+  "S09": {
+    "unique_lines": 944,
+    "repeated_lines": 0,
+    "input_tokens": 17989,
+    "unresolved": [],
+    "coverage_fraction": 0.09040413713847922,
+    "budget_alert": false
+  },
+  "S10": {
+    "unique_lines": 2002,
+    "repeated_lines": 0,
+    "input_tokens": 24191,
+    "unresolved": [],
+    "coverage_fraction": 0.1399510660608179,
+    "budget_alert": false
+  },
+  "S11": {
+    "unique_lines": 1411,
+    "repeated_lines": 0,
+    "input_tokens": 24673,
+    "unresolved": [],
+    "coverage_fraction": 0.2437381240283296,
+    "budget_alert": false
+  },
+  "S12": {
+    "unique_lines": 2996,
+    "repeated_lines": 0,
+    "input_tokens": 25119,
+    "unresolved": [],
+    "coverage_fraction": 0.3661696406746517,
+    "budget_alert": false
+  },
+  "S13": {
+    "unique_lines": 2420,
+    "repeated_lines": 0,
+    "input_tokens": 30606,
+    "unresolved": [],
+    "coverage_fraction": 0.4604261796042618,
+    "budget_alert": false
+  },
+  "S14": {
+    "unique_lines": 1914,
+    "repeated_lines": 0,
+    "input_tokens": 29602,
+    "unresolved": [],
+    "coverage_fraction": 0.21172566371681417,
+    "budget_alert": false
+  },
+  "S15": {
+    "unique_lines": 112,
+    "repeated_lines": 0,
+    "input_tokens": 33592,
+    "unresolved": [],
+    "coverage_fraction": 0.040273282991729595,
+    "budget_alert": false
+  },
+  "S16": {
+    "unique_lines": 2482,
+    "repeated_lines": 323,
+    "input_tokens": 31073,
+    "unresolved": [],
+    "coverage_fraction": 0.30286760219646125,
+    "budget_alert": true
+  },
+  "S17": {
+    "unique_lines": 2450,
+    "repeated_lines": 0,
+    "input_tokens": 33718,
+    "unresolved": [],
+    "coverage_fraction": 0.18792667024622228,
+    "budget_alert": true
+  },
+  "S18": {
+    "unique_lines": 2548,
+    "repeated_lines": 0,
+    "input_tokens": 42143,
+    "unresolved": [],
+    "coverage_fraction": 0.3018242122719735,
+    "budget_alert": true
+  },
+  "S19": {
+    "unique_lines": 2787,
+    "repeated_lines": 0,
+    "input_tokens": 35399,
+    "unresolved": [],
+    "coverage_fraction": 0.5241677637765657,
+    "budget_alert": true
+  },
+  "S20": {
+    "unique_lines": 2770,
+    "repeated_lines": 0,
+    "input_tokens": 42609,
+    "unresolved": [],
+    "coverage_fraction": 0.3324930980674589,
+    "budget_alert": true
+  },
+  "S21": {
+    "unique_lines": 4241,
+    "repeated_lines": 21,
+    "input_tokens": 46863,
+    "unresolved": [],
+    "coverage_fraction": 0.4646652788429933,
+    "budget_alert": true
+  }
+}

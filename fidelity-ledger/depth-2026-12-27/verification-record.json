@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-27",
+  "revision": "Second review of source coverage and depth",
+  "profile": "published-repo",
+  "source_count": 21,
+  "revised_references": 21,
+  "editions": "English witnesses for all 21 sources, including the Kevin Frey translation. Checked all supplied Markdown digests and twenty PDF digests against the corresponding source records. S03 uses OCR and S15 the supplied Markdown. Twenty numbered chapters precede the Epilogue in S18. The earlier manifest retains the earlier count of nineteen.",
+  "core_review": "The core and all three README diagrams are unchanged. New mechanisms serve the same tasks. In ordinary use the core still draws on the relevant references and gives one judgment. Source questions can identify the passage, speaker and any reconstruction. Diagram source compared directly. No rendered assessment.",
+  "editorial_checks": [
+    {
+      "question": "Could a display timed to a user’s question establish that the copier heard it?",
+      "result": "S04 uses the record available to the system to test whether the observed timing could have been contingent on the question. Its account of sequence VII preserves the appearance of success."
+    },
+    {
+      "question": "Does holding the reset state throughout an assertion satisfy the example when reset never ends?",
+      "result": "S05 gives the temporal formula, next-step timing and strong-until requirement. The formula also requires release."
+    },
+    {
+      "question": "Which kind of support is available for the 17.27°C calculation?",
+      "result": "S16 distinguishes a reconstruction using bounded proportional heat and ordinary loss from the prose description of switching."
+    },
+    {
+      "question": "Can the circuit experiment by itself show how new needs arise?",
+      "result": "S20 identifies the fixed list of needs in the experiment. The wider account includes a process that changes the list."
+    },
+    {
+      "question": "Does a near monopoly imply an absorbing state?",
+      "result": "S21 distinguishes finite-time exclusion, a limiting share of one and a share arbitrarily close to one. The bounded private sample and the full public record give different results."
+    }
+  ],
+  "measurement": "The published validator estimates source type from file formatting. For source comparisons, the supplied edition and the corresponding reference header identify four technical works. Reading outlays compare against the source-based conventional chapter estimate. Source ranges and editorial dispositions are in the depth review.",
+  "review_limits": "Selective first-hand reading of the supplied texts, manual distinction checks and mechanical verification only. No acceptance cases opened, graded or changed. A clean layout and populated tags do not establish source completeness, empirical accuracy or behavioral performance.",
+  "validation": {
+    "published_layout_errors": 0,
+    "published_layout_warnings": 0,
+    "body_tokens": 4370,
+    "core_scan_findings": 0,
+    "reference_scan_findings": 0,
+    "reading_sources": 21,
+    "reading_alerts": [
+      "S16",
+      "S17",
+      "S18",
+      "S19",
+      "S20",
+      "S21"
+    ],
+    "reading_alert_explanations": {
+      "S16": "The appendix and chapter 2 use different descriptions of the thermostat and dealer. Reconciling the rules required comparing the equation, parameters, captions and discussion, including targeted repeat checks.",
+      "S17": "Comparing the unconstrained run, ten further scenarios, historical examples and index definitions required checking the feedback variables and reported values in separate passages.",
+      "S18": "The twentieth numbered chapter and the endnotes add evidence about practice and the limits of the knot argument. The book’s examples build on earlier operations that had to be checked separately.",
+      "S19": "The introduction, original argument, appended letter, questionnaire and later preface have different speakers. The extra checks concern contrary testimony and the scope of examples of proof.",
+      "S20": "The generation account depends on examples spread across the book, including the assumed repertoire, the experiment’s fixed list, its stopping conditions and later qualifications about needs.",
+      "S21": "The collected papers use different assumptions. Additional checks addressed theorem premises, the calibration, the pricing exception and exponents lost during extraction on printed page 148."
+    },
+    "reading_totals": {
+      "unique_lines": 38939,
+      "repeated_lines": 344,
+      "input_tokens": 553529,
+      "events": 1651,
+      "groups": 123,
+      "q": 9
+    },
+    "reading_interval_and_token_recheck": "Passed for every recorded selection. No unresolved repeat question in the audit.",
+    "installed_host_check": "The unchanged core and revised references copied into a directory named for the lowercase installation slug pass all three host lenses.",
+    "section_links": 7,
+    "runtime": {
+      "passed": true,
+      "tagged_units": 1074,
+      "routes": 21,
+      "discovery_alias": ".agents/skills/models-and-machines-colleague -> ../..",
+      "relative_links": "passed"
+    }
+  },
+  "runtime_sha256": {
+    "SKILL.md": "4b2dec10337278131cd9cabbb213eb192deeb8f3d2331e5df4d72a11df4dde88",
+    "references/reference-agre-computation-and-human-experience.md": "52c0911da76bf68ce12e510cce2f430e972edf57dd7234824e1f993a25b655e5",
+    "references/reference-agre-rosenschein-interaction-agency.md": "3565a8e6bada5ce47287ac038635dae4f55daff091b5f8b0239606fd573f0ae5",
+    "references/reference-arthur-increasing-returns.md": "80277b5264f9e59e1db78d486efe62a36e41fd66825c49dfe2f6b4774dd953f3",
+    "references/reference-arthur-nature-of-technology.md": "cea34c3737eddf8cb99891e3ecefe9df48a74bd4e3737427084dd946707ea5ba",
+    "references/reference-bessis-mathematica.md": "c6ee29f08d2268deaeda2533d5eb25bc818d487dd2c529e1f9aff2cb4154bcf4",
+    "references/reference-brooks-design-of-design.md": "ee39fdc40e753480cb37bedf45e3ca15bc8203ee754d6721757529de64d9d029",
+    "references/reference-brooks-mythical-man-month.md": "3b4a7e3be685b5cf037bb7682c6a9158d6a6ae512067688a845c0f422effaf16",
+    "references/reference-clark-natural-born-cyborgs.md": "59f7c946cb4c967392ec4191420eb1ba60cdcecad8b8a5bc43441c5369e67835",
+    "references/reference-hadamard-mathematicians-mind.md": "0161f1c20f0422b144fb23905c8a8e0112444fe02c7f36647970bfd4e6a8d488",
+    "references/reference-lee-coevolution.md": "df3d50f2fd0357d621613781939f452cfcbdb7a414f144e1dcf8ffbe184ec152",
+    "references/reference-lee-plato-and-the-nerd.md": "f67e9215ebf6afd702a24f88a65daf7aa7f2b67100f7da4bb922eaeb4f23415c",
+    "references/reference-lee-seshia-embedded-systems.md": "86992b930c2af0865613f16b7688dd9a512d36c818921bfc05c855ee1424b52b",
+    "references/reference-mackenzie-mechanizing-proof.md": "ee756ae0994c404564a40a73b2dcfeb20cfa268ec8805afc829cbff084cda135",
+    "references/reference-meadows-randers-limits-to-growth.md": "6e985712dfc834acdd93e9c1389bcc58ad2d51ac153d6a5eb17695905b686a92",
+    "references/reference-meadows-thinking-in-systems.md": "86953c519f3cfa45fa0179059929275cf7159f276cc9c25e8e763884dbfc1f13",
+    "references/reference-simon-sciences-of-artificial.md": "13850e1b9e33739c488e2544d3aaec73edce797d18826a41b06d5e34f96723bf",
+    "references/reference-smith-reckoning-and-judgment.md": "31ffbff5d388336b966eb399506b4cf46e53c1c7daf19eae2add03f4064d6675",
+    "references/reference-suchman-human-machine-reconfigurations.md": "3bcaaf0cda8e29fb028921267306cb7ac6e3912344a62ea8dbed6692de3d84e0",
+    "references/reference-weizenbaum-computer-power-human-reason.md": "db9ce307814584825d12f6f14436ff1606fe79656fc4a59ea73e1661c856dfd6",
+    "references/reference-wiener-human-use-human-beings.md": "31bc6d81e8cfb8080aaa26323ad94ef2113003277a8ea99b4b95a7150cc401cd",
+    "references/reference-winograd-flores-computers-and-cognition.md": "ff0b1ca2c8d9aaa97c6b7250050fd9df67fc9489243df49ddbed12bf18445bc2"
+  },
+  "tool_sha256": {
+    "validate_library.py": "a04303addb84d98491b9e09f10b69560de1160d8a9174054ad74ca8d24e4a022",
+    "validate_skill.py": "b6b462e24841f9df695656e7ed50d742ca01eb4d83ac56ee5c30010bb3388a46",
+    "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f",
+    "reading_audit.py": "4ab101e3e1b52faf1ca0171c50fcedcad7a9ce64db8b33e9bba24e7ddff17b83"
+  },
+  "history": "previous/ retains the superseded layout, scan and tag reports. The initial and first-review records belong to the versions they describe."
+}

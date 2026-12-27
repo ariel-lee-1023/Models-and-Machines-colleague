@@ -214,11 +214,11 @@ Together they support **composition → invention → competition → reinforcem
 
 ## Coverage and validation
 
-### Review of 27 December 2026
+### Second review of 27 December 2026
 
-The [source review](fidelity-ledger/source-review-2026-12-27.md) traces the changes in all 21 references to specific passages. The [allocation comparison](fidelity-ledger/allocation-2026-12-27.md) gives the reasoning behind each file’s length and separates the cost of loading it from the size of its explanatory body.
+The [chapter and source review](fidelity-ledger/depth-review-2026-12-27.md) maps all 21 works to the reasoning they contribute. It records the gaps found, the passages checked, the reasons for compressing other material and one question per work that turns on the recovered distinction. The [current allocation comparison](fidelity-ledger/depth-allocation-2026-12-27.md) gives the revised sizes. The [first review](fidelity-ledger/source-review-2026-12-27.md) and its [allocation record](fidelity-ledger/allocation-2026-12-27.md) describe earlier versions.
 
-A small change to a case can change what it proves. With three equal masses, resolving simultaneous impacts in either order gives the same final motion. Double the center mass and the two orders lead to different outcomes. The [revised collision example](references/reference-lee-plato-and-the-nerd.md) follows both limits and asks what changes when contact takes time. The [staffing example](references/reference-brooks-mythical-man-month.md) likewise separates a single bad estimate from a project-wide error before accounting for the cost of training new people.
+I can now follow the [copier transcript](references/reference-suchman-human-machine-reconfigurations.md) across four columns to distinguish a timely display from a response to a question the machine could detect. In the [thermostat example](references/reference-meadows-thinking-in-systems.md), the printed rule for heat input matters. At a setting of 18°C with 10°C outside, the rule can balance the modeled loss at about 17.27°C. Describing a switch cycle would require a different argument. The [adoption study](references/reference-arthur-increasing-returns.md) asks how a product can win almost all purchases while still leaving open a chance for the rival on every sale.
 
 The [published-layout check](fidelity-ledger/validation.json) covers packaging, routes and size estimates. The [runtime audit](fidelity-ledger/runtime-audit.json) checks the references, tags, relative links and discovery alias. The [core scan](fidelity-ledger/scan-core.json) and [reference scan](fidelity-ledger/scan-references.json) inspect those two inputs separately. Run the local audit from the repository root with the following command.
 
@@ -226,16 +226,16 @@ The [published-layout check](fidelity-ledger/validation.json) covers packaging, 
 python3 fidelity-ledger/check_runtime.py
 ```
 
-The [reading report](fidelity-ledger/review-2026-12-27/reading-report.json) measures the selected input. The [review record](fidelity-ledger/review-2026-12-27/verification-record.json) distinguishes source evidence, engineering applications and structural checks. The [coverage audit](fidelity-ledger/coverage-audit.md) links this pass to the earlier work. The [earlier editorial evaluation](fidelity-ledger/evaluation.md) records development observations. This revision has no new behavioral scores or controlled comparison. Structural checks and instruction scans cannot establish the quality of a future answer.
+The [reading report](fidelity-ledger/depth-2026-12-27/reading-report.json) measures the selected input. The [review record](fidelity-ledger/depth-2026-12-27/verification-record.json) distinguishes source evidence, engineering applications and structural checks. The [coverage audit](fidelity-ledger/coverage-audit.md) links this pass to the earlier work. The [earlier editorial evaluation](fidelity-ledger/evaluation.md) records development observations. This revision has no new behavioral scores or controlled comparison. Structural checks and instruction scans cannot establish the quality of a future answer.
 
 ## Limits
 
 ### Editions and evidence
 
-The [manifest](fidelity-ledger/source-manifest.json) identifies the 21 supplied English Markdown sources. Earlier extraction decisions remain in the [source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md). The December review checked selected passages and worked examples. It did not repeat a full reading of every chapter.
+The [manifest](fidelity-ledger/source-manifest.json) identifies the 21 supplied English Markdown sources. Earlier extraction decisions remain in the [source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md). The second December review mapped the structure of each work and returned to selected original passages. It did not read every chapter in full. The manifest preserves the original inventory. The current Bessis reference counts all twenty numbered chapters, including *A Mathematical Awakening*.
 
-- Weizenbaum’s Markdown contains page markers only. Selected pages of the matching PDF were read through fresh OCR. Individual readings can still be wrong.
-- The interaction anthology used cleaner PDF text during the earlier extraction. This review used the matching PDFs for fragmented passages in Brooks’s 1975 *The Mythical Man-Month* and Arthur’s *Increasing Returns*. The former predates the anniversary essays. The latter still has damaged mathematical notation, so the reference preserves readable conditions and leaves full proofs to the book.
+- Nineteen books were checked in text extracted from their matching PDFs. Broken tables, images and mathematical notation still limit some readings, especially in Brooks’s original 1975 *The Mythical Man-Month* and Arthur’s *Increasing Returns*. The anniversary essays fall outside the Brooks edition.
+- Weizenbaum’s Markdown contains page markers only. Selected pages of the matching PDF were read through English OCR. Individual readings can still be wrong. Winograd and Flores were checked in the supplied Markdown.
 - *Limits to Growth* carries a 2004 copyright. The supplied Earthscan UK edition was published in 2005 and reprinted in 2006. Its World3 dates belong to conditional scenarios. The supplied Addison-Wesley printing of Winograd and Flores has no confirmed publication year.
 - The August 2025 digital edition of Wiener’s revised text includes a later foreword by Brian Christian. Bessis is read in Kevin Frey’s 2024 English translation. Hadamard’s 1945 text and the later preface in the 1996 paperback have separate attribution.
 

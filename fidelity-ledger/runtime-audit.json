@@ -4,237 +4,237 @@
   "source_count": 21,
   "reference_count": 21,
   "core_sha256": "4b2dec10337278131cd9cabbb213eb192deeb8f3d2331e5df4d72a11df4dde88",
-  "total_tagged_reference_units": 610,
+  "total_tagged_reference_units": 1074,
   "references": {
     "references/reference-agre-computation-and-human-experience.md": {
-      "sha256": "6d653143c21d13d0df38abafbca2bd6769c31a5fda09857c48b053199ddf7299",
-      "tagged_units": 23,
+      "sha256": "52c0911da76bf68ce12e510cce2f430e972edf57dd7234824e1f993a25b655e5",
+      "tagged_units": 36,
       "tag_counts": {
-        "M1": 21,
-        "M2": 1,
-        "M3": 19,
-        "M4": 11,
-        "M5": 0
+        "M1": 29,
+        "M2": 4,
+        "M3": 31,
+        "M4": 16,
+        "M5": 1
       }
     },
     "references/reference-agre-rosenschein-interaction-agency.md": {
-      "sha256": "4f9b6e6433208650ef91ff38fcf56303faddbad0564c326e861b5aaeeaa61264",
-      "tagged_units": 31,
+      "sha256": "3565a8e6bada5ce47287ac038635dae4f55daff091b5f8b0239606fd573f0ae5",
+      "tagged_units": 48,
       "tag_counts": {
-        "M1": 29,
-        "M2": 6,
-        "M3": 28,
-        "M4": 19,
-        "M5": 0
+        "M1": 39,
+        "M2": 8,
+        "M3": 45,
+        "M4": 30,
+        "M5": 1
       }
     },
     "references/reference-arthur-increasing-returns.md": {
-      "sha256": "5c187380f2ed7d2f9dbf1c9081a58ba05d0511c58d9ffc00c2f206d0c24fceb2",
-      "tagged_units": 49,
+      "sha256": "80277b5264f9e59e1db78d486efe62a36e41fd66825c49dfe2f6b4774dd953f3",
+      "tagged_units": 69,
       "tag_counts": {
-        "M1": 48,
-        "M2": 1,
-        "M3": 47,
-        "M4": 19,
-        "M5": 0
+        "M1": 68,
+        "M2": 2,
+        "M3": 67,
+        "M4": 24,
+        "M5": 1
       }
     },
     "references/reference-arthur-nature-of-technology.md": {
-      "sha256": "74c3c4a172ed34cb92db63f445272ba290d1159eadd4927450ca8b501e528d90",
-      "tagged_units": 43,
+      "sha256": "cea34c3737eddf8cb99891e3ecefe9df48a74bd4e3737427084dd946707ea5ba",
+      "tagged_units": 76,
       "tag_counts": {
-        "M1": 33,
+        "M1": 58,
         "M2": 0,
-        "M3": 43,
-        "M4": 30,
+        "M3": 74,
+        "M4": 52,
         "M5": 0
       }
     },
     "references/reference-bessis-mathematica.md": {
-      "sha256": "ff1196b7699d5e24ab3a72d1aaa4d3e445f86e688e4d8b2b98f963cef1737844",
-      "tagged_units": 36,
+      "sha256": "c6ee29f08d2268deaeda2533d5eb25bc818d487dd2c529e1f9aff2cb4154bcf4",
+      "tagged_units": 63,
       "tag_counts": {
-        "M1": 33,
+        "M1": 60,
         "M2": 0,
-        "M3": 33,
-        "M4": 0,
-        "M5": 0
+        "M3": 58,
+        "M4": 1,
+        "M5": 1
       }
     },
     "references/reference-brooks-design-of-design.md": {
-      "sha256": "22cccef925e51bc8987b8842a4bd2afecb3f137a7666fc6b07bd0d79ad5da207",
-      "tagged_units": 29,
+      "sha256": "ee39fdc40e753480cb37bedf45e3ca15bc8203ee754d6721757529de64d9d029",
+      "tagged_units": 52,
       "tag_counts": {
-        "M1": 25,
+        "M1": 45,
         "M2": 0,
-        "M3": 28,
-        "M4": 9,
-        "M5": 0
-      }
-    },
-    "references/reference-brooks-mythical-man-month.md": {
-      "sha256": "fa3cfb4198419f36e8e61d3c36ec697116a35161178733681377dc1035bcde6d",
-      "tagged_units": 26,
-      "tag_counts": {
-        "M1": 19,
-        "M2": 0,
-        "M3": 22,
-        "M4": 14,
-        "M5": 0
-      }
-    },
-    "references/reference-clark-natural-born-cyborgs.md": {
-      "sha256": "f2e1a34933951bd83547c139be23fd136dd883b5b2e416fe055f882767b52c9d",
-      "tagged_units": 22,
-      "tag_counts": {
-        "M1": 17,
-        "M2": 0,
-        "M3": 15,
-        "M4": 15,
-        "M5": 0
-      }
-    },
-    "references/reference-hadamard-mathematicians-mind.md": {
-      "sha256": "6fcf479adcaeadd2925152d997ff928979019411565c5f1fd42e5fc2ab948aa7",
-      "tagged_units": 34,
-      "tag_counts": {
-        "M1": 33,
-        "M2": 0,
-        "M3": 20,
-        "M4": 0,
-        "M5": 0
-      }
-    },
-    "references/reference-lee-coevolution.md": {
-      "sha256": "ff7c42b5a9693d7d795f88d83dacf34f0535417cc4337ad94545f616d94cb7e3",
-      "tagged_units": 27,
-      "tag_counts": {
-        "M1": 25,
-        "M2": 5,
-        "M3": 17,
-        "M4": 10,
-        "M5": 3
-      }
-    },
-    "references/reference-lee-plato-and-the-nerd.md": {
-      "sha256": "c1ca86209f1cc6a8b430cebf8290ab0a9d703f9c43446f76abf2b38e6f1dd997",
-      "tagged_units": 25,
-      "tag_counts": {
-        "M1": 15,
-        "M2": 10,
-        "M3": 11,
-        "M4": 7,
-        "M5": 12
-      }
-    },
-    "references/reference-lee-seshia-embedded-systems.md": {
-      "sha256": "ed0525f09c8b651caf6c58752987093a80b1829ad9d5dd41b90176390bb8c9b9",
-      "tagged_units": 27,
-      "tag_counts": {
-        "M1": 19,
-        "M2": 8,
-        "M3": 14,
-        "M4": 15,
-        "M5": 7
-      }
-    },
-    "references/reference-mackenzie-mechanizing-proof.md": {
-      "sha256": "111094866ae67d88d10f11d90f0ba9f5489057327d591294c5bf5f35a5918a00",
-      "tagged_units": 23,
-      "tag_counts": {
-        "M1": 18,
-        "M2": 1,
-        "M3": 22,
-        "M4": 6,
-        "M5": 0
-      }
-    },
-    "references/reference-meadows-randers-limits-to-growth.md": {
-      "sha256": "97b876af97f70396c211457f7017a3a63c8f394a7a25d934c8f5c82c25efaafa",
-      "tagged_units": 37,
-      "tag_counts": {
-        "M1": 33,
-        "M2": 0,
-        "M3": 32,
+        "M3": 50,
         "M4": 18,
         "M5": 0
       }
     },
-    "references/reference-meadows-thinking-in-systems.md": {
-      "sha256": "7382178f6f0a6304d38310f7c2ac8bc764f2bee3a21acff0ac635c04ab2c6546",
-      "tagged_units": 37,
+    "references/reference-brooks-mythical-man-month.md": {
+      "sha256": "3b4a7e3be685b5cf037bb7682c6a9158d6a6ae512067688a845c0f422effaf16",
+      "tagged_units": 51,
       "tag_counts": {
-        "M1": 26,
+        "M1": 39,
         "M2": 0,
-        "M3": 30,
-        "M4": 24,
+        "M3": 40,
+        "M4": 28,
         "M5": 0
       }
     },
-    "references/reference-simon-sciences-of-artificial.md": {
-      "sha256": "aa56659cd2dd456531d5aa3789cbbe93418b39f1d65161a48c75784d57a8373e",
-      "tagged_units": 26,
+    "references/reference-clark-natural-born-cyborgs.md": {
+      "sha256": "59f7c946cb4c967392ec4191420eb1ba60cdcecad8b8a5bc43441c5369e67835",
+      "tagged_units": 39,
       "tag_counts": {
-        "M1": 22,
+        "M1": 30,
+        "M2": 0,
+        "M3": 23,
+        "M4": 31,
+        "M5": 0
+      }
+    },
+    "references/reference-hadamard-mathematicians-mind.md": {
+      "sha256": "0161f1c20f0422b144fb23905c8a8e0112444fe02c7f36647970bfd4e6a8d488",
+      "tagged_units": 65,
+      "tag_counts": {
+        "M1": 64,
+        "M2": 0,
+        "M3": 43,
+        "M4": 1,
+        "M5": 0
+      }
+    },
+    "references/reference-lee-coevolution.md": {
+      "sha256": "df3d50f2fd0357d621613781939f452cfcbdb7a414f144e1dcf8ffbe184ec152",
+      "tagged_units": 43,
+      "tag_counts": {
+        "M1": 39,
+        "M2": 6,
+        "M3": 29,
+        "M4": 20,
+        "M5": 4
+      }
+    },
+    "references/reference-lee-plato-and-the-nerd.md": {
+      "sha256": "f67e9215ebf6afd702a24f88a65daf7aa7f2b67100f7da4bb922eaeb4f23415c",
+      "tagged_units": 42,
+      "tag_counts": {
+        "M1": 30,
+        "M2": 13,
+        "M3": 19,
+        "M4": 14,
+        "M5": 16
+      }
+    },
+    "references/reference-lee-seshia-embedded-systems.md": {
+      "sha256": "86992b930c2af0865613f16b7688dd9a512d36c818921bfc05c855ee1424b52b",
+      "tagged_units": 52,
+      "tag_counts": {
+        "M1": 31,
+        "M2": 18,
+        "M3": 30,
+        "M4": 29,
+        "M5": 11
+      }
+    },
+    "references/reference-mackenzie-mechanizing-proof.md": {
+      "sha256": "ee756ae0994c404564a40a73b2dcfeb20cfa268ec8805afc829cbff084cda135",
+      "tagged_units": 38,
+      "tag_counts": {
+        "M1": 30,
+        "M2": 2,
+        "M3": 35,
+        "M4": 11,
+        "M5": 0
+      }
+    },
+    "references/reference-meadows-randers-limits-to-growth.md": {
+      "sha256": "6e985712dfc834acdd93e9c1389bcc58ad2d51ac153d6a5eb17695905b686a92",
+      "tagged_units": 65,
+      "tag_counts": {
+        "M1": 59,
         "M2": 1,
-        "M3": 22,
-        "M4": 13,
+        "M3": 48,
+        "M4": 35,
+        "M5": 1
+      }
+    },
+    "references/reference-meadows-thinking-in-systems.md": {
+      "sha256": "86953c519f3cfa45fa0179059929275cf7159f276cc9c25e8e763884dbfc1f13",
+      "tagged_units": 61,
+      "tag_counts": {
+        "M1": 46,
+        "M2": 3,
+        "M3": 44,
+        "M4": 40,
+        "M5": 1
+      }
+    },
+    "references/reference-simon-sciences-of-artificial.md": {
+      "sha256": "13850e1b9e33739c488e2544d3aaec73edce797d18826a41b06d5e34f96723bf",
+      "tagged_units": 54,
+      "tag_counts": {
+        "M1": 48,
+        "M2": 2,
+        "M3": 44,
+        "M4": 27,
         "M5": 0
       }
     },
     "references/reference-smith-reckoning-and-judgment.md": {
-      "sha256": "1a0ca155ded5d4860eaeea72568674e59bbe1cd868cbcee440d0edd77cdd51cb",
-      "tagged_units": 23,
+      "sha256": "31ffbff5d388336b966eb399506b4cf46e53c1c7daf19eae2add03f4064d6675",
+      "tagged_units": 46,
       "tag_counts": {
-        "M1": 21,
+        "M1": 44,
         "M2": 0,
-        "M3": 17,
-        "M4": 0,
-        "M5": 0
+        "M3": 35,
+        "M4": 4,
+        "M5": 1
       }
     },
     "references/reference-suchman-human-machine-reconfigurations.md": {
-      "sha256": "e273ffc44ff1fd94de903fb69ff10fcec5e858e51a453ba2a0f1d71788ae54ea",
-      "tagged_units": 22,
+      "sha256": "3bcaaf0cda8e29fb028921267306cb7ac6e3912344a62ea8dbed6692de3d84e0",
+      "tagged_units": 40,
       "tag_counts": {
-        "M1": 19,
+        "M1": 34,
         "M2": 0,
-        "M3": 16,
-        "M4": 10,
+        "M3": 30,
+        "M4": 21,
         "M5": 0
       }
     },
     "references/reference-weizenbaum-computer-power-human-reason.md": {
-      "sha256": "03bb0fe38c8bd76ec0d39c331ec9b6b229844ea02fc2898eb5c3fbf95fc2df8d",
-      "tagged_units": 24,
+      "sha256": "db9ce307814584825d12f6f14436ff1606fe79656fc4a59ea73e1661c856dfd6",
+      "tagged_units": 38,
       "tag_counts": {
-        "M1": 20,
-        "M2": 2,
-        "M3": 22,
-        "M4": 0,
+        "M1": 33,
+        "M2": 3,
+        "M3": 35,
+        "M4": 2,
         "M5": 1
       }
     },
     "references/reference-wiener-human-use-human-beings.md": {
-      "sha256": "438e37e300e0da41e183b2713971ce491aea3f249e5c6111a3dbfe18286cca1c",
-      "tagged_units": 22,
+      "sha256": "31bc6d81e8cfb8080aaa26323ad94ef2113003277a8ea99b4b95a7150cc401cd",
+      "tagged_units": 43,
       "tag_counts": {
-        "M1": 17,
-        "M2": 1,
-        "M3": 15,
-        "M4": 12,
-        "M5": 0
+        "M1": 34,
+        "M2": 3,
+        "M3": 29,
+        "M4": 28,
+        "M5": 1
       }
     },
     "references/reference-winograd-flores-computers-and-cognition.md": {
-      "sha256": "e3e7f2379b7d42855004acc04406ae865efbb22374b64e121085a7660d4a6785",
-      "tagged_units": 24,
+      "sha256": "ff0b1ca2c8d9aaa97c6b7250050fd9df67fc9489243df49ddbed12bf18445bc2",
+      "tagged_units": 53,
       "tag_counts": {
-        "M1": 21,
+        "M1": 48,
         "M2": 1,
-        "M3": 19,
-        "M4": 10,
-        "M5": 0
+        "M3": 43,
+        "M4": 27,
+        "M5": 1
       }
     }
   },
