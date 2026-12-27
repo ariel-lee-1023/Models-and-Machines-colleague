@@ -3,29 +3,29 @@
   "errors": [],
   "source_count": 21,
   "reference_count": 21,
-  "core_sha256": "4b2dec10337278131cd9cabbb213eb192deeb8f3d2331e5df4d72a11df4dde88",
-  "total_tagged_reference_units": 1075,
+  "core_sha256": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348",
+  "total_tagged_reference_units": 1214,
   "references": {
     "references/reference-agre-computation-and-human-experience.md": {
-      "sha256": "1cc70bc52ad2e220274aedd0f58108b7dd70eb54006382343dcd4a31dc511a26",
-      "tagged_units": 36,
+      "sha256": "51749060b7ad73c94d1c653e3bb07521ae60b95feaf559c67742e72d11a391a6",
+      "tagged_units": 68,
       "tag_counts": {
-        "M1": 29,
-        "M2": 4,
-        "M3": 31,
-        "M4": 16,
-        "M5": 1
+        "M1": 58,
+        "M2": 7,
+        "M3": 63,
+        "M4": 32,
+        "M5": 0
       }
     },
     "references/reference-agre-rosenschein-interaction-agency.md": {
-      "sha256": "8391e1f1b5ac3dbead4b22152cfa2daf2f976ac4dd0de3910d37777743cb748a",
-      "tagged_units": 48,
+      "sha256": "56def88da9e75b1e3d39ff7144abcec3c7d4767900fd85bb8faecb83d74e2fd7",
+      "tagged_units": 91,
       "tag_counts": {
-        "M1": 39,
-        "M2": 8,
-        "M3": 45,
-        "M4": 30,
-        "M5": 1
+        "M1": 81,
+        "M2": 14,
+        "M3": 88,
+        "M4": 47,
+        "M5": 0
       }
     },
     "references/reference-arthur-increasing-returns.md": {
@@ -62,13 +62,13 @@
       }
     },
     "references/reference-brooks-design-of-design.md": {
-      "sha256": "3a1069741034795b8d0b29a8173a237e995d96dbea506e5e6dc8b13b89cd03a9",
-      "tagged_units": 52,
+      "sha256": "07afea8d31f4cec6b8fc6566c210d1289bacc93e61312c9130f6f1062d8ebd5a",
+      "tagged_units": 85,
       "tag_counts": {
-        "M1": 45,
+        "M1": 80,
         "M2": 0,
-        "M3": 50,
-        "M4": 18,
+        "M3": 84,
+        "M4": 39,
         "M5": 0
       }
     },
@@ -194,13 +194,13 @@
       }
     },
     "references/reference-suchman-human-machine-reconfigurations.md": {
-      "sha256": "4136b3ebe378f85eeb46e895b1548dc9e7e229ca07b70aecedd0fc612b499598",
-      "tagged_units": 40,
+      "sha256": "d2d86a2825afa9a3e1a68679269385bc72df4a1f574e508de06f7e1f0317d75f",
+      "tagged_units": 71,
       "tag_counts": {
-        "M1": 34,
-        "M2": 0,
-        "M3": 30,
-        "M4": 21,
+        "M1": 65,
+        "M2": 6,
+        "M3": 60,
+        "M4": 44,
         "M5": 0
       }
     },

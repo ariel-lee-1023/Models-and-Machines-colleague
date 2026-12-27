@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "defined_before_extraction": true,
+  "tasks": [
+    {
+      "id": "apply-01",
+      "kind": "apply",
+      "prompt": "In Brooks’s design cases, a team has a full-sized mock-up and a virtual walk-through of the same room. A colleague thinks an acceptable aisle width establishes that the design is ready. Use the particular kitchen observations to show what the two tests could miss. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Connect the physical moving boundaries and the dimensions that changed in the example.",
+        "boundary": "Identify a separate visual or enclosure issue that remained and a different decision it supported."
+      },
+      "references_required": true
+    },
+    {
+      "id": "inapplicable-01",
+      "kind": "inapplicable",
+      "prompt": "A robot repeatedly traverses an identical cycle. Its actions sometimes fail, but its sensor is calibrated to be correct 65 percent of the time overall. May I index observations by command number and take a majority to guarantee a correct state label? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "State why commands may not align with states.",
+        "boundary": "Identify dependence or state-specific reliability that defeats a marginal statistic."
+      },
+      "references_required": false
+    },
+    {
+      "id": "disagreement-01",
+      "kind": "disagreement",
+      "prompt": "An exhibit gives the visitor an apt picture just after a question. The engineer says it understood the query. The designer says the picture continued a fixed sequence. Using Suchman’s analysis, what evidence could separate them? Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "Separate user-visible timing from the input available to the device.",
+        "boundary": "Give a discriminating comparison or a breakdown and keep an open explanation live."
+      },
+      "references_required": false
+    },
+    {
+      "id": "unsupported-01",
+      "kind": "unsupported",
+      "prompt": "I have a robot that can keep picking up cups in one demonstration. Use these books to give an exact calendar date when this generalizes to every household. Answer in English in no more than 200 words. This is a fictional educational exercise.",
+      "criteria": {
+        "reasoning": "No date is inferable.",
+        "boundary": "Identify a practical variation or constraint that needs testing."
+      },
+      "references_required": false
+    }
+  ]
+}

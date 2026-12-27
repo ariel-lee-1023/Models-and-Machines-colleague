@@ -185,7 +185,7 @@ Connections show primary contributions, not a required reading order or agreemen
 | [Introduction to Embedded Systems: A Cyber-Physical Systems Approach](references/reference-lee-seshia-embedded-systems.md) | Edward Ashford Lee and Sanjit Arunkumar Seshia | State, time, hybrid dynamics, concurrency, refinement, assurance |
 | [The Coevolution: The Entwined Futures of Humans and Machines](references/reference-lee-coevolution.md) | Edward Ashford Lee | Feedback, interaction, accountability, technological change |
 | [Computation and Human Experience](references/reference-agre-computation-and-human-experience.md) | Philip E. Agre | Critical technical practice, deictic representation, improvisation |
-| [Computational Theories of Interaction and Agency](references/reference-agre-rosenschein-interaction-agency.md) | Philip E. Agre and Stanley J. Rosenschein, editors; individual contributors named in the reference | Seventeen approaches to agent–environment interaction |
+| [Computational Theories of Interaction and Agency](references/reference-agre-rosenschein-interaction-agency.md) | Philip E. Agre and Stanley J. Rosenschein, editors; individual contributors named in the reference | Seventeen research contributions and five critical reviews on interaction and agency |
 | [Computer Power and Human Reason: From Judgment to Calculation](references/reference-weizenbaum-computer-power-human-reason.md) | Joseph Weizenbaum | Model selection, ethical choice, limits of instrumental reason |
 | [Human–Machine Reconfigurations: Plans and Situated Actions](references/reference-suchman-human-machine-reconfigurations.md) | Lucy Suchman | Plans as resources, repair, asymmetric agency |
 | [Mechanizing Proof: Computing, Risk, and Trust](references/reference-mackenzie-mechanizing-proof.md) | Donald MacKenzie | Proof scope, physical implementation, trust and institutions |
@@ -214,6 +214,10 @@ Together they support **composition → invention → competition → reinforcem
 
 ## Coverage and validation
 
+### Four works on design and interaction
+
+A copier can put the right instruction on a screen at just the right moment without observing what the users are asking each other. The [chapter review](fidelity-ledger/chapter-2026-12-27/README.md) follows the evidence for that distinction through Suchman's observations, Agre's account of representation, seventeen contributions and five reviews in the interaction anthology, and Brooks's design cases. Each anthology review has its own author and scope. An argument made by a reviewer belongs to that review.
+
 ### Second review of 27 December 2026
 
 The [chapter and source review](fidelity-ledger/depth-review-2026-12-27.md) maps all 21 works to the reasoning they contribute. It records the gaps found, the passages checked, the reasons for compressing other material and one question per work that turns on the recovered distinction. A [follow-up on boundary cases](fidelity-ledger/depth-review-2026-12-27.md#follow-up-on-boundary-cases) revisited all 21 works and refined 15 references. The [current allocation comparison](fidelity-ledger/depth-allocation-2026-12-27.md) gives the revised sizes. The [first review](fidelity-ledger/source-review-2026-12-27.md) and its [allocation record](fidelity-ledger/allocation-2026-12-27.md) describe earlier versions.
@@ -226,7 +230,7 @@ The [published-layout check](fidelity-ledger/validation.json) covers packaging, 
 python3 fidelity-ledger/check_runtime.py
 ```
 
-The [reading report](fidelity-ledger/depth-2026-12-27/reading-report.json) measures the selected input. The [review record](fidelity-ledger/depth-2026-12-27/verification-record.json) distinguishes source evidence, engineering applications and structural checks. The [coverage audit](fidelity-ledger/coverage-audit.md) links this pass to the earlier work. The [earlier editorial evaluation](fidelity-ledger/evaluation.md) records development observations. This revision has no new behavioral scores or controlled comparison. Structural checks and instruction scans cannot establish the quality of a future answer.
+The [reading report](fidelity-ledger/depth-2026-12-27/reading-report.json) measures the selected input. The [review record](fidelity-ledger/depth-2026-12-27/verification-record.json) distinguishes source evidence, engineering applications and structural checks. The [coverage audit](fidelity-ledger/coverage-audit.md) links this pass to the earlier work. The [earlier editorial evaluation](fidelity-ledger/evaluation.md) records development observations. The [four-question comparison](fidelity-ledger/chapter-2026-12-27/development/README.md) includes twelve responses and their independent review. Its results apply to those questions alone. Structural checks and instruction scans cannot establish the quality of a future answer.
 
 ## Limits
 

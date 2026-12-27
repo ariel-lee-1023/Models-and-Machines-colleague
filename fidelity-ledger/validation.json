@@ -12,41 +12,41 @@
         "Copyright (c) 2026 Ariel Lee"
       ]
     },
-    "master_body_tokens": 4370,
+    "master_body_tokens": 4450,
     "master_budget": 5575,
     "master_capabilities": 8,
     "master_guideline": 4500,
     "budget_kind": "advisory",
     "references": {
       "reference-agre-computation-and-human-experience.md": {
-        "tokens": 4027,
-        "guideline": 14000,
-        "cap": 14000,
+        "tokens": 8476,
+        "guideline": 19500,
+        "cap": 19500,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "text",
+        "type": "technical",
         "sections": 14,
-        "budget": 8912
+        "budget": 11911
       },
       "reference-agre-rosenschein-interaction-agency.md": {
-        "tokens": 5793,
-        "guideline": 14000,
-        "cap": 14000,
+        "tokens": 13408,
+        "guideline": 19500,
+        "cap": 19500,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "text",
+        "type": "technical",
         "sections": 22,
-        "budget": 10336
+        "budget": 13974
       },
       "reference-arthur-increasing-returns.md": {
         "tokens": 8146,
-        "guideline": 14000,
-        "cap": 14000,
+        "guideline": 19500,
+        "cap": 19500,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "text",
+        "type": "technical",
         "sections": 10,
-        "budget": 8043
+        "budget": 10650
       },
       "reference-arthur-nature-of-technology.md": {
         "tokens": 7881,
@@ -69,7 +69,7 @@
         "budget": 10008
       },
       "reference-brooks-design-of-design.md": {
-        "tokens": 4880,
+        "tokens": 11306,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",
@@ -130,13 +130,13 @@
       },
       "reference-lee-seshia-embedded-systems.md": {
         "tokens": 5957,
-        "guideline": 14000,
-        "cap": 14000,
+        "guideline": 19500,
+        "cap": 19500,
         "budget_kind": "advisory",
         "depth": "study",
-        "type": "text",
+        "type": "technical",
         "sections": 17,
-        "budget": 9485
+        "budget": 12740
       },
       "reference-mackenzie-mechanizing-proof.md": {
         "tokens": 4153,
@@ -189,7 +189,7 @@
         "budget": 8708
       },
       "reference-suchman-human-machine-reconfigurations.md": {
-        "tokens": 3870,
+        "tokens": 9346,
         "guideline": 14000,
         "cap": 14000,
         "budget_kind": "advisory",

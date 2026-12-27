@@ -1,0 +1,281 @@
+{
+  "profile": "published-repo",
+  "date": "2026-12-27",
+  "scope": "Discovery, reference structure, links from the core and advisory sizes. The separate scans cover the core and references. These checks do not assess expert performance.",
+  "checks": {
+    "errors": [],
+    "warnings": [],
+    "facts": {
+      "skill_root": ".",
+      "discovery_entry": ".agents/skills/models-and-machines-colleague",
+      "layout": "published-repo",
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "master_body_tokens": 4450,
+      "master_budget": 5575,
+      "master_capabilities": 8,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
+      "references": {
+        "reference-agre-computation-and-human-experience.md": {
+          "tokens": 8476,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 14,
+          "budget": 11911
+        },
+        "reference-agre-rosenschein-interaction-agency.md": {
+          "tokens": 13408,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 22,
+          "budget": 13974
+        },
+        "reference-arthur-increasing-returns.md": {
+          "tokens": 8146,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 10,
+          "budget": 10650
+        },
+        "reference-arthur-nature-of-technology.md": {
+          "tokens": 7881,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 11,
+          "budget": 8275
+        },
+        "reference-bessis-mathematica.md": {
+          "tokens": 6096,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 20,
+          "budget": 10008
+        },
+        "reference-brooks-design-of-design.md": {
+          "tokens": 11306,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 28,
+          "budget": 11237
+        },
+        "reference-brooks-mythical-man-month.md": {
+          "tokens": 4880,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 15,
+          "budget": 9109
+        },
+        "reference-clark-natural-born-cyborgs.md": {
+          "tokens": 3890,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 8,
+          "budget": 7543
+        },
+        "reference-hadamard-mathematicians-mind.md": {
+          "tokens": 6074,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 9,
+          "budget": 7800
+        },
+        "reference-lee-coevolution.md": {
+          "tokens": 4407,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 14,
+          "budget": 8912
+        },
+        "reference-lee-plato-and-the-nerd.md": {
+          "tokens": 4537,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 12,
+          "budget": 8496
+        },
+        "reference-lee-seshia-embedded-systems.md": {
+          "tokens": 5957,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 17,
+          "budget": 12740
+        },
+        "reference-mackenzie-mechanizing-proof.md": {
+          "tokens": 4153,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 9,
+          "budget": 7800
+        },
+        "reference-meadows-randers-limits-to-growth.md": {
+          "tokens": 6818,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 8,
+          "budget": 7543
+        },
+        "reference-meadows-thinking-in-systems.md": {
+          "tokens": 5815,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 7,
+          "budget": 7269
+        },
+        "reference-simon-sciences-of-artificial.md": {
+          "tokens": 5182,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 8,
+          "budget": 7543
+        },
+        "reference-smith-reckoning-and-judgment.md": {
+          "tokens": 4498,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 13,
+          "budget": 8708
+        },
+        "reference-suchman-human-machine-reconfigurations.md": {
+          "tokens": 9346,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 15,
+          "budget": 9109
+        },
+        "reference-weizenbaum-computer-power-human-reason.md": {
+          "tokens": 4053,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 10,
+          "budget": 8043
+        },
+        "reference-wiener-human-use-human-beings.md": {
+          "tokens": 4146,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 11,
+          "budget": 8275
+        },
+        "reference-winograd-flores-computers-and-cognition.md": {
+          "tokens": 5156,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 12,
+          "budget": 8496
+        }
+      },
+      "books": 21
+    }
+  },
+  "instruction_scans": {
+    "core": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    },
+    "references": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    }
+  },
+  "tools_sha256": {
+    "validate_library.py": "645264caa673de3cf5886009fc4644642feede423c27753ecbd9ada84fec56a6",
+    "published_layout.py": "f48c0f4116c4e8a2b6988b21c3bf96c556f40983335437981f8d903f24dad02c",
+    "reference_budget.py": "11623c9270c5a8c6f9be618c360c2c75d65580e54cedf16b2460b5f8b0aae096",
+    "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f"
+  },
+  "runtime_sha256": {
+    "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348",
+    "references/reference-agre-computation-and-human-experience.md": "51749060b7ad73c94d1c653e3bb07521ae60b95feaf559c67742e72d11a391a6",
+    "references/reference-agre-rosenschein-interaction-agency.md": "56def88da9e75b1e3d39ff7144abcec3c7d4767900fd85bb8faecb83d74e2fd7",
+    "references/reference-arthur-increasing-returns.md": "987f25e0490b7fd425a838678809907861bc5b2877e489911ac80db8c420cce9",
+    "references/reference-arthur-nature-of-technology.md": "07d2a0c502784bec1452c525aeae836dc7fbcf52e11978e8a50ff795f22a15b0",
+    "references/reference-bessis-mathematica.md": "c6ee29f08d2268deaeda2533d5eb25bc818d487dd2c529e1f9aff2cb4154bcf4",
+    "references/reference-brooks-design-of-design.md": "07afea8d31f4cec6b8fc6566c210d1289bacc93e61312c9130f6f1062d8ebd5a",
+    "references/reference-brooks-mythical-man-month.md": "25a80b72007f2a2e89fad0eb5f4b2d894b8d7162155844baf78e293e8802515d",
+    "references/reference-clark-natural-born-cyborgs.md": "610d37e07564430fa19146fef1190ab9b96010f5088abf2635ae6fe32bb52968",
+    "references/reference-hadamard-mathematicians-mind.md": "5e9d441d3a2c70b82bf0f5110a9e053edf4d7b87bb4d2f386af8abb53bf2174e",
+    "references/reference-lee-coevolution.md": "df3d50f2fd0357d621613781939f452cfcbdb7a414f144e1dcf8ffbe184ec152",
+    "references/reference-lee-plato-and-the-nerd.md": "80f38ba5edd23962c7228ad19f226b887736d8a1ee633ac36bb2aaf11b0222fd",
+    "references/reference-lee-seshia-embedded-systems.md": "28643ce90661f5badf8a44946aaf85de15abf8c71edc3983a86d0bf81f454598",
+    "references/reference-mackenzie-mechanizing-proof.md": "9e2d795a7e45447a09e7abda5b777e0a2597ac84d794fd9d80d5fb1b7bfa34b6",
+    "references/reference-meadows-randers-limits-to-growth.md": "6e985712dfc834acdd93e9c1389bcc58ad2d51ac153d6a5eb17695905b686a92",
+    "references/reference-meadows-thinking-in-systems.md": "86953c519f3cfa45fa0179059929275cf7159f276cc9c25e8e763884dbfc1f13",
+    "references/reference-simon-sciences-of-artificial.md": "13850e1b9e33739c488e2544d3aaec73edce797d18826a41b06d5e34f96723bf",
+    "references/reference-smith-reckoning-and-judgment.md": "3f7fc9f562e6274974cfe320a6bc956a89bdc77b033a5ed2a35267977815ee29",
+    "references/reference-suchman-human-machine-reconfigurations.md": "d2d86a2825afa9a3e1a68679269385bc72df4a1f574e508de06f7e1f0317d75f",
+    "references/reference-weizenbaum-computer-power-human-reason.md": "b6f06be1f673699cf48c4e4f9b2847919caf6b7d21911a863098e83e291171ba",
+    "references/reference-wiener-human-use-human-beings.md": "03e692326ba2acc72b167d5d4edaafdd1eddcdd301373aaa375577b8f098a97e",
+    "references/reference-winograd-flores-computers-and-cognition.md": "ff0b1ca2c8d9aaa97c6b7250050fd9df67fc9489243df49ddbed12bf18445bc2"
+  }
+}

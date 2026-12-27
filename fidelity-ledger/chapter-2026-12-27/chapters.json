@@ -1,0 +1,1920 @@
+{
+  "previous_commit": "8c5b80d6c0b413f1b467bdf9e7cabaa2629c7776",
+  "works": {
+    "70": {
+      "title": "Philip E. Agre — Computation and Human Experience (Cambridge, 1997, supplied printing notes 2006)",
+      "reference": "references/reference-agre-computation-and-human-experience.md",
+      "length": {
+        "previous": [
+          3878,
+          4027
+        ],
+        "revised": [
+          8245,
+          8476
+        ],
+        "sections": 14,
+        "depth": "study",
+        "type": "technical",
+        "estimate": 11911,
+        "comparison": [
+          10720,
+          13102
+        ],
+        "position": "below",
+        "previous_sha256": "1cc70bc52ad2e220274aedd0f58108b7dd70eb54006382343dcd4a31dc511a26",
+        "revised_sha256": "51749060b7ad73c94d1c653e3bb07521ae60b95feaf559c67742e72d11a391a6"
+      },
+      "scope": "Cambridge 1997, transferred to digital printing in 2006. The substantive preface precedes fourteen numbered chapters, all checked. The final chapter is Conclusion, with Discourse and practice as its first subdivision. Printed page 1 is PDF 19. The closing numbered notes, bibliography and indexes are apparatus.",
+      "gap": "The previous account lacked the procedure for interpreting an exception, the price of remote connections and the difference between losing plan applicability and losing the reason for acting. A changed goal alone did not test whether reasoning transfers to new individuals. It left the causal machinery behind the attention claim largely implicit.",
+      "result": "Fourteen chapters and the preface reviewed against the English PDF. English direct statements now follow the mechanisms from metaphor and circuitry to reconsideration, transfer, selective vision and the resources that make local choice sufficient. One source maneuver remains the worked example.",
+      "limits": "Bounded passages and selected diagrams, no rerun of the simulations. The network counts are within-run comparisons from the printed traces. The rule listings, full architecture and history of philosophy remain compressed. M-tags locate engineering relevance. They do not ascribe the anchor to Agre.",
+      "plan": [
+        6400,
+        8300
+      ],
+      "why": "Reserve a short foundation for the three levels of inquiry and interactionist method, a substantial section on variable binding, timing, dependency gates and Life, a second on PLANEX, RA and the distinct transfer controls, and a third on reference, vision and resource limits. This replaces the earlier short review allocation with enough space to follow both architectures. The full technical guide would also accommodate code, detailed historical debates, implementation variants and all traces. Only evidence affecting model and implementation claims is warranted here.",
+      "chapters": [
+        {
+          "unit": "Preface",
+          "where": "Physical PDF 14, 16",
+          "ids": [
+            "M0003",
+            "M0004"
+          ],
+          "finding": "A technical design heuristic can inherit assumptions about people. Separated theory choice, explanatory content and construction in the opening model.",
+          "action": "expanded",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "1 Introduction",
+          "where": "Physical PDF 25, 32–33, 36",
+          "ids": [
+            "M0005",
+            "M0006",
+            "M0007",
+            "M0008"
+          ],
+          "finding": "Substituting nonsense labels preserves the formal test and loses the larger intentional account. The GPS comparison depends on the experimental preparation.",
+          "action": "expanded",
+          "destination": "When a program works"
+        },
+        {
+          "unit": "2 Metaphor in practice",
+          "where": "Physical PDF 52–53, 61–65",
+          "ids": [
+            "M0009",
+            "M0010",
+            "M0011",
+            "M0012",
+            "M0013",
+            "M0020",
+            "M0021",
+            "M0022",
+            "M0046",
+            "M0047"
+          ],
+          "finding": "Reversal exposes the dependence of a privileged case on a supposed exception. Repeated local gains can coexist with an unchanged blind spot. Neither is an automatic refutation.",
+          "action": "expanded",
+          "destination": "Reversing the terms of a problem"
+        },
+        {
+          "unit": "3 Machinery and dynamics",
+          "where": "Physical PDF 71, 74, 79–82",
+          "ids": [
+            "M0014",
+            "M0015",
+            "M0016",
+            "M0017",
+            "M0018",
+            "M0019"
+          ],
+          "finding": "Checked the bidirectional constraint with tools put away and signs available to navigators. A controlled setting remains a favorable case for conventional internal models.",
+          "action": "expanded",
+          "destination": "Reversing the terms of a problem"
+        },
+        {
+          "unit": "4 Abstraction and implementation",
+          "where": "Physical PDF 87–88, 97–98, 102, 104",
+          "ids": [
+            "M0023",
+            "M0024",
+            "M0025",
+            "M0026",
+            "M0027",
+            "M0028",
+            "M0029"
+          ],
+          "finding": "Short local connections and rapid rebinding pull in different directions. Distinguished Chapman’s architectural assumptions from particular weighted-network models and retained the variable example.",
+          "action": "expanded",
+          "destination": "How far a symbol can travel"
+        },
+        {
+          "unit": "5 The digital abstraction",
+          "where": "Physical PDF 111–112, 116, 119, 121 · Figs. 5.4–5.6, PDF 112, 117, 119",
+          "ids": [
+            "M0030",
+            "M0031",
+            "M0032",
+            "M0033",
+            "M0034"
+          ],
+          "finding": "The alarm override changes only the buzzer. Verified the irreversible race and two latch banks. Removed the overextended M5 tag from a passage about timing and composition.",
+          "action": "corrected",
+          "destination": "A correct truth table and a mistimed action"
+        },
+        {
+          "unit": "6 Dependency maintenance",
+          "where": "Physical PDF 129–130, 133, 138–141",
+          "ids": [
+            "M0035",
+            "M0036",
+            "M0037",
+            "M0038",
+            "M0114",
+            "M0115",
+            "M0123",
+            "M0124"
+          ],
+          "finding": "Checked the loss of workday support before leaving the office. A circular pair can sustain a conclusion after observation ends, a case outside the later demonstrations.",
+          "action": "expanded",
+          "destination": "Which consequences survive a change?"
+        },
+        {
+          "unit": "7 Rule system",
+          "where": "Physical PDF 142–143, 146, 148, 150, 154, 156–157, 159",
+          "ids": [
+            "M0039",
+            "M0040",
+            "M0041",
+            "M0042",
+            "M0043",
+            "M0044",
+            "M0045",
+            "M0116",
+            "M0117"
+          ],
+          "finding": "Separated variable-bearing IF from a single defeasible UNLESS gate, lattice insertion from propagation, and the language’s power from the plausibility of acquiring a network.",
+          "action": "expanded",
+          "destination": "What Life builds and what it leaves open"
+        },
+        {
+          "unit": "8 Planning and improvisation",
+          "where": "Physical PDF 163, 166, 170–174, 176–177 · Fig. 8.1, PDF 171",
+          "ids": [
+            "M0048",
+            "M0049",
+            "M0050",
+            "M0051",
+            "M0052",
+            "M0053",
+            "M0054",
+            "M0061",
+            "M0062"
+          ],
+          "finding": "An applicable step can survive the disappearance of its rationale because the executor lacks the discarded alternatives. Checked both the producer-consumer table and the retrospective hierarchy.",
+          "action": "expanded",
+          "destination": "Can the executor tell when to stop?"
+        },
+        {
+          "unit": "9 Running arguments",
+          "where": "Physical PDF 181–182, 186, 188, 193, 196",
+          "ids": [
+            "M0055",
+            "M0056",
+            "M0057",
+            "M0058",
+            "M0059",
+            "M0060"
+          ],
+          "finding": "An adopted objection adds an inverted condition, including during an ongoing action. The world is simulated and the reasoning loop waits for two systems to settle.",
+          "action": "expanded",
+          "destination": "Reconsidering an action while it runs"
+        },
+        {
+          "unit": "10 Experiments with running arguments",
+          "where": "Physical PDF 201–204, 207, 210, 212, 215–216, 222, 228, 232–233, 236, 238 · Screen traces on PDF 206, 211, 214",
+          "ids": [
+            "M0063",
+            "M0064",
+            "M0065",
+            "M0066",
+            "M0067",
+            "M0068",
+            "M0069",
+            "M0070",
+            "M0071",
+            "M0072",
+            "M0073",
+            "M0074",
+            "M0075",
+            "M0120",
+            "M0121",
+            "M0122",
+            "M0125"
+          ],
+          "finding": "Compared actual B-on-C, B-on-D and F-on-G logs. The p. 192 prose transposes the first two activity values. Recovered the difference between task repetition, renamed individuals and explicit subtask ordering.",
+          "action": "corrected",
+          "destination": "Transfer, changed individuals and competing goals"
+        },
+        {
+          "unit": "11 Representation and indexicality",
+          "where": "Physical PDF 244, 246, 249, 253, 256, 258",
+          "ids": [
+            "M0076",
+            "M0077",
+            "M0078",
+            "M0079",
+            "M0080",
+            "M0081"
+          ],
+          "finding": "An agent can refer without possessing a complete identifying description. Obstacle avoidance makes the difference between intentional description and an internal representation consequential.",
+          "action": "expanded",
+          "destination": "What a representation is about"
+        },
+        {
+          "unit": "12 Deictic representation",
+          "where": "Physical PDF 262, 264, 266, 268, 270, 273–276",
+          "ids": [
+            "M0082",
+            "M0083",
+            "M0084",
+            "M0085",
+            "M0086",
+            "M0087",
+            "M0088",
+            "M0089",
+            "M0090",
+            "M0101",
+            "M0102"
+          ],
+          "finding": "A shareable function permits substitution when access is maintained. A particular history can matter at the same time. Dining and overtaking show how the body helps register a role.",
+          "action": "expanded",
+          "destination": "How to maintain a role"
+        },
+        {
+          "unit": "13 Pengi",
+          "where": "Physical PDF 285, 289–291, 305, 307–308, 310, 313, 317 · Fig. 13.2, PDF 287",
+          "ids": [
+            "M0091",
+            "M0092",
+            "M0093",
+            "M0094",
+            "M0095",
+            "M0096",
+            "M0097",
+            "M0098",
+            "M0099",
+            "M0100",
+            "M0103",
+            "M0104"
+          ],
+          "finding": "Tracked markers 0, 1 and 2, the alternating search and test, and the way limited access leaves another bee unnoticed. Verified projectile and stop-cube positions in the worked maneuver.",
+          "action": "expanded",
+          "destination": "The competition for visual access"
+        },
+        {
+          "unit": "14 Conclusion",
+          "where": "Physical PDF 321, 324, 326–331, 333",
+          "ids": [
+            "M0105",
+            "M0106",
+            "M0107",
+            "M0108",
+            "M0109",
+            "M0110",
+            "M0111",
+            "M0112",
+            "M0113",
+            "M0118",
+            "M0119"
+          ],
+          "finding": "Separated selecting any available act under the cooking abstraction from scheduling scarce equipment. Checked how agents create conditions for future reuse and what interactionism still owes an account of.",
+          "action": "expanded",
+          "destination": "When the world makes an ordering decision unnecessary"
+        }
+      ],
+      "allocation_review": "The parts of a running program are used together. Describing the entire architecture again in every chapter would obscure how the same dependency changes from one task to the next.",
+      "report": "agre-computation-and-human-experience.md",
+      "source_keys": [
+        "S01"
+      ]
+    },
+    "71": {
+      "title": "Philip E. Agre and Stanley J. Rosenschein, eds. — Computational Theories of Interaction and Agency (MIT Press, 1996)",
+      "reference": "references/reference-agre-rosenschein-interaction-agency.md",
+      "length": {
+        "previous": [
+          5406,
+          5793
+        ],
+        "revised": [
+          12945,
+          13408
+        ],
+        "sections": 22,
+        "depth": "study",
+        "type": "technical",
+        "estimate": 13974,
+        "comparison": [
+          12577,
+          15372
+        ],
+        "position": "within",
+        "previous_sha256": "8391e1f1b5ac3dbead4b22152cfa2daf2f976ac4dd0de3910d37777743cb748a",
+        "revised_sha256": "56def88da9e75b1e3d39ff7144abcec3c7d4767900fd85bb8faecb83d74e2fd7"
+      },
+      "scope": "First MIT Press edition, 1996, reprinting Artificial Intelligence 72 and 73 (1995). The book’s numbering continues when the second journal volume restarts. Add 14 to the printed page for the physical PDF page. The 22 entries are 17 articles and 5 distinct book reviews. The series foreword, preface and embedded appendices are tracked separately. Review claims remain with the reviewers.",
+      "gap": "The prior reference omitted all five concluding critiques, left several contributions at the level of a label and a single example, and compressed proofs, comparisons and interventions enough to hide different assumptions.",
+      "result": "Checked the 17 articles, the five critical reviews, preliminary statements and technical appendices individually. Restored distinct convergence hypotheses, controlled comparisons, cases in which simpler machinery fails, separate timing and observability conditions and all five critics’ disagreements. Verified hard-to-extract numbers and diagrams against the typeset pages.",
+      "limits": "Selected arguments, proof steps, counterexamples and experimental conditions in every contribution. The papers’ mathematical results were checked against the text, without independent replication of proofs, robot experiments or software. The reviews report judgments on other works, which were not separately examined. The symbol glossary and reviewed proceedings list locate material but supply no separate procedure. Scanned symbols and tables require visual checks. The reference retains only relationships and values that could be resolved.",
+      "plan": [
+        10500,
+        13700
+      ],
+      "why": "Give most space to controller justification, identification with different noise sources, assumptions behind sensor reduction, time of reference, memory and the evidence for transfer. Keep the source examples and five reviews distinct. Allocate less to examples with a single usable constraint. A full proof reconstruction and all variants of a sensor calculus would add burden in this on-demand file without advancing the intended engineering judgments.",
+      "chapters": [
+        {
+          "unit": "Series foreword",
+          "where": "Physical PDF 9",
+          "ids": [
+            "M0127"
+          ],
+          "finding": "The series assigns AI both a constructive and an explanatory ambition. Kept that distinction and omitted promotional claims and expectations.",
+          "action": "compressed",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "Editors’ preface",
+          "where": "Physical PDF 11",
+          "ids": [
+            "M0128"
+          ],
+          "finding": "The editors explicitly allow several approaches to characterizing interactions. Their methodological common ground carries no presumption of consensus on representation.",
+          "action": "expanded",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "1 Agre · Computational research on interaction and agency",
+          "where": "Physical PDF 23–25, 29, 31, 60–62 · pp. 9–11, 46–48",
+          "ids": [
+            "M0168",
+            "M0169",
+            "M0170",
+            "M0171",
+            "M0172",
+            "M0173",
+            "M0174",
+            "M0175",
+            "M0183",
+            "M0184"
+          ],
+          "finding": "A designer can use a physical invariant unavailable to the agent. Rechecked the two kinds of progress in Toast and the failure of the free-tool premise under prolonged occupation.",
+          "action": "expanded",
+          "destination": "1. Agre — Computational research on interaction and agency (p. 1)"
+        },
+        {
+          "unit": "2 Arbib and Liaw · Sensorimotor transformations",
+          "where": "Physical PDF 68–72, 76, 81–83, 90 · Fig. 1, PDF 69, fig. 4, PDF 76",
+          "ids": [
+            "M0176",
+            "M0177",
+            "M0178",
+            "M0179",
+            "M0180",
+            "M0181",
+            "M0182",
+            "M0197",
+            "M0198",
+            "M0200",
+            "M0201"
+          ],
+          "finding": "The revised toad model predicts approach to large objects after loss of inhibition. Checked the robot’s moving-camera cue and the many-to-many relation of structure and function.",
+          "action": "expanded",
+          "destination": "2. Arbib and Liaw — Sensorimotor transformations (p. 53)"
+        },
+        {
+          "unit": "3 Barto, Bradtke and Singh · Real-time dynamic programming",
+          "where": "Physical PDF 110, 117–119, 123, 128, 138 · Eq. 4, PDF 110, theorem 3, PDF 118–119, table 3, PDF 140",
+          "ids": [
+            "M0185",
+            "M0186",
+            "M0187",
+            "M0188",
+            "M0189",
+            "M0190",
+            "M0191",
+            "M0219"
+          ],
+          "finding": "Recovered the expected-cost operator, three distinct convergence settings, and the reversal in the race-track comparison when epochs give way to updates.",
+          "action": "expanded",
+          "destination": "3. Barto, Bradtke, and Singh — Real-time dynamic programming (p. 81)"
+        },
+        {
+          "unit": "3 · Appendix A · Proof of the trial-based RTDP theorem",
+          "where": "Physical PDF 145–147",
+          "ids": [
+            "M0192",
+            "M0193",
+            "M0194"
+          ],
+          "finding": "Tracked the preservation of a lower estimate, the recurrent subset, repeated starts and tied actions. Retained the proof dependencies without claiming an independent proof.",
+          "action": "expanded",
+          "destination": "3. Barto, Bradtke, and Singh — Real-time dynamic programming (p. 81)"
+        },
+        {
+          "unit": "3 · Appendix B · Simulation details",
+          "where": "Physical PDF 140, 147–148 · Table 3 and exploration qualifications, PDF 140",
+          "ids": [
+            "M0195",
+            "M0196",
+            "M0199",
+            "M0218"
+          ],
+          "finding": "The exploration parameter changes per move across trials. Per-pair learning rates are distinct. The study cannot rank generic implementations by elapsed time.",
+          "action": "expanded",
+          "destination": "3. Barto, Bradtke, and Singh — Real-time dynamic programming (p. 81)"
+        },
+        {
+          "unit": "4 Basye, Dean and Kaelbling · Learning dynamics",
+          "where": "Physical PDF 161, 166–167, 169–171, 173, 183 · pp. 152, 155–159, 169",
+          "ids": [
+            "M0202",
+            "M0203",
+            "M0204",
+            "M0205",
+            "M0206",
+            "M0207",
+            "M0208",
+            "M0209",
+            "M0217"
+          ],
+          "finding": "Separated the localization, landmark and joint-noise methods. Verified which probability is squared in the approximate separation bound and kept the modified hallway trial distinct.",
+          "action": "expanded",
+          "destination": "4. Basye, Dean, and Kaelbling — Learning dynamics (p. 139)"
+        },
+        {
+          "unit": "5 Beer · A dynamical systems perspective",
+          "where": "Physical PDF 198–199, 212, 216–217, 220–221 · Figs. 3 and 12",
+          "ids": [
+            "M0210",
+            "M0211",
+            "M0212",
+            "M0213",
+            "M0214",
+            "M0215",
+            "M0216"
+          ],
+          "finding": "A successful joint trajectory need not follow a unique limit cycle. Compared the zero-sensor condition and an imposed rhythmic signal to distinguish autonomous, reflexive and mixed locomotion.",
+          "action": "expanded",
+          "destination": "5. Beer — A dynamical systems perspective (p. 173)"
+        },
+        {
+          "unit": "6 Donald · On information invariants in robotics",
+          "where": "Physical PDF 253–257, 259–260, 278–279, 283, 288, 292, 295–296 · Figs. 7 and 14, definitions 5.1 and 6.1–6.4",
+          "ids": [
+            "M0220",
+            "M0221",
+            "M0222",
+            "M0223",
+            "M0224",
+            "M0225",
+            "M0226",
+            "M0227",
+            "M0234",
+            "M0235",
+            "M0236",
+            "M0237",
+            "M0238",
+            "M0247",
+            "M0248",
+            "M0249"
+          ],
+          "finding": "Checked calibration ordering, both physical reductions of the bearing sensor, the conditions for chaining and the implicit mechanical communication in the box protocols.",
+          "action": "expanded",
+          "destination": "6. Donald — On information invariants in robotics (p. 217)"
+        },
+        {
+          "unit": "6 · Appendix A · Algebraic decision procedures",
+          "where": "Physical PDF 302, 305",
+          "ids": [
+            "M0228",
+            "M0229"
+          ],
+          "finding": "The clone lemma simulates independently movable edges by colocated duplicate vertices followed by vertex relocation. The computational result relies on algebraic descriptions.",
+          "action": "expanded",
+          "destination": "6. Donald — On information invariants in robotics (p. 217)"
+        },
+        {
+          "unit": "6 · Appendix B · Relativized information complexity",
+          "where": "Physical PDF 308–309",
+          "ids": [
+            "M0230",
+            "M0231"
+          ],
+          "finding": "The one-bit recognition example motivates accounting for internal bandwidth alongside output. Monotonicity is a substantive restriction.",
+          "action": "expanded",
+          "destination": "6. Donald — On information invariants in robotics (p. 217)"
+        },
+        {
+          "unit": "6 · Appendix C · Distributive properties",
+          "where": "Physical PDF 310, 312",
+          "ids": [
+            "M0232",
+            "M0233"
+          ],
+          "finding": "Compatibility after permutation and the inclusion of output permutation are required for the combination argument used to compose reductions.",
+          "action": "expanded",
+          "destination": "6. Donald — On information invariants in robotics (p. 217)"
+        },
+        {
+          "unit": "6 · Appendix D · Alternate geometric models",
+          "where": "Physical PDF 312–313",
+          "ids": [
+            "M0239",
+            "M0240"
+          ],
+          "finding": "A strategy on a common coarsening gives the proposed invariant in a fixed environment. Broader development remains open.",
+          "action": "compressed",
+          "destination": "6. Donald — On information invariants in robotics (p. 217)"
+        },
+        {
+          "unit": "6 · Appendix E · Non-geometric formulation",
+          "where": "Physical PDF 313",
+          "ids": [
+            "M0241"
+          ],
+          "finding": "The abstract location set preserves definitions of simulation but loses the algebraic decision procedure.",
+          "action": "expanded",
+          "destination": "6. Donald — On information invariants in robotics (p. 217)"
+        },
+        {
+          "unit": "6 · Appendix F · Performance measures",
+          "where": "Physical PDF 313–314",
+          "ids": [
+            "M0242",
+            "M0243"
+          ],
+          "finding": "Checked Xavier’s time-versus-clearance trade at fixed planner complexity. Applying it to following distance is a prospect in the paper.",
+          "action": "expanded",
+          "destination": "6. Donald — On information invariants in robotics (p. 217)"
+        },
+        {
+          "unit": "6 · Glossary of symbols",
+          "where": "Physical PDF 314–316",
+          "ids": [
+            "M0244",
+            "M0245",
+            "M0246"
+          ],
+          "finding": "The closing pages index definitions and notation used in the article. They provide no further argument.",
+          "action": "excluded",
+          "destination": "Separate symbol index omitted. Definitions are attached to their uses."
+        },
+        {
+          "unit": "7 Hammond, Converse and Grass · Stabilization",
+          "where": "Physical PDF 327–332, 338–339 · §§3.1–3.3, 4.4",
+          "ids": [
+            "M0250",
+            "M0251",
+            "M0252",
+            "M0253",
+            "M0254",
+            "M0255",
+            "M0256",
+            "M0265"
+          ],
+          "finding": "Distinguished six forms of stability, the triggering conditions of four maintenance methods, and the narrower learned annotations in FIXPOINT. Compared the specific descriptions of policy and plan modification with the later reversed shorthand.",
+          "action": "expanded",
+          "destination": "7. Hammond, Converse, and Grass — Stabilization of environments (p. 305)"
+        },
+        {
+          "unit": "7 · Appendix A · Plan representation",
+          "where": "Physical PDF 339–340",
+          "ids": [
+            "M0257",
+            "M0258"
+          ],
+          "finding": "The machining sequence explicitly requires a room and workpiece properties. This supports separating a failed condition from learning a different core plan.",
+          "action": "expanded",
+          "destination": "7. Hammond, Converse, and Grass — Stabilization of environments (p. 305)"
+        },
+        {
+          "unit": "8 Hayes-Roth · Adaptive intelligent systems",
+          "where": "Physical PDF 356, 358–359, 366, 369, 372, 374 · §§4, 6–8",
+          "ids": [
+            "M0259",
+            "M0260",
+            "M0261",
+            "M0262",
+            "M0263",
+            "M0264",
+            "M0266",
+            "M0285",
+            "M0286"
+          ],
+          "finding": "Recovered the two dimensions separating four control modes and the opposing costs of the Guardian strategies. Kept the evidence at demonstration scale.",
+          "action": "expanded",
+          "destination": "8. Hayes-Roth — Adaptive intelligent systems (p. 329)"
+        },
+        {
+          "unit": "9 Horswill · Analysis of adaptation and environment",
+          "where": "Physical PDF 384–385, 391, 394–396, 401–402, 407 · Lemmas 2–4 and 7, table 1",
+          "ids": [
+            "M0267",
+            "M0268",
+            "M0269",
+            "M0270",
+            "M0271",
+            "M0272",
+            "M0273",
+            "M0281",
+            "M0282",
+            "M0283",
+            "M0284"
+          ],
+          "finding": "The carpet detector and order-preserving depth proxy have distinct premises. Checked the pyramid counterexample, the steering assumption and the difference between a descending path and a policy that takes it.",
+          "action": "expanded",
+          "destination": "9. Horswill — Analysis of adaptation and environment (p. 367)"
+        },
+        {
+          "unit": "10 Kirsh · The intelligent use of space",
+          "where": "Physical PDF 429–430, 433, 439, 442–443, 445 · Figs. 10–11, pp. 428–431",
+          "ids": [
+            "M0274",
+            "M0275",
+            "M0276",
+            "M0277",
+            "M0278",
+            "M0279",
+            "M0280"
+          ],
+          "finding": "Separated reducing fan-out from eliminating a choice, and intelligible spatial codes from arbitrary placement. The measured rotation times support a conditional account of an observed burst.",
+          "action": "expanded",
+          "destination": "10. Kirsh — The intelligent use of space (p. 397)"
+        },
+        {
+          "unit": "11 Lespérance and Levesque · Indexical knowledge and robot action",
+          "where": "Physical PDF 465–466, 468, 474, 476–477, 481",
+          "ids": [
+            "M0287",
+            "M0288",
+            "M0289",
+            "M0290",
+            "M0291",
+            "M0292",
+            "M0293"
+          ],
+          "finding": "Scoped branch and sequence executability, the reference time for relative coordinates, and the orienting knowledge needed to use an objective map.",
+          "action": "expanded",
+          "destination": "11. Lespérance and Levesque — Indexical knowledge and robot action (p. 435)"
+        },
+        {
+          "unit": "11 · Appendix A · Proofs",
+          "where": "Physical PDF 486–487, 489, 491–492",
+          "ids": [
+            "M0294",
+            "M0295",
+            "M0296",
+            "M0297",
+            "M0298"
+          ],
+          "finding": "Verified the motion and sensing frames and the growing known-clear interval in the bounded scan. The closed grid is essential to the reasoning.",
+          "action": "expanded",
+          "destination": "11. Lespérance and Levesque — Indexical knowledge and robot action (p. 435)"
+        },
+        {
+          "unit": "12 Lyons and Hendriks · Exploiting patterns of interaction",
+          "where": "Physical PDF 501, 510–513, 517–520, 524",
+          "ids": [
+            "M0299",
+            "M0300",
+            "M0301",
+            "M0302",
+            "M0303",
+            "M0304",
+            "M0308",
+            "M0309",
+            "M0310",
+            "M0311",
+            "M0312"
+          ],
+          "finding": "Separated availability of sensor values, progress of guarded motion and the contact condition. Verified the disturbance and coverage assumptions and the prototype limitations.",
+          "action": "expanded",
+          "destination": "12. Lyons and Hendriks — Exploiting patterns of interaction (p. 483)"
+        },
+        {
+          "unit": "12 · Appendix A · Denseness for asynchronous composition",
+          "where": "Physical PDF 526",
+          "ids": [
+            "M0305"
+          ],
+          "finding": "Checked the additive delay and maximum hold in the special periodic result. Kept it distinct from the qualitative use of a bounded but variable signal.",
+          "action": "expanded",
+          "destination": "12. Lyons and Hendriks — Exploiting patterns of interaction (p. 483)"
+        },
+        {
+          "unit": "12 · Appendix B · One-step process evolution",
+          "where": "Physical PDF 526–527",
+          "ids": [
+            "M0306",
+            "M0307",
+            "M0313"
+          ],
+          "finding": "Tracked completion and abortion separately under conditional, concurrent and disabling composition.",
+          "action": "expanded",
+          "destination": "12. Lyons and Hendriks — Exploiting patterns of interaction (p. 483)"
+        },
+        {
+          "unit": "13 Rosenschein and Kaelbling · Representation and control",
+          "where": "Physical PDF 532, 535, 539–540, 545–546, 548–549",
+          "ids": [
+            "M0314",
+            "M0315",
+            "M0316",
+            "M0317",
+            "M0318",
+            "M0319",
+            "M0320",
+            "M0321",
+            "M0322",
+            "M0323",
+            "M0324"
+          ],
+          "finding": "Checked the enumeration of the maintenance set and its cycle against the printed table. The plant control and observation examples have different moisture laws. Added the reidentification and aggregation distinction and the cost of lost observability.",
+          "action": "expanded",
+          "destination": "13. Rosenschein and Kaelbling — Representation and control (p. 515)"
+        },
+        {
+          "unit": "14 Schoppers · A space-faring rescue controller",
+          "where": "Physical PDF 579, 588–589, 591, 594–595, 602–605",
+          "ids": [
+            "M0325",
+            "M0326",
+            "M0327",
+            "M0328",
+            "M0329",
+            "M0330",
+            "M0331",
+            "M0332",
+            "M0333",
+            "M0334",
+            "M0335",
+            "M0347"
+          ],
+          "finding": "Checked the cost condition behind rapid feedback and the actual loss of tracking through sensor contention. Distinguished an observed failure and its hand-coded remedy from merely possible timing failures.",
+          "action": "expanded",
+          "destination": "14. Schoppers — A space-faring rescue controller (p. 541)"
+        },
+        {
+          "unit": "15 Shoham and Tennenholtz · Social laws, off-line design",
+          "where": "Physical PDF 614–620, 625–628",
+          "ids": [
+            "M0336",
+            "M0337",
+            "M0338",
+            "M0339",
+            "M0340",
+            "M0341",
+            "M0342",
+            "M0343",
+            "M0348",
+            "M0349",
+            "M0350",
+            "M0351",
+            "M0352"
+          ],
+          "finding": "Separated safety, universal reachability, restart costs and the complexity of finding compatible laws. Verified grid dimensions and observability assumptions.",
+          "action": "expanded",
+          "destination": "15. Shoham and Tennenholtz — Social laws, off-line design (p. 597)"
+        },
+        {
+          "unit": "15 · Appendix A · Proof sketches",
+          "where": "Physical PDF 629–631",
+          "ids": [
+            "M0344",
+            "M0345",
+            "M0346"
+          ],
+          "finding": "Rechecked why bounded search alone can leave a hard joint choice, how the number of pairs enters, and why a separate modular restriction is sufficient.",
+          "action": "expanded",
+          "destination": "15. Shoham and Tennenholtz — Social laws, off-line design (p. 597)"
+        },
+        {
+          "unit": "16 Webber and colleagues · Instructions, intentions, and expectations",
+          "where": "Physical PDF 638–646",
+          "ids": [
+            "M0353",
+            "M0354",
+            "M0355",
+            "M0356",
+            "M0357",
+            "M0358",
+            "M0359",
+            "M0360",
+            "M0361"
+          ],
+          "finding": "Distinguished a purpose that fixes motion from one that determines when waiting ends. Rechecked when a noun phrase can be resolved and which capabilities the demonstration actually implemented.",
+          "action": "expanded",
+          "destination": "16. Webber and colleagues — Instructions, intentions, and expectations (p. 619)"
+        },
+        {
+          "unit": "17 Whitehead and Lin · Reinforcement learning of non-Markov decision processes",
+          "where": "Physical PDF 659–662, 665–668, 670, 672, 675–680, 683 · Fig. 12, PDF 675 and fig. 13 with the printed comparison table, PDF 678",
+          "ids": [
+            "M0362",
+            "M0363",
+            "M0364",
+            "M0365",
+            "M0366",
+            "M0367",
+            "M0368",
+            "M0369",
+            "M0370",
+            "M0371",
+            "M0372",
+            "M0373",
+            "M0374",
+            "M0375",
+            "M0376",
+            "M0377",
+            "M0378",
+            "M0379",
+            "M0380",
+            "M0381",
+            "M0382"
+          ],
+          "finding": "Verified the sensor assumptions behind three perceptual strategies and the distinct memory interventions. The pole experiment reports a selected sample with a different ranking.",
+          "action": "expanded",
+          "destination": "17. Whitehead and Lin — Non-Markov decision processes (p. 637)"
+        },
+        {
+          "unit": "18 Brand, Prokopowicz and Elliott · From Animals to Animats review",
+          "where": "Physical PDF 689, 692–697",
+          "ids": [
+            "M0129",
+            "M0130",
+            "M0131",
+            "M0132",
+            "M0133",
+            "M0134",
+            "M0146",
+            "M0147",
+            "M0148",
+            "M0149"
+          ],
+          "finding": "Distinguished fit to return rates from characteristic errors under local vegetation reversal and from the sensorimotor capacities the simulations assume.",
+          "action": "expanded",
+          "destination": "18. Brand, Prokopowicz, and Elliott on From Animals to Animats (p. 673)"
+        },
+        {
+          "unit": "18 · Appendix A · Contents of the reviewed proceedings",
+          "where": "Physical PDF 697, 700",
+          "ids": [
+            "M0135",
+            "M0136"
+          ],
+          "finding": "This is a reproduced bibliographic listing of conference papers, with no additional test or reasoning about the models.",
+          "action": "excluded",
+          "destination": "Proceedings contents only. The critical review is retained under its authors."
+        },
+        {
+          "unit": "19 Toth · Reasoning Agents in a Dynamic World review",
+          "where": "Physical PDF 708–709, 725, 732–734, 738, 741, 743",
+          "ids": [
+            "M0137",
+            "M0138",
+            "M0139",
+            "M0140",
+            "M0141",
+            "M0142",
+            "M0143",
+            "M0144",
+            "M0145"
+          ],
+          "finding": "Recovered three distinct analytical units and the Tileworld versus Pengi contrast. Attributed the strongest claim about removal of the frame problem to Toth.",
+          "action": "expanded",
+          "destination": "19. Toth on Reasoning Agents in a Dynamic World (p. 689)"
+        },
+        {
+          "unit": "20 Smoliar · Artificial Life, Artificial Life II and video review",
+          "where": "Physical PDF 751–752, 755–757",
+          "ids": [
+            "M0150",
+            "M0151",
+            "M0152",
+            "M0153",
+            "M0154",
+            "M0160",
+            "M0161"
+          ],
+          "finding": "Recovered the distinction between inherited evaluation and mutable behavior. Separated simulation of observed behavior from emergence of a possible convention.",
+          "action": "expanded",
+          "destination": "20. Smoliar on the Artificial Life proceedings and video (p. 737)"
+        },
+        {
+          "unit": "21 Hendler · Planning and Control review",
+          "where": "Physical PDF 759, 761–762, 764–765",
+          "ids": [
+            "M0155",
+            "M0156",
+            "M0157",
+            "M0158",
+            "M0159"
+          ],
+          "finding": "Checked how the city and potential-field discussions bridge disciplines and which kinematic and integration problems the review leaves open.",
+          "action": "expanded",
+          "destination": "21. Hendler on Planning and Control (p. 745)"
+        },
+        {
+          "unit": "22 Lyons · Vision, Instruction, and Action review",
+          "where": "Physical PDF 770–771, 775–776, 779–780",
+          "ids": [
+            "M0162",
+            "M0163",
+            "M0164",
+            "M0165",
+            "M0166",
+            "M0167"
+          ],
+          "finding": "Distinguished advice as a vote from program execution and imitation as a criterion from physiological correspondence. Kept the independent WOMBAT experiment out of claims about Sonja.",
+          "action": "expanded",
+          "destination": "22. Lyons on Vision, Instruction, and Action (p. 753)"
+        }
+      ],
+      "report": "agre-rosenschein-interaction-agency.md",
+      "source_keys": [
+        "S02"
+      ]
+    },
+    "73": {
+      "title": "Lucy Suchman — Human–Machine Reconfigurations: Plans and Situated Actions (2nd ed., copyright 2007, print record 2006)",
+      "reference": "references/reference-suchman-human-machine-reconfigurations.md",
+      "length": {
+        "previous": [
+          3707,
+          3870
+        ],
+        "revised": [
+          9048,
+          9346
+        ],
+        "sections": 15,
+        "depth": "study",
+        "type": "text",
+        "estimate": 9109,
+        "comparison": [
+          8199,
+          10020
+        ],
+        "position": "within",
+        "previous_sha256": "4136b3ebe378f85eeb46e895b1548dc9e7e229ca07b70aecedd0fc612b499598",
+        "revised_sha256": "d2d86a2825afa9a3e1a68679269385bc72df4a1f574e508de06f7e1f0317d75f"
+      },
+      "scope": "Lucy Suchman, Human–Machine Reconfigurations, second edition, copyright 2007, first print-format publication 2006 in the same front matter. The second-edition preface and introduction precede 15 numbered chapters. Chapters 2–10 reproduce the 1987 intervention with later notes. Printed pp. 169–175 are image pages inside chapter 9.",
+      "gap": "The existing text recognized unequal access without showing enough of the interactional evidence. It joined the navigator accounts, compressed the planning dispute and gave little separation to the later analyses of agency, demonstration and redesign.",
+      "result": "Re-established the two historical layers, located the correction to the canoe argument and followed the actual sensing and reverse dependency checks through contrasting copier sequences. Checked every reproduced screen visually and returned to the field and design cases in the later chapters to distinguish evidence of an effect from claims of individual agency.",
+      "limits": "Selected passages in each chapter, with visual checks of the image-only displays and key transcript columns. The reported observations belong to the published studies. No independent review of original recordings, laboratory systems or underlying studies was attempted. The 1987 chapters, later notes and second-edition extensions are distinguished. Acknowledgments, reference list and index do not provide independent arguments.",
+      "plan": [
+        6700,
+        9100
+      ],
+      "why": "Retain the most discriminating cases, especially the same signal with different meanings, loss of observability and specific changes in an interaction, beside the original theoretical disputes. Give the later studies independent treatments of material, organizational and historical limits. An engineering user can consult the arguments without reproducing transcripts or every literature dispute.",
+      "chapters": [
+        {
+          "unit": "Preface to the second edition",
+          "where": "Physical PDF 13–14",
+          "ids": [
+            "M0385",
+            "M0386"
+          ],
+          "finding": "Traced the jointly produced ending of the performance in Bowers’s account and the evidential difference between bodily coordination and a record of machine settings.",
+          "action": "expanded",
+          "destination": "Two questions about the same performance"
+        },
+        {
+          "unit": "Introduction to the second edition",
+          "where": "Physical PDF 15–17, 19, 21",
+          "ids": [
+            "M0387",
+            "M0388",
+            "M0389",
+            "M0390",
+            "M0391"
+          ],
+          "finding": "Separated the earlier intervention from the later inquiry into who and what enters a description of agency. The publication page was checked visually.",
+          "action": "expanded",
+          "destination": "Two questions about the same performance"
+        },
+        {
+          "unit": "1 Readings and Responses",
+          "where": "Physical PDF 23, 25, 27, 29, 32–33, 35, 37",
+          "ids": [
+            "M0392",
+            "M0393",
+            "M0394",
+            "M0395",
+            "M0396",
+            "M0397",
+            "M0398",
+            "M0399"
+          ],
+          "finding": "Checked the advertisement, PARC observations and dispute with Vera and Simon. The correction to the canoe example recovers a positive role for planning without granting the stronger claim about control.",
+          "action": "expanded",
+          "destination": "Plans as resources and as explanations"
+        },
+        {
+          "unit": "2 Preface to the first edition",
+          "where": "Physical PDF 38–41",
+          "ids": [
+            "M0400",
+            "M0401",
+            "M0402",
+            "M0403"
+          ],
+          "finding": "Checked the exact source of the navigational contrast and the subsequent correction recorded in the second-edition note. The case concerns the use and character of plans.",
+          "action": "corrected",
+          "destination": "The work behind a route"
+        },
+        {
+          "unit": "3 Introduction to the first edition",
+          "where": "Physical PDF 43–46",
+          "ids": [
+            "M0404",
+            "M0405",
+            "M0406",
+            "M0407"
+          ],
+          "finding": "Kept separate the analyst’s interpretation, participants’ mutual achievement and the much weaker everyday adequacy of an itinerary.",
+          "action": "expanded",
+          "destination": "What participants can establish"
+        },
+        {
+          "unit": "4 Interactive Artifacts",
+          "where": "Physical PDF 49, 53, 55, 58, 60, 62–64",
+          "ids": [
+            "M0408",
+            "M0409",
+            "M0410",
+            "M0411",
+            "M0412",
+            "M0413",
+            "M0414",
+            "M0415",
+            "M0416",
+            "M0417"
+          ],
+          "finding": "Distinguished conveying designed use from appearing to account for one’s own action. Recovered the inference contributed by DOCTOR’s interlocutor and the possibility of more than one diagnosis in coaching.",
+          "action": "expanded",
+          "destination": "When a device seems to understand"
+        },
+        {
+          "unit": "5 Plans",
+          "where": "Physical PDF 67–68, 70–71, 73, 76–77, 81–82",
+          "ids": [
+            "M0418",
+            "M0419",
+            "M0420",
+            "M0421",
+            "M0422",
+            "M0423",
+            "M0424",
+            "M0425",
+            "M0426",
+            "M0427",
+            "M0428",
+            "M0429"
+          ],
+          "finding": "Checked what the execution monitor actually measures and how a request is recognized. Knowing an action’s intended effect, recognizing the completed act and predicting a method impose different requirements.",
+          "action": "expanded",
+          "destination": "Monitoring execution and recognizing a plan"
+        },
+        {
+          "unit": "6 Situated Actions",
+          "where": "Physical PDF 84–88, 90, 92–93, 96–98",
+          "ids": [
+            "M0430",
+            "M0431",
+            "M0432",
+            "M0433",
+            "M0434",
+            "M0435",
+            "M0436",
+            "M0437",
+            "M0438",
+            "M0452",
+            "M0453"
+          ],
+          "finding": "Checked the five propositions, cane and canoe examples, occasion-specific predicates, responses to random answers and the use of a convention to make an unusual act intelligible.",
+          "action": "expanded",
+          "destination": "How a common situation takes shape"
+        },
+        {
+          "unit": "7 Communicative Resources",
+          "where": "Physical PDF 103, 105, 109–110, 112–113, 116, 118, 120–122 · Printed pp. 95–99, 102–108",
+          "ids": [
+            "M0439",
+            "M0440",
+            "M0441",
+            "M0442",
+            "M0443",
+            "M0444",
+            "M0445",
+            "M0446",
+            "M0447",
+            "M0448",
+            "M0449",
+            "M0450",
+            "M0451"
+          ],
+          "finding": "Checked ordinary repair sequences, the preallocation of question rights, the transcript key and evidence for a missed shift from completed to current courses.",
+          "action": "expanded",
+          "destination": "Sequence, trouble and repair"
+        },
+        {
+          "unit": "8 Case and Methods",
+          "where": "Physical PDF 123, 125, 129–132, 134, 136–138",
+          "ids": [
+            "M0454",
+            "M0455",
+            "M0456",
+            "M0457",
+            "M0458",
+            "M0459",
+            "M0460",
+            "M0461",
+            "M0462",
+            "M0463",
+            "M0464",
+            "M0465",
+            "M0466"
+          ],
+          "finding": "Verified the comparison of instruction modes, task of the pairs, two independent records required for a validity check, columns in figure 8.2 and backward search through the requirements.",
+          "action": "expanded",
+          "destination": "Recovering the two sides of an encounter"
+        },
+        {
+          "unit": "9 Human–Machine Communication",
+          "where": "Physical PDF 139, 142–182 · Sequences I–XXIV, displays 0–11 on physical PDF 183–189",
+          "ids": [
+            "M0467",
+            "M0468",
+            "M0469",
+            "M0470",
+            "M0471",
+            "M0472",
+            "M0473",
+            "M0474",
+            "M0475",
+            "M0476",
+            "M0477",
+            "M0478",
+            "M0479",
+            "M0480",
+            "M0481",
+            "M0482",
+            "M0483",
+            "M0484",
+            "M0485",
+            "M0486",
+            "M0487",
+            "M0488",
+            "M0489",
+            "M0490",
+            "M0491",
+            "M0492",
+            "M0493",
+            "M0494",
+            "M0495",
+            "M0496",
+            "M0497",
+            "M0498",
+            "M0499",
+            "M0500",
+            "M0501",
+            "M0502",
+            "M0503",
+            "M0504",
+            "M0505",
+            "M0506",
+            "M0507",
+            "M0508"
+          ],
+          "finding": "Compared the numbered sequences and visually inspected all 12 instructional displays. The backward check can correctly skip a step, conceal a wrong action or return to an earlier display. Preserved the false alarm, garden path and local question separately.",
+          "action": "expanded",
+          "destination": "Asymmetries in the copier sequences"
+        },
+        {
+          "unit": "10 Conclusion to the first edition",
+          "where": "Physical PDF 190, 192–196, 198–200",
+          "ids": [
+            "M0509",
+            "M0510",
+            "M0511",
+            "M0512",
+            "M0513",
+            "M0514",
+            "M0515",
+            "M0516",
+            "M0517",
+            "M0518",
+            "M0519",
+            "M0520"
+          ],
+          "finding": "Verified the closure assumptions on alternative diagnoses, the criterion for a constructive error and the tension between the original claim about advance plans and the later navigational note.",
+          "action": "expanded",
+          "destination": "What a redesign could change"
+        },
+        {
+          "unit": "11 Plans, Scripts, and Other Ordering Devices",
+          "where": "Physical PDF 202–203, 205–206, 208, 210–213, 215–216, 218",
+          "ids": [
+            "M0521",
+            "M0522",
+            "M0523",
+            "M0524",
+            "M0525",
+            "M0526",
+            "M0527",
+            "M0528",
+            "M0529",
+            "M0530",
+            "M0531",
+            "M0532",
+            "M0533",
+            "M0534",
+            "M0535",
+            "M0536",
+            "M0537"
+          ],
+          "finding": "Checked the limits of inscribing a user into an artifact, local variation in a standard, craft and CAD coordination, laboratory recognition and why an admissible service log can obscure time on site.",
+          "action": "expanded",
+          "destination": "How ordering devices travel"
+        },
+        {
+          "unit": "12 Agencies at the Interface",
+          "where": "Physical PDF 220, 223–224, 226, 229, 231–234, 236–237, 239",
+          "ids": [
+            "M0538",
+            "M0539",
+            "M0540",
+            "M0541",
+            "M0542",
+            "M0543",
+            "M0544",
+            "M0545",
+            "M0546",
+            "M0547",
+            "M0548",
+            "M0549",
+            "M0550"
+          ],
+          "finding": "Separated replay of a problematic correction, animation of an affective state and affect in the experimental setting. Traced the servant ideal through software and wearable devices and the access required for environmental personalization.",
+          "action": "expanded",
+          "destination": "Access, agency and the organization of service"
+        },
+        {
+          "unit": "13 Figuring the Human in AI and Robotics",
+          "where": "Physical PDF 240, 242, 244–252, 254",
+          "ids": [
+            "M0551",
+            "M0552",
+            "M0553",
+            "M0554",
+            "M0555",
+            "M0556",
+            "M0557",
+            "M0558",
+            "M0559",
+            "M0560",
+            "M0561",
+            "M0599",
+            "M0600"
+          ],
+          "finding": "Inspected the classifier diagram and photographs. Distinguished the staged expression from the inferred state and the replayability of a record from development or repeatability of a robot.",
+          "action": "expanded",
+          "destination": "Making a recognizable human"
+        },
+        {
+          "unit": "14 Demystifications and Reenchantments of the Humanlike Machine",
+          "where": "Physical PDF 255–256, 258, 260–266, 268, 270–272",
+          "ids": [
+            "M0562",
+            "M0563",
+            "M0564",
+            "M0565",
+            "M0566",
+            "M0567",
+            "M0568",
+            "M0569",
+            "M0570",
+            "M0571",
+            "M0572",
+            "M0573",
+            "M0574",
+            "M0575",
+            "M0576",
+            "M0577",
+            "M0601"
+          ],
+          "finding": "Verified what visitors could and could not elicit, the timing of Return, the pressure pad and the later installation report. Distinguished search with a fixed stability criterion from changes in the terms of participation.",
+          "action": "expanded",
+          "destination": "What a demonstration demonstrates"
+        },
+        {
+          "unit": "15 Reconfigurations",
+          "where": "Physical PDF 274, 276–282, 284, 287–289, 291–293, 295–296, 298–300",
+          "ids": [
+            "M0578",
+            "M0579",
+            "M0580",
+            "M0581",
+            "M0582",
+            "M0583",
+            "M0584",
+            "M0585",
+            "M0586",
+            "M0587",
+            "M0588",
+            "M0589",
+            "M0590",
+            "M0591",
+            "M0592",
+            "M0593",
+            "M0594",
+            "M0595",
+            "M0596",
+            "M0597",
+            "M0598"
+          ],
+          "finding": "Checked the explicit reconsideration of an exclusively human capacity, material resistance to classification, contrasting bodily experiences, alternative readings of touch, participatory design and TGarden. Kept the issue of differential responsibility distinct from deciding sole authorship.",
+          "action": "expanded",
+          "destination": "Changing the arrangement"
+        }
+      ],
+      "report": "suchman-human-machine-reconfigurations.md",
+      "source_keys": [
+        "S04"
+      ]
+    },
+    "79": {
+      "title": "Frederick P. Brooks, Jr. — The Design of Design: Essays from a Computer Scientist (Addison-Wesley, 2010)",
+      "reference": "references/reference-brooks-design-of-design.md",
+      "length": {
+        "previous": [
+          4722,
+          4880
+        ],
+        "revised": [
+          10902,
+          11306
+        ],
+        "sections": 28,
+        "depth": "study",
+        "type": "text",
+        "estimate": 11237,
+        "comparison": [
+          10114,
+          12361
+        ],
+        "position": "within",
+        "previous_sha256": "3a1069741034795b8d0b29a8173a237e995d96dbea506e5e6dc8b13b89cd03a9",
+        "revised_sha256": "07afea8d31f4cec6b8fc6566c210d1289bacc93e61312c9130f6f1062d8ebd5a"
+      },
+      "scope": "Frederick P. Brooks, Jr., The Design of Design, Addison-Wesley, 2010. Printed pagination corresponds to physical PDF pages minus 17. Verified all 28 opening folios and chapter numbers against the PDF bookmarks and contents. Six parts include an explicitly imagined system, seven retrospective cases and a numbered recommended-reading chapter. The substantive preface is separate.",
+      "gap": "The older synthesis retained memorable advice but compressed different decision stages, the conditions on model choice, several trade-offs and the contrasting outcomes of the seven cases. It gave no independent treatment to the numbered reading chapter.",
+      "result": "Restored each essay and case as a separately addressable choice. Covered the preface and 28 numbered chapters, distinguishing the imagined workstation from tested parts, a retrospective classification from a design trace, and contemplated trade-offs from observed consequences. Recalculated the two kitchen widths and checked the machine-family lists, model diagrams, note 5 and voting thresholds against the first printing.",
+      "limits": "Close reading of selected body passages within each chapter, including image-only material and targeted diagrams. The kitchen’s unitemized six inches, the differing machine counts and the virtual memory chronology are left visible. Retrospective judgments, access patterns, forecasts and adoption claims were checked against this book only. The chapter 28 reading list records suggestions. The listed works were not independently examined.",
+      "plan": [
+        9500,
+        12600
+      ],
+      "why": "Allocate more room to the chain from design assumptions to later outcomes in the seven cases and to the failure and correction mechanisms of competing design models. Several shorter essays hinge on one distinct decision. Preserve that point without turning the essays or the reading guide into an additional catalogue. Distinguish the speculative system and personal recommendations from measured results.",
+      "chapters": [
+        {
+          "unit": "Preface",
+          "where": "Physical PDF 10–13",
+          "ids": [
+            "M0604",
+            "M0605",
+            "M0606",
+            "M0607"
+          ],
+          "finding": "Established the personal and comparative scope of the essays and the roles of systematic work and intuition, with no claim of a universal design science.",
+          "action": "expanded",
+          "destination": "Mental Model (read first)"
+        },
+        {
+          "unit": "1 The Design Question",
+          "where": "Physical PDF 21, 23–26",
+          "ids": [
+            "M0609",
+            "M0610",
+            "M0611",
+            "M0612",
+            "M0616",
+            "M0617"
+          ],
+          "finding": "Checked the shared referent across drawings, the architecture and realization distinction and the concrete disagreement over which datatype to resemble.",
+          "action": "expanded",
+          "destination": "1. The design concept and its representations"
+        },
+        {
+          "unit": "2 How Engineers Think of Design—The Rational Model",
+          "where": "Physical PDF 31, 33–34 · Fig. 2-1, PDF 32",
+          "ids": [
+            "M0613",
+            "M0614",
+            "M0615",
+            "M0618"
+          ],
+          "finding": "Verified the two branching conventions in the alarm diagram, saturating benefit and the limits of stopping early. Kept organizational uses distinct from search optimality.",
+          "action": "expanded",
+          "destination": "2. Search and its stopping point"
+        },
+        {
+          "unit": "3 What’s Wrong with This Model?",
+          "where": "Physical PDF 39, 41–44, 48, 50–51",
+          "ids": [
+            "M0619",
+            "M0620",
+            "M0621",
+            "M0622",
+            "M0623",
+            "M0624",
+            "M0625",
+            "M0626"
+          ],
+          "finding": "Disentangled uncertainty in the objective, discovery of linked choices, rough estimates, changes to priority and loss or emergence of constraints.",
+          "action": "expanded",
+          "destination": "3. When the problem changes during search"
+        },
+        {
+          "unit": "4 Requirements, Sin, and Contracts",
+          "where": "Physical PDF 58–64 · Contract conditions visually checked on PDF 62",
+          "ids": [
+            "M0627",
+            "M0628",
+            "M0629",
+            "M0630",
+            "M0631",
+            "M0632",
+            "M0639",
+            "M0640",
+            "M0641",
+            "M0774"
+          ],
+          "finding": "Confirmed traceability and continuing authority, the distinction between services and a fixed product, and exceptions to the staged building model.",
+          "action": "expanded",
+          "destination": "4. Who can commit to what"
+        },
+        {
+          "unit": "5 What Are Better Design Process Models?",
+          "where": "Physical PDF 70–75",
+          "ids": [
+            "M0633",
+            "M0634",
+            "M0635",
+            "M0636",
+            "M0637",
+            "M0638",
+            "M0642"
+          ],
+          "finding": "Checked where co-evolution leaves a gap in contracting, the conditions for prestige-based selection, and the difference between Boehm’s diagram and the author’s suggested commitments.",
+          "action": "expanded",
+          "destination": "5. Learning, selection and risk"
+        },
+        {
+          "unit": "6 Collaboration in Design",
+          "where": "Physical PDF 85, 87–90, 93, 95, 97–99",
+          "ids": [
+            "M0643",
+            "M0644",
+            "M0645",
+            "M0646",
+            "M0647",
+            "M0648",
+            "M0649",
+            "M0650",
+            "M0651",
+            "M0772",
+            "M0773"
+          ],
+          "finding": "Distinguished collaborative discovery, large reviews and pairs from authority to change the shared design. Checked the limits of the partition and the independent System/360 design competition.",
+          "action": "expanded",
+          "destination": "6. Sharing decisions and responsibility"
+        },
+        {
+          "unit": "7 Telecollaboration",
+          "where": "Physical PDF 108–113, 115",
+          "ids": [
+            "M0652",
+            "M0653",
+            "M0654",
+            "M0655",
+            "M0656",
+            "M0657",
+            "M0662",
+            "M0663",
+            "M0664",
+            "M0671"
+          ],
+          "finding": "Separated technical interface compatibility, face-to-face history and rapid clarification. Rechecked the CAD release mismatch and the explicit exception to downward compatibility on p. 92.",
+          "action": "expanded",
+          "destination": "7. What has to travel between sites"
+        },
+        {
+          "unit": "8 Rationalism versus Empiricism in Design",
+          "where": "Physical PDF 123–126",
+          "ids": [
+            "M0658",
+            "M0659",
+            "M0660",
+            "M0661"
+          ],
+          "finding": "Recovered the distinction between first-run success and prior desk simulation, the limited contribution of proof, and the rationale for independent scrutiny and tests.",
+          "action": "expanded",
+          "destination": "8. What each test can establish"
+        },
+        {
+          "unit": "9 User Models—Better Wrong than Vague",
+          "where": "Physical PDF 131–133",
+          "ids": [
+            "M0665",
+            "M0666",
+            "M0667",
+            "M0672"
+          ],
+          "finding": "Traced an unplanned conflict between batch and terminal use to implicit assumptions. The scheduling example shows which uncertainties warrant collecting more evidence.",
+          "action": "expanded",
+          "destination": "9. Which assumptions deserve a measurement"
+        },
+        {
+          "unit": "10 Inches, Ounces, Bits, Dollars—The Budgeted Resource",
+          "where": "Physical PDF 138–140 · Image-only text on PDF 137 and printed result on PDF 139",
+          "ids": [
+            "M0668",
+            "M0669",
+            "M0670"
+          ],
+          "finding": "Checked the possible joint constraints and the change from bytes to disk accesses. The performance number is a simulation result.",
+          "action": "expanded",
+          "destination": "10. A budget that changes its unit"
+        },
+        {
+          "unit": "11 Constraints Are Friends",
+          "where": "Physical PDF 145–149, 151 · Figs. 11-2 to 11-4, physical PDF 147–149 and text on PDF 150",
+          "ids": [
+            "M0673",
+            "M0674",
+            "M0675",
+            "M0676",
+            "M0677",
+            "M0678"
+          ],
+          "finding": "Verified the supplied, proposed and delivered topologies against three diagrams. Distinguished lower assessed reliability and operating costs from the bid price, and a general sketch from a strong general design.",
+          "action": "expanded",
+          "destination": "11. When to challenge a constraint"
+        },
+        {
+          "unit": "12 Esthetics and Style in Technical Design",
+          "where": "Physical PDF 158, 160–161, 163, 165–166",
+          "ids": [
+            "M0679",
+            "M0680",
+            "M0681",
+            "M0682",
+            "M0683",
+            "M0684"
+          ],
+          "finding": "Recovered a test of consistency from what a user can predict, the three derived principles, the cost of extreme parsimony and the role of a local style supplement.",
+          "action": "expanded",
+          "destination": "12. Logical beauty and consistent choices"
+        },
+        {
+          "unit": "13 Exemplars in Design",
+          "where": "Physical PDF 171, 173–180",
+          "ids": [
+            "M0685",
+            "M0686",
+            "M0687",
+            "M0688",
+            "M0689",
+            "M0690",
+            "M0695",
+            "M0696",
+            "M0697",
+            "M0698",
+            "M0706"
+          ],
+          "finding": "Distinguished the Atlas mechanism from its extension and recovered the progression from collecting precedents through criticism and comparison. The minicomputer example adds institutional control as an outcome.",
+          "action": "expanded",
+          "destination": "13. How to read a predecessor"
+        },
+        {
+          "unit": "14 How Expert Designers Go Wrong",
+          "where": "Physical PDF 185, 187–190",
+          "ids": [
+            "M0691",
+            "M0692",
+            "M0693",
+            "M0694",
+            "M0699",
+            "M0700",
+            "M0707"
+          ],
+          "finding": "Checked the change from independent scheduler commands to a schedule-time programming language and the hidden imperative force of declaration parameters. Kept the alternative design hypothetical.",
+          "action": "expanded",
+          "destination": "14. How expertise can hide a change of task"
+        },
+        {
+          "unit": "15 The Divorce of Design",
+          "where": "Physical PDF 193–197",
+          "ids": [
+            "M0701",
+            "M0702",
+            "M0703",
+            "M0704",
+            "M0705",
+            "M0708",
+            "M0709"
+          ],
+          "finding": "Separated the need to experience use repeatedly from consultation with implementers. Kept the dependence of console adoption on software support and the delayed discovery of fatigue.",
+          "action": "expanded",
+          "destination": "15. Learning from use and construction"
+        },
+        {
+          "unit": "16 Representing Designs’ Trajectories and Rationales",
+          "where": "Physical PDF 202, 204–211, 214–215",
+          "ids": [
+            "M0710",
+            "M0711",
+            "M0712",
+            "M0713",
+            "M0714",
+            "M0715",
+            "M0716",
+            "M0717",
+            "M0718",
+            "M0719",
+            "M0720",
+            "M0747"
+          ],
+          "finding": "Restored Sharif Razzaque’s attribution and checked how a retrospective tree conceals earlier assignments. Kept the DRed adoption comparison distinct from the house reconstruction.",
+          "action": "expanded",
+          "destination": "16. Reconstructing a design while it changes"
+        },
+        {
+          "unit": "17 A Computer Scientist’s Dream System for Designing Houses—Mind to Machine",
+          "where": "Physical PDF 222–224, 226, 228, 230, 233 · Figs. 17-2 and 17-3, PDF 231–232",
+          "ids": [
+            "M0721",
+            "M0722",
+            "M0723",
+            "M0724",
+            "M0725",
+            "M0726",
+            "M0727"
+          ],
+          "finding": "Separated a library of provisional defaults from accepted choices and checked actual prototype controls against the proposed integration.",
+          "action": "expanded",
+          "destination": "17. An imagined system for expressing intentions"
+        },
+        {
+          "unit": "18 A Computer Scientist’s Dream System for Designing Houses—Machine to Mind",
+          "where": "Physical PDF 237, 239, 241–242",
+          "ids": [
+            "M0728",
+            "M0729",
+            "M0730",
+            "M0731"
+          ],
+          "finding": "Distinguished views for drawing, checking, returning to interrupted work and acoustic exploration. Preserved the speculative status and absence of a clear haptic use.",
+          "action": "expanded",
+          "destination": "18. An imagined system for examining consequences"
+        },
+        {
+          "unit": "19 Great Designs Come from Great Designers",
+          "where": "Physical PDF 250–254, 256",
+          "ids": [
+            "M0732",
+            "M0733",
+            "M0734",
+            "M0735",
+            "M0736",
+            "M0737"
+          ],
+          "finding": "Restored the distinction between protection of initial work and scrutiny before release. Forecasts have different standing for an unprecedented design and a successor.",
+          "action": "expanded",
+          "destination": "19. What a product process can protect"
+        },
+        {
+          "unit": "20 Where Do Great Designers Come From?",
+          "where": "Physical PDF 262–264, 266–268, 270–271",
+          "ids": [
+            "M0738",
+            "M0739",
+            "M0740",
+            "M0741",
+            "M0742",
+            "M0743",
+            "M0744",
+            "M0745",
+            "M0746"
+          ],
+          "finding": "Rechecked portfolio-based selection, authority and status, deliberately varied work, protection of uninterrupted effort and the dated journal for the floor-plan exercise.",
+          "action": "expanded",
+          "destination": "20. How a designer learns"
+        },
+        {
+          "unit": "21 Case Study: Beach House “View/360”",
+          "where": "Physical PDF 277, 279–280, 282–286, 288, 290–293 · Also Worked Example, visual checks of brief and elevations on PDF 278 and 286",
+          "ids": [
+            "M0748",
+            "M0749",
+            "M0750",
+            "M0751",
+            "M0752",
+            "M0753",
+            "M0754",
+            "M0755",
+            "M0756",
+            "M0757",
+            "M0758",
+            "M0759",
+            "M0760",
+            "M0785",
+            "M0786",
+            "M0787",
+            "M0788",
+            "M0789",
+            "M0790",
+            "M0791",
+            "M0792"
+          ],
+          "finding": "Verified the 660-inch allowance and why two shower decisions weakened the case for a west deck without removing the ventilation need. Distinguished the missed cross-plan check from differential settlement and corrosion in use.",
+          "action": "expanded",
+          "destination": "21. View/360 and the limits of a successful concept"
+        },
+        {
+          "unit": "22 Case Study: House Wing Addition",
+          "where": "Physical PDF 297, 300, 302, 305–307, 309–311 · Figs. 22-3 and 22-4, PDF 304 and 308",
+          "ids": [
+            "M0761",
+            "M0762",
+            "M0763",
+            "M0764",
+            "M0765",
+            "M0766",
+            "M0767",
+            "M0768",
+            "M0769",
+            "M0770",
+            "M0771"
+          ],
+          "finding": "Reconstructed the discovery of a lost use in the winter gathering, the sleeping constraint, the disposition of both studies and the built circulation problem. The music and living spaces ultimately worked in either direction.",
+          "action": "expanded",
+          "destination": "22. Trading rooms against a hillside"
+        },
+        {
+          "unit": "23 Case Study: Kitchen Remodeling",
+          "where": "Physical PDF 315–316, 318–321, 323, 325–327 · Figs. 23-1 and 23-2 and printed p. 302, PDF 318–319 and 321",
+          "ids": [
+            "M0775",
+            "M0776",
+            "M0777",
+            "M0778",
+            "M0779",
+            "M0780",
+            "M0781",
+            "M0782",
+            "M0783",
+            "M0784",
+            "M0793"
+          ],
+          "finding": "Recomputed the five minima and verified the six-inch mismatch before and after the 44-inch aisle change against the original image. Preserved the different conclusions for the first plan, robust conclusion for the second, and specifically bounded transfer from the maze test.",
+          "action": "corrected",
+          "destination": "23. The kitchen in use"
+        },
+        {
+          "unit": "24 Case Study: System/360 Architecture",
+          "where": "Physical PDF 331, 333–345 · Also pp. 76 and 92 under 6–7, PDF 329 and 342–346 for data paths and endnote",
+          "ids": [
+            "M0794",
+            "M0795",
+            "M0796",
+            "M0797",
+            "M0798",
+            "M0799",
+            "M0800",
+            "M0801",
+            "M0802",
+            "M0803",
+            "M0804",
+            "M0805",
+            "M0806",
+            "M0807",
+            "M0808",
+            "M0809",
+            "M0810",
+            "M0845",
+            "M0846"
+          ],
+          "finding": "Qualified a claim of universal compatibility against the different rosters and Model 20 exception. Distinguished emulation from architectural agreement, the representation decision from the case for decimal, and a suggested single-word fit from the actual representation in note 5.",
+          "action": "corrected",
+          "destination": "24. A family with a common architecture"
+        },
+        {
+          "unit": "25 Case Study: IBM Operating System/360",
+          "where": "Physical PDF 349–360 · Also chapter 10, p. 122 and chapter 24 chronology on p. 323",
+          "ids": [
+            "M0811",
+            "M0812",
+            "M0813",
+            "M0814",
+            "M0815",
+            "M0816",
+            "M0817",
+            "M0818",
+            "M0819",
+            "M0820",
+            "M0821",
+            "M0822",
+            "M0823",
+            "M0824",
+            "M0825",
+            "M0826"
+          ],
+          "finding": "Recovered the package target change from 16K to 64K as distinct from the 32K design point, protected transfer of control, four access patterns, physical deadline, mutable internal control blocks and proposed changes. Preserved the tension in virtual memory dates without assigning installations a date.",
+          "action": "expanded",
+          "destination": "25. What OS/360 could postpone"
+        },
+        {
+          "unit": "26 Case Study: Book Design of Computer Architecture: Concepts and Evolution",
+          "where": "Physical PDF 365–369",
+          "ids": [
+            "M0827",
+            "M0828",
+            "M0829",
+            "M0830",
+            "M0831",
+            "M0832",
+            "M0833"
+          ],
+          "finding": "Confirmed the exclusion of speed from the compatibility criterion and the value to the authors of executing their descriptions despite uncertain uptake. A reference structure is a poor record of the original search.",
+          "action": "expanded",
+          "destination": "26. A book that teaches choices"
+        },
+        {
+          "unit": "27 Case Study: A Joint Computer Center Organization: Triangle Universities Computation Center",
+          "where": "Physical PDF 373–381 · Original organization chart on PDF 371",
+          "ids": [
+            "M0834",
+            "M0835",
+            "M0836",
+            "M0837",
+            "M0838",
+            "M0839",
+            "M0840",
+            "M0841",
+            "M0842",
+            "M0844"
+          ],
+          "finding": "Verified board versus staff, directors versus delegations, the strict greater-than threshold, escalation by letter and the unspecified use threshold for a later seat. Recorded changing economic premises.",
+          "action": "expanded",
+          "destination": "27. Decision rights in a joint center"
+        },
+        {
+          "unit": "28 Recommended Reading",
+          "where": "Physical PDF 384–386",
+          "ids": [
+            "M0843"
+          ],
+          "finding": "Located the observations on search, intrinsic design difficulty, empirical work, the co-designer as observer and Royce’s actual stance as reported by Brooks. Kept a question-led selection, without implying fresh checks of those other works.",
+          "action": "compressed",
+          "destination": "28. Choosing what to study next"
+        }
+      ],
+      "report": "brooks-design-of-design.md",
+      "source_keys": [
+        "S10"
+      ]
+    }
+  },
+  "edition_ids": [
+    "M0001",
+    "M0002",
+    "M0126",
+    "M0383",
+    "M0384",
+    "M0602",
+    "M0603",
+    "M0608"
+  ],
+  "decisions": {
+    "expanded": 90,
+    "corrected": 5,
+    "compressed": 3,
+    "excluded": 2
+  }
+}

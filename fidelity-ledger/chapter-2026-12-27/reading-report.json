@@ -1,0 +1,34 @@
+{
+  "S01": {
+    "unique_lines": 3091,
+    "repeated_lines": 142,
+    "input_tokens": 48721,
+    "unresolved": [],
+    "coverage_fraction": 0.18845262772832583,
+    "budget_alert": true
+  },
+  "S02": {
+    "unique_lines": 5169,
+    "repeated_lines": 0,
+    "input_tokens": 89029,
+    "unresolved": [],
+    "coverage_fraction": 0.14173681757108778,
+    "budget_alert": true
+  },
+  "S04": {
+    "unique_lines": 4308,
+    "repeated_lines": 12,
+    "input_tokens": 64404,
+    "unresolved": [],
+    "coverage_fraction": 0.3286793316548409,
+    "budget_alert": true
+  },
+  "S10": {
+    "unique_lines": 4897,
+    "repeated_lines": 0,
+    "input_tokens": 64009,
+    "unresolved": [],
+    "coverage_fraction": 0.3423278573925201,
+    "budget_alert": true
+  }
+}

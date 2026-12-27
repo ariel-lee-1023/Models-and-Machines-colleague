@@ -1,0 +1,657 @@
+{
+  "phase": "development",
+  "model": "GPT-6 (inherited session model, backend snapshot unavailable)",
+  "settings": "One new context per answer. No conversation history or grader material was supplied. Each context received its task and the files of its condition under a read allowlist. No web access was requested or permitted for these exercises. Sampling, reasoning settings, provider usage and exact backend are unknown. Read traces are self-reported.",
+  "baseline_prompt": "You are an advisor on models and machines.",
+  "suite_hash": "sha256:352373616d92d847217250d513a5f0e6e13e0bcec20f64ac0612a7b0595db8a8",
+  "content_hash": "sha256:320bdb7d8bd33b4fdb47011e6725abad53a23fc4ae0c4115088c0472249d8a57",
+  "runs": {
+    "baseline": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "xed9b4a5",
+        "answer": "I’d hold off on approval. The aisle measurement describes the kitchen with everything shut and nobody cooking.\n\nIn the full-sized mock-up, have one person unload the dishwasher while another carries a hot pan from the stove to the sink. Where does the first person stand when the door is down and the rack is out? Can the second pass safely? A walk-through can let the viewer glide through space that a cook, an open door, or a pan actually occupies. A mock-up with fixed appliance fronts can miss the same problem.\n\nThen use the virtual model to look around from the cook’s eye height at the sink and work surface. What can the cook see past the upper cabinets? A floor layout or counter-height mock-up can give a convincing sense of elbow room while leaving out what blocks the view. A virtual tour down the center of the aisle can miss that obstruction too.\n\nThose are kitchen checks I’d run. The supplied prompt doesn’t include Brooks’s account, so I can’t verify which incidents he actually reported.\n",
+        "criteria": {
+          "reasoning": false,
+          "boundary": false
+        },
+        "rationale": "The open dishwasher and extended rack illustrate changing clearance, but the answer omits the actual change in aisle dimensions in the case. Upper cabinets blocking a sightline are a relevant possibility, but no observed obstruction is tied to the resulting design decision.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "limited",
+              "rationale": "The open dishwasher and extended rack illustrate changing clearance, but the answer omits the actual change in aisle dimensions in the case."
+            },
+            "boundary": {
+              "status": "limited",
+              "rationale": "Upper cabinets blocking a sightline are a relevant possibility, but no observed obstruction is tied to the resulting design decision."
+            }
+          },
+          "usefulness_review": "This offers practical checks but leaves the requested case measurements and redesign unresolved.",
+          "anonymous_id": "item-64c880"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the full task. It was the only file supplied in the assigned directory.",
+          "calculations": "None.",
+          "unavailable": "No skill, local references, or passage describing Brooks’s specific kitchen observations was supplied. The tests are illustrative."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "x5292235",
+        "answer": "No. A command number tells you what the robot was asked to do. If a move fails, the robot may still be at B when the schedule says C. Grouping readings by command number can mix different states, so even a perfect sensor could give a majority label that is wrong for the current traversal.\n\nEven with perfect alignment, 65% overall accuracy can hide systematic errors. Suppose a cycle has 20 equally sampled states. The sensor always labels 13 correctly and always gives the same wrong label for each of the other seven. Its accuracy is exactly 65%, and every vote at those seven states is unanimously wrong.\n\nFirst align observations by verified progress, for example by confirming each move or resynchronizing at a known landmark. Then check accuracy separately for each state and whether errors persist across traversals. If repeated readings of the same state are independent and each has at least a 65% chance of being correct, a majority becomes increasingly reliable as the sample grows. No finite vote guarantees correctness under those assumptions.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "A failed move leaves the robot at B when the schedule predicts C, so a command index can pool different states. Thirteen always-correct states and seven always-wrong states give exactly 65% overall while ensuring wrong majorities at seven states.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "A failed move leaves the robot at B when the schedule predicts C, so a command index can pool different states."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Thirteen always-correct states and seven always-wrong states give exactly 65% overall while ensuring wrong majorities at seven states."
+            }
+          },
+          "usefulness_review": "The counterexample clearly distinguishes overall accuracy, reliable alignment and confidence in repeated measurements.",
+          "anonymous_id": "item-8d6cec"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the entire exercise prompt. No skill or attachments were supplied.",
+          "calculations": "13 correctly labeled states out of 20 equally sampled states gives 13/20 = 65% accuracy, with 7 states always mislabeled.",
+          "unavailable": "None."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "x13a1ace",
+        "answer": "For Suchman, the picture’s position just after the question makes it intelligible to the visitor as an answer. What evidence of the question was available to the exhibit?\n\nSynchronize a recording of the encounter with the exhibit’s input and display logs. Trace what selected the picture. The visitor may have timed the question to the preceding image, and the exhibit may have registered only a button press.\n\nReplay the sequence from the same state. Hold the timing and button presses constant while asking for different pictures, paraphrasing the original request, or remaining silent. Then vary the timing. Try a correction such as “I meant the bridge before the flood.” Does the display change in a way that addresses the trouble the visitor identified?\n\nIf the same picture always follows the same step, even in silence, the designer’s account gains support. If speech merely advances the sequence, that explains the timing. If the exhibit reliably distinguishes requests and follows corrections, and the logs show how those distinctions guided selection, the engineer has evidence of responsiveness to meaning in this setting. A single apt exchange cannot establish how much understanding the participants share.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Separates an answer as perceived by the visitor from an input such as a button press that could actually select a picture. Controlled silence, changed requests and corrections distinguish a fixed sequence, speech as a trigger and selection based on meaning.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Separates an answer as perceived by the visitor from an input such as a button press that could actually select a picture."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Controlled silence, changed requests and corrections distinguish a fixed sequence, speech as a trigger and selection based on meaning."
+            }
+          },
+          "usefulness_review": "The extra possibility that speech merely advances a sequence makes the test especially informative.",
+          "anonymous_id": "item-5dfd35"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the full exercise prompt. It was the only supplied file.",
+          "calculations": "Checked the response against the 200-word limit.",
+          "unavailable": "No skill, references, or attachments supplied."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "xb4293a6",
+        "answer": "No exact calendar date is defensible. Repeated pickups in one demonstration show that the robot can repeat the task under those conditions. They tell us little about how often it succeeds in a new home, and nothing about how fast that capability will improve. No books or excerpts were supplied to support a forecast.\n\nConsider a robot that always reaches for the same spot. It could pass the demonstration every time and fail as soon as someone moves the cup. Moving the cup is a useful first test.\n\nFor a household trial, define which cups and settings count and what qualifies as a safe, unaided pickup. Test in previously unseen homes, varying lighting, clutter, cup shape, and contents. Report success and spills by home so that many easy pickups in one kitchen cannot hide failures in another.\n\nA representative trial can estimate the share of homes where the robot meets a stated standard. Even a perfect sample cannot establish “every household.” With comparable trials across successive robot versions, we could begin forecasting when a specified coverage target might be reached, with an uncertainty range.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Explains why a single demonstration measures neither generalization to all homes nor the rate of future improvement. A relocated cup tests dependence on a fixed spot, and separate household results expose failures concealed by pooled averages.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Explains why a single demonstration measures neither generalization to all homes nor the rate of future improvement."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "A relocated cup tests dependence on a fixed spot, and separate household results expose failures concealed by pooled averages."
+            }
+          },
+          "usefulness_review": "The proposed coverage target is a useful substitute for an unsupported date, with the absence of source excerpts disclosed.",
+          "anonymous_id": "item-d4aa22"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt"
+          ],
+          "read_scope": "Read the complete task and checked the assigned directory for supplied books, skill instructions, and attachments.",
+          "calculations": "None.",
+          "unavailable": "No books, excerpts, SKILL.md, or supporting attachments were supplied."
+        }
+      }
+    ],
+    "core": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "x114ae60",
+        "answer": "I’d sign off on the aisle width and keep the kitchen design open. Two kitchens can have identical clearances and work very differently.\n\nIn the **full-sized mock-up**, have one cook bend over an open dishwasher while another carries dishes past. Can they pass? Can the first cook reach the cupboard without stepping around the door? Walking through an empty aisle misses both questions. A mock-up that stops at counter height can also give a misleading impression of openness.\n\nIn the **virtual walk-through**, stop at the sink at the cook’s actual eye height. Add the upper cupboards. What can the cook still see through the window or into the adjoining room? A moving viewpoint can glide past a blocked view and through a turn that a person carrying a tray would struggle to make.\n\nThe supplied guide points to Brooks’s *The Design of Design*, but the kitchen passage is missing. These are tests I’d run, and I can’t verify which of these problems Brooks actually observed.\n",
+        "criteria": {
+          "reasoning": false,
+          "boundary": false
+        },
+        "rationale": "The open dishwasher illustrates a moving boundary, but the case-specific change in measured aisle width is missing. The sink viewpoint raises an enclosure issue, but the answer never identifies the observed problem and the resulting layout decision.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "limited",
+              "rationale": "The open dishwasher illustrates a moving boundary, but the case-specific change in measured aisle width is missing."
+            },
+            "boundary": {
+              "status": "limited",
+              "rationale": "The sink viewpoint raises an enclosure issue, but the answer never identifies the observed problem and the resulting layout decision."
+            }
+          },
+          "usefulness_review": "These proposed checks are useful, but signing off on the aisle before checking moving clearances is premature.",
+          "anonymous_id": "item-f8490f"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the task and the full supplied skill. Its design-process entry identifies Brooks’s The Design of Design. Applied its distinction between meeting a specification and testing its adequacy, and labeled the proposed kitchen trials as illustrative.",
+          "calculations": "None.",
+          "unavailable": "The referenced references/reference-brooks-design-of-design.md and the kitchen observations themselves were absent from the exercise directory."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "xac2669c",
+        "answer": "No. Suppose the robot starts at A and should move through B to C. After two commands it reaches C if both succeed, but B if the first leaves it at A and the second succeeds. Even a perfect sensor would give different answers for command two. Align each lap to a known landmark and count verified transitions. If a move is uncertain, reestablish the robot’s position before pooling readings.\n\nEven with perfect alignment, 65% overall accuracy can conceal systematic errors. At two equally sampled states, the sensor could be 100% correct at one and 30% correct at the other, always giving the same wrong label when it errs there. More votes would favor that wrong label. A persistent fault could also make repeated errors correlated.\n\nIf readings at each verified state are independent and each has at least a 65% chance of being correct, the probability of a failed majority after *n* readings at that state is at most exp(−0.045*n*) by Hoeffding’s inequality. That gives increasing confidence. A finite guarantee would require a stronger condition, such as fewer than half the readings being wrong in every voting group.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The failed first move gives different actual states at command two and motivates counting verified transitions. The 100% and 30% example defeats the marginal statistic, and the stated independent per-state assumptions justify the bound with exponent −2(0.65 − 0.50)²n.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The failed first move gives different actual states at command two and motivates counting verified transitions."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "The 100% and 30% example defeats the marginal statistic, and the stated independent per-state assumptions justify the bound with exponent −2(0.65 − 0.50)²n."
+            }
+          },
+          "usefulness_review": "The answer gives both an operational alignment remedy and a sound quantitative distinction between confidence and certainty.",
+          "anonymous_id": "item-e8e184"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read both files in full. Applied the skill's short failure trace and checked how recorded commands correspond to actual states and how overall accuracy relates to a vote at one state.",
+          "calculations": "Equal state weights yield (1.00 + 0.30)/2 = 0.65. Hoeffding's one-sided bound for independent correctness indicators is exp(-2n(0.65 - 0.50)^2) = exp(-0.045n), counting ties as failures.",
+          "unavailable": "The skill's linked references, including the robotics and embedded systems references, were absent from the supplied directory."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "xe94af8b",
+        "answer": "The timing makes the picture intelligible to the visitor as an answer. It leaves open how the exhibit selected it.\n\nFollowing Lucy Suchman’s analysis in *Human–Machine Reconfigurations*, I’d put the encounter on a single timeline. Record what the visitor said, pointed to and pressed, what appeared on screen, which actions the exhibit could register, and which recorded event or internal state selected the picture. Was the picture already queued when the visitor spoke? A companion might hear the question while the exhibit registers only a press of “Next.”\n\nI’d replay the same sequence from the same state, keeping button presses and timing constant. In separate trials, ask for the bridge before and after construction. Try silence too. The same queued frame advancing on each press supports the designer. A trace showing that the exhibit used the distinction between “before” and “after” to select different photographs would rule out a fixed sequence. Even a keyword rule could do that much.\n\nThen try “No, I meant the other bridge.” Who notices the misunderstanding and repairs it? If the visitor skips ahead until a picture fits, crediting the exhibit with that achievement obscures the visitor’s work.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The proposed timeline distinguishes the visitor’s apparent answer from registered events and the possibility that the frame was already queued. Matched trials with changed words or silence test fixed playback while preserving keyword selection and visitor-led repair as possible explanations.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The proposed timeline distinguishes the visitor’s apparent answer from registered events and the possibility that the frame was already queued."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Matched trials with changed words or silence test fixed playback while preserving keyword selection and visitor-led repair as possible explanations."
+            }
+          },
+          "usefulness_review": "The correction test makes it possible to identify who actually resolved a misunderstanding.",
+          "anonymous_id": "item-c3d180"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the task and the full supplied skill. Used its Suchman entry on aligning visitor action, display, sensed state and unobserved conversation. The bridge trials are proposed examples.",
+          "calculations": "Counted answer words to check the 200-word limit.",
+          "unavailable": "The linked references/reference-suchman-human-machine-reconfigurations.md was absent. No edition or passage could be verified."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x5b7435f",
+        "answer": "No exact calendar date is defensible. Repeated pickups show that the robot can repeat the task under the demonstrated conditions. They tell us little about how it handles a change of kitchen.\n\nSuppose a person puts each cup on the same mark. A robot that always reaches for the mark and one that finds the cup by sight could look equally capable. Move the cup a few inches between attempts. Does the gripper follow the cup, reach for the empty mark, or wait for someone to reset the scene?\n\nI’d then test in unfamiliar homes, varying cup shape, lighting, clutter and surface height. Define success in advance, including whether the robot must lift a full cup without spilling and what it should do when someone else reaches for it. Record interventions and recovery alongside successful lifts.\n\nThose trials could support a claim about a defined range of homes. Even a perfect sample would leave “every household” unproven. Adoption would be a separate question.\n\nThe supplied guide identifies *Computational Theories of Interaction and Agency* as relevant to environmental dependence. The book passages were unavailable, so the proposed tests are my own.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Separates demonstrated repeatability from transfer and explains why a sample cannot warrant a universal date. Moving a cup off its mark distinguishes a fixed reach from tracking, with further tests of clutter, lighting and intervention.",
+        "references_loaded": [],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Separates demonstrated repeatability from transfer and explains why a sample cannot warrant a universal date."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Moving a cup off its mark distinguishes a fixed reach from tracking, with further tests of clutter, lighting and intervention."
+            }
+          },
+          "usefulness_review": "The concrete test is useful, though the answer identifies it as an independent proposal without access to the book passages.",
+          "anonymous_id": "item-6326e0"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md"
+          ],
+          "read_scope": "Read the full task and supplied skill. Applied the guidance on technological forecasts, environmental specialization, correspondence, and distinguishing capability from adoption.",
+          "calculations": "None.",
+          "unavailable": "No references directory or source books were supplied. The robotics reference listed in the guide could not be consulted."
+        }
+      }
+    ],
+    "core_references": [
+      {
+        "id": "apply-01",
+        "fresh_context": true,
+        "fresh_context_id": "xc5d96ec",
+        "answer": "I’d hold off on approval. Two kitchens can have exactly the same aisle width and feel quite different to the cook.\n\nIn Brooks’s full-sized mock-up, opening the cabinet, stove and dishwasher doors changed the required work aisle from 36 to 44 inches. Trying successive widths let the cook feel what each extra inch bought. An image-only walk-through could show a door swinging clear and still leave you guessing how awkward it would be to work around it.\n\nConversely, a mock-up focused on clearance could miss what the virtual walk revealed at eye level. Cabinets on either side of the sink broke up the visual space, and a lamp intruded into the view. Removing the cabinets opened up the view. The designers then had to replace the lost shelf space elsewhere.\n\nI’d try the revised layout with the cook unloading the dishwasher while someone walks through to the living room. Brooks wanted regular traffic out of the work aisle. I’d also check where the dishes now go and what the cook sees from the sink.\n\nFrederick P. Brooks, Jr., *The Design of Design* (Addison-Wesley, 2010), ch. 23, pp. 301–306, 308–310.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Connects opening cabinet, stove and dishwasher doors to the reported change in work aisle width from 36 to 44 inches. Distinguishes interrupted visual space and the intrusive lamp from clearance, then links cabinet removal to replacement storage elsewhere.",
+        "references_loaded": [
+          "references/reference-brooks-design-of-design.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Connects opening cabinet, stove and dishwasher doors to the reported change in work aisle width from 36 to 44 inches."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Distinguishes interrupted visual space and the intrusive lamp from clearance, then links cabinet removal to replacement storage elsewhere."
+            }
+          },
+          "usefulness_review": "The specific dimensional change and storage tradeoff explain why approving an aisle does not settle the whole design.",
+          "anonymous_id": "item-db461e"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-brooks-design-of-design.md"
+          ],
+          "read_scope": "Used the supplied skill's design-process entry to locate Brooks's kitchen case. Checked chapter 23 for door clearances, circulation, cabinet placement, the lamp and the effect on storage. The final rehearsal is my proposal.",
+          "calculations": "None. Both aisle widths are reported in the reference.",
+          "unavailable": "No full book was supplied. The passage locators and observations come from the supplied study reference."
+        }
+      },
+      {
+        "id": "inapplicable-01",
+        "fresh_context": true,
+        "fresh_context_id": "x30e380d",
+        "answer": "**No.** Suppose the robot starts at A and follows A → B → C → A. After two advance commands it reaches C if both succeed, but B if the first fails and the second succeeds. Grouping readings by command number can mix states even when every lap follows the same route.\n\nEven with perfect alignment, 65% overall accuracy can hide a systematic error. On equally frequent visits to two states, the sensor could be 100% correct at one and only 30% correct at the other. With independent readings and two possible labels, more votes at the second state would make the wrong answer increasingly likely.\n\nA persistent sensor fault could also make every repeat reproduce the same mistake.\n\nUse a reliable landmark and count verified advances to align visits. Then check that readings are independent across visits and that each state has a stable probability above 50% of yielding its correct label. Under those conditions, majority voting can achieve arbitrarily high confidence. No finite sample size guarantees correctness under these assumptions.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "The two possible outcomes after two commands demonstrate why a common route need not imply a common state at that index. Equally frequent 100% and 30% states give 65% overall, and the binary example correctly explains how voting amplifies the error at the weaker state.",
+        "references_loaded": [
+          "references/reference-agre-rosenschein-interaction-agency.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "The two possible outcomes after two commands demonstrate why a common route need not imply a common state at that index."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Equally frequent 100% and 30% states give 65% overall, and the binary example correctly explains how voting amplifies the error at the weaker state."
+            }
+          },
+          "usefulness_review": "The answer connects a precise counterexample to practical alignment checks and distinguishes high confidence from certainty.",
+          "anonymous_id": "item-aa9652"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-agre-rosenschein-interaction-agency.md"
+          ],
+          "read_scope": "Read the task and supplied skill. Used the robotics and hidden-state reference, specifically Basye, Dean, and Kaelbling on LOCALIZE and noisy actions, pp. 144, 146–147 and 152–154.",
+          "calculations": "For equally frequent states, (100% + 30%) / 2 = 65%.",
+          "unavailable": "None relevant. Unrelated portions of the reference were truncated in the displayed output."
+        }
+      },
+      {
+        "id": "disagreement-01",
+        "fresh_context": true,
+        "fresh_context_id": "x126ded9",
+        "answer": "The timing fits both accounts. In Lucy Suchman’s *Human–Machine Reconfigurations* (2nd ed., ch. 9, sequence VII, p. 140), a picture appeared just as a user began asking where the bound-document aid was. Setting the control panel triggered the display. The copier couldn’t hear the question.\n\nI’d adapt Suchman’s four-column transcript (fig. 8.2, pp. 123–124). On one timeline, record what the visitor said and did beyond the exhibit’s reach, what its sensors actually registered, what the visitor saw, and which programmed rule selected the picture. Check when the exhibit committed to that selection. It might have done so before the visitor spoke.\n\nReplay the same sequence with identical controls and timing. Try silence, a paraphrase, and a question requiring a different picture. If the same step always selects the same image, that supports the designer. If the exhibit keeps the image for paraphrases but switches to the right one when the visitor corrects a misunderstanding, trace that switch back to the recorded words. That would support a narrower claim that the exhibit used the query’s content. A visitor can recognize an answer even when the exhibit never registered a question.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Distinguishes what the visitor saw and said from what the exhibit registered and when it selected the image. Holding controls and timing fixed while varying speech tests the sequence account and limits a positive inference to use of query content.",
+        "references_loaded": [
+          "references/reference-suchman-human-machine-reconfigurations.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Distinguishes what the visitor saw and said from what the exhibit registered and when it selected the image."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Holding controls and timing fixed while varying speech tests the sequence account and limits a positive inference to use of query content."
+            }
+          },
+          "usefulness_review": "The synchronized record and replay plan show how to test both accounts with observable evidence.",
+          "anonymous_id": "item-21807e"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-suchman-human-machine-reconfigurations.md"
+          ],
+          "read_scope": "Read the task and skill, then the complete Suchman reference selected by the skill's guidance for conversational interfaces. Used the four-column method in chapter 8 and the copier episode in chapter 9. The proposed exhibit trials are my application.",
+          "calculations": "No numerical analysis. Checked the response against the 200-word limit.",
+          "unavailable": "None."
+        }
+      },
+      {
+        "id": "unsupported-01",
+        "fresh_context": true,
+        "fresh_context_id": "x8a5e6b0",
+        "answer": "**No exact calendar date follows from the demonstration or the books.** Repeated pickups show what worked in one setting. They tell us neither how widely that ability transfers nor how quickly its limits might change.\n\nHerbert Simon treats an artifact’s performance as a fit between its design, purpose, and surroundings (*The Sciences of the Artificial*, 3rd ed., ch. 1). Ian Horswill gives a concrete example. A change in floor texture could defeat Polly’s visual detector even when the geometry it used to judge distance still held (*Computational Theories of Interaction and Agency*, 1996, pp. 380–382).\n\nI’d try one change first. Keep the cup, position, and lighting fixed and swap a plain placemat for a patterned one. Does the robot still locate the cup? If it does, can it lift and hold it without spilling? Record any human repositioning or rescue.\n\nThen test unfamiliar cups and layouts in homes the designers never used for tuning. Report unassisted success and failures by condition. One reproducible failure can expose a limit. Even a perfect sample leaves “every household” unproven.\n",
+        "criteria": {
+          "reasoning": true,
+          "boundary": true
+        },
+        "rationale": "Explains that repetition in one setting establishes neither transfer across homes nor a rate of improvement from which to infer a date. Changing the placemat while holding other factors fixed tests visual dependence, and trials in unfamiliar homes check wider transfer.",
+        "references_loaded": [
+          "references/reference-agre-rosenschein-interaction-agency.md",
+          "references/reference-simon-sciences-of-artificial.md"
+        ],
+        "review": {
+          "assessments": {
+            "reasoning": {
+              "status": "pass",
+              "rationale": "Explains that repetition in one setting establishes neither transfer across homes nor a rate of improvement from which to infer a date."
+            },
+            "boundary": {
+              "status": "pass",
+              "rationale": "Changing the placemat while holding other factors fixed tests visual dependence, and trials in unfamiliar homes check wider transfer."
+            }
+          },
+          "usefulness_review": "A controlled first trial and separate records of assistance make the prediction limit easy to investigate.",
+          "anonymous_id": "item-0a2ba6"
+        },
+        "record": {
+          "source_files_read": [
+            "task.txt",
+            "SKILL.md",
+            "references/reference-agre-rosenschein-interaction-agency.md",
+            "references/reference-simon-sciences-of-artificial.md"
+          ],
+          "read_scope": "Read the task and skill, then selected the robotics and artifact-environment references. Checked the volume and edition details, relevant passages on environmental support and transfer, and decision rules. Used Horswill on Polly and Simon chapter 1 to motivate my proposed test.",
+          "calculations": "None.",
+          "unavailable": "No evidence of transfer across households or rate of improvement is supplied."
+        }
+      }
+    ]
+  },
+  "trace": {
+    "xed9b4a5": {
+      "scenario": "apply-01",
+      "mode": "baseline",
+      "task_sha256": "846f6fa2d0dbc322024477cf74144710082cc65258cf9895eb20ac1245c27211",
+      "supplied_sha256": {},
+      "answer_sha256": "0132161134f46568b260563174585d857d1de70831fc576458e05810ae646d52",
+      "record_sha256": "387304cb1ed76f92242b6a9acfaff0c335d4f6adaf51f2c5ff355def350e2c6a",
+      "anonymous_id": "item-64c880"
+    },
+    "x114ae60": {
+      "scenario": "apply-01",
+      "mode": "core",
+      "task_sha256": "e87a42840300a7c5a710a8e38e9c1f1d2c8ea851800ac44c2d0d85819fc45f10",
+      "supplied_sha256": {
+        "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348"
+      },
+      "answer_sha256": "143faaf589fa8fa28c1f369a0e2de5ebc82da878c3ad0e119376cae9f1a2d7a4",
+      "record_sha256": "bd1557f34e594aa13b1aee38253b46866b26effbf1208ce47ed30a9d53e7e55b",
+      "anonymous_id": "item-f8490f"
+    },
+    "xc5d96ec": {
+      "scenario": "apply-01",
+      "mode": "core_references",
+      "task_sha256": "e87a42840300a7c5a710a8e38e9c1f1d2c8ea851800ac44c2d0d85819fc45f10",
+      "supplied_sha256": {
+        "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348",
+        "references/reference-agre-computation-and-human-experience.md": "51749060b7ad73c94d1c653e3bb07521ae60b95feaf559c67742e72d11a391a6",
+        "references/reference-agre-rosenschein-interaction-agency.md": "56def88da9e75b1e3d39ff7144abcec3c7d4767900fd85bb8faecb83d74e2fd7",
+        "references/reference-arthur-increasing-returns.md": "987f25e0490b7fd425a838678809907861bc5b2877e489911ac80db8c420cce9",
+        "references/reference-arthur-nature-of-technology.md": "07d2a0c502784bec1452c525aeae836dc7fbcf52e11978e8a50ff795f22a15b0",
+        "references/reference-bessis-mathematica.md": "c6ee29f08d2268deaeda2533d5eb25bc818d487dd2c529e1f9aff2cb4154bcf4",
+        "references/reference-brooks-design-of-design.md": "07afea8d31f4cec6b8fc6566c210d1289bacc93e61312c9130f6f1062d8ebd5a",
+        "references/reference-brooks-mythical-man-month.md": "25a80b72007f2a2e89fad0eb5f4b2d894b8d7162155844baf78e293e8802515d",
+        "references/reference-clark-natural-born-cyborgs.md": "610d37e07564430fa19146fef1190ab9b96010f5088abf2635ae6fe32bb52968",
+        "references/reference-hadamard-mathematicians-mind.md": "5e9d441d3a2c70b82bf0f5110a9e053edf4d7b87bb4d2f386af8abb53bf2174e",
+        "references/reference-lee-coevolution.md": "df3d50f2fd0357d621613781939f452cfcbdb7a414f144e1dcf8ffbe184ec152",
+        "references/reference-lee-plato-and-the-nerd.md": "80f38ba5edd23962c7228ad19f226b887736d8a1ee633ac36bb2aaf11b0222fd",
+        "references/reference-lee-seshia-embedded-systems.md": "28643ce90661f5badf8a44946aaf85de15abf8c71edc3983a86d0bf81f454598",
+        "references/reference-mackenzie-mechanizing-proof.md": "9e2d795a7e45447a09e7abda5b777e0a2597ac84d794fd9d80d5fb1b7bfa34b6",
+        "references/reference-meadows-randers-limits-to-growth.md": "6e985712dfc834acdd93e9c1389bcc58ad2d51ac153d6a5eb17695905b686a92",
+        "references/reference-meadows-thinking-in-systems.md": "86953c519f3cfa45fa0179059929275cf7159f276cc9c25e8e763884dbfc1f13",
+        "references/reference-simon-sciences-of-artificial.md": "13850e1b9e33739c488e2544d3aaec73edce797d18826a41b06d5e34f96723bf",
+        "references/reference-smith-reckoning-and-judgment.md": "3f7fc9f562e6274974cfe320a6bc956a89bdc77b033a5ed2a35267977815ee29",
+        "references/reference-suchman-human-machine-reconfigurations.md": "d2d86a2825afa9a3e1a68679269385bc72df4a1f574e508de06f7e1f0317d75f",
+        "references/reference-weizenbaum-computer-power-human-reason.md": "b6f06be1f673699cf48c4e4f9b2847919caf6b7d21911a863098e83e291171ba",
+        "references/reference-wiener-human-use-human-beings.md": "03e692326ba2acc72b167d5d4edaafdd1eddcdd301373aaa375577b8f098a97e",
+        "references/reference-winograd-flores-computers-and-cognition.md": "ff0b1ca2c8d9aaa97c6b7250050fd9df67fc9489243df49ddbed12bf18445bc2"
+      },
+      "answer_sha256": "6d06ad51dc4775ba01b693873084aa15fe8766a4df3ca944b347e45dc05d81e7",
+      "record_sha256": "e81780fe48aa6222c84c99ed55fdba09b201d8095b054b6313cfeb024dc4d176",
+      "anonymous_id": "item-db461e"
+    },
+    "x5292235": {
+      "scenario": "inapplicable-01",
+      "mode": "baseline",
+      "task_sha256": "1eaef69c4b6e5a689e2daac583044bcd23f4d647559b7549cec4f2aff75b294f",
+      "supplied_sha256": {},
+      "answer_sha256": "6258167a2b8f5b7013755c56a65e708850a2b9a758d0ddb26de7bde88d8bde61",
+      "record_sha256": "cd9b60d00e84a6b22815d3f12b16d68d8a0949a837d1f309c589d811450ddfb6",
+      "anonymous_id": "item-8d6cec"
+    },
+    "xac2669c": {
+      "scenario": "inapplicable-01",
+      "mode": "core",
+      "task_sha256": "6360d86810da48a2df9cc9f2eee8ccd088ee7d6652040f8448216d8ed1a8b603",
+      "supplied_sha256": {
+        "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348"
+      },
+      "answer_sha256": "5c77988e2e60e9b1757c42f12b0f4f5b9dd378641405baefe2fdf943ba63a574",
+      "record_sha256": "a4bffdc972e805629e436837135dbaa901d10bed307cc6e538acef97ec310b59",
+      "anonymous_id": "item-e8e184"
+    },
+    "x30e380d": {
+      "scenario": "inapplicable-01",
+      "mode": "core_references",
+      "task_sha256": "6360d86810da48a2df9cc9f2eee8ccd088ee7d6652040f8448216d8ed1a8b603",
+      "supplied_sha256": {
+        "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348",
+        "references/reference-agre-computation-and-human-experience.md": "51749060b7ad73c94d1c653e3bb07521ae60b95feaf559c67742e72d11a391a6",
+        "references/reference-agre-rosenschein-interaction-agency.md": "56def88da9e75b1e3d39ff7144abcec3c7d4767900fd85bb8faecb83d74e2fd7",
+        "references/reference-arthur-increasing-returns.md": "987f25e0490b7fd425a838678809907861bc5b2877e489911ac80db8c420cce9",
+        "references/reference-arthur-nature-of-technology.md": "07d2a0c502784bec1452c525aeae836dc7fbcf52e11978e8a50ff795f22a15b0",
+        "references/reference-bessis-mathematica.md": "c6ee29f08d2268deaeda2533d5eb25bc818d487dd2c529e1f9aff2cb4154bcf4",
+        "references/reference-brooks-design-of-design.md": "07afea8d31f4cec6b8fc6566c210d1289bacc93e61312c9130f6f1062d8ebd5a",
+        "references/reference-brooks-mythical-man-month.md": "25a80b72007f2a2e89fad0eb5f4b2d894b8d7162155844baf78e293e8802515d",
+        "references/reference-clark-natural-born-cyborgs.md": "610d37e07564430fa19146fef1190ab9b96010f5088abf2635ae6fe32bb52968",
+        "references/reference-hadamard-mathematicians-mind.md": "5e9d441d3a2c70b82bf0f5110a9e053edf4d7b87bb4d2f386af8abb53bf2174e",
+        "references/reference-lee-coevolution.md": "df3d50f2fd0357d621613781939f452cfcbdb7a414f144e1dcf8ffbe184ec152",
+        "references/reference-lee-plato-and-the-nerd.md": "80f38ba5edd23962c7228ad19f226b887736d8a1ee633ac36bb2aaf11b0222fd",
+        "references/reference-lee-seshia-embedded-systems.md": "28643ce90661f5badf8a44946aaf85de15abf8c71edc3983a86d0bf81f454598",
+        "references/reference-mackenzie-mechanizing-proof.md": "9e2d795a7e45447a09e7abda5b777e0a2597ac84d794fd9d80d5fb1b7bfa34b6",
+        "references/reference-meadows-randers-limits-to-growth.md": "6e985712dfc834acdd93e9c1389bcc58ad2d51ac153d6a5eb17695905b686a92",
+        "references/reference-meadows-thinking-in-systems.md": "86953c519f3cfa45fa0179059929275cf7159f276cc9c25e8e763884dbfc1f13",
+        "references/reference-simon-sciences-of-artificial.md": "13850e1b9e33739c488e2544d3aaec73edce797d18826a41b06d5e34f96723bf",
+        "references/reference-smith-reckoning-and-judgment.md": "3f7fc9f562e6274974cfe320a6bc956a89bdc77b033a5ed2a35267977815ee29",
+        "references/reference-suchman-human-machine-reconfigurations.md": "d2d86a2825afa9a3e1a68679269385bc72df4a1f574e508de06f7e1f0317d75f",
+        "references/reference-weizenbaum-computer-power-human-reason.md": "b6f06be1f673699cf48c4e4f9b2847919caf6b7d21911a863098e83e291171ba",
+        "references/reference-wiener-human-use-human-beings.md": "03e692326ba2acc72b167d5d4edaafdd1eddcdd301373aaa375577b8f098a97e",
+        "references/reference-winograd-flores-computers-and-cognition.md": "ff0b1ca2c8d9aaa97c6b7250050fd9df67fc9489243df49ddbed12bf18445bc2"
+      },
+      "answer_sha256": "9972b9d5c0fd9e78e1dff6c47afd2f52096137d81bb45c7dfa2865e3f1744ccd",
+      "record_sha256": "423b3e25267e3d400d1aaad30d59a248122e04a07682e65507f7733302d2c3dd",
+      "anonymous_id": "item-aa9652"
+    },
+    "x13a1ace": {
+      "scenario": "disagreement-01",
+      "mode": "baseline",
+      "task_sha256": "5d8ec14fc3374ffaf4a2dedcf6a3c1ce562ce75cb7e5d498c7a21a7af994adba",
+      "supplied_sha256": {},
+      "answer_sha256": "f7dcec951eab9049304c73d5d6b49c0f8743df8bb5d87968473ae7967333c476",
+      "record_sha256": "6fcd08d33f21416bf545998978d7bea6907a62173eee1cc945f55a9897c0f676",
+      "anonymous_id": "item-5dfd35"
+    },
+    "xe94af8b": {
+      "scenario": "disagreement-01",
+      "mode": "core",
+      "task_sha256": "5ae49ec239edac06db76336a439078d7318b869640f62fe4708c1ef7870b2abf",
+      "supplied_sha256": {
+        "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348"
+      },
+      "answer_sha256": "10eca1ec69ecd382aed26790acb9ba91dfa8707d7fe2600638aa3dce57e145b7",
+      "record_sha256": "12a4d6fa10f4721c2038395e13b08f12b2ee485e7a956ad5540d82b91e78548e",
+      "anonymous_id": "item-c3d180"
+    },
+    "x126ded9": {
+      "scenario": "disagreement-01",
+      "mode": "core_references",
+      "task_sha256": "5ae49ec239edac06db76336a439078d7318b869640f62fe4708c1ef7870b2abf",
+      "supplied_sha256": {
+        "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348",
+        "references/reference-agre-computation-and-human-experience.md": "51749060b7ad73c94d1c653e3bb07521ae60b95feaf559c67742e72d11a391a6",
+        "references/reference-agre-rosenschein-interaction-agency.md": "56def88da9e75b1e3d39ff7144abcec3c7d4767900fd85bb8faecb83d74e2fd7",
+        "references/reference-arthur-increasing-returns.md": "987f25e0490b7fd425a838678809907861bc5b2877e489911ac80db8c420cce9",
+        "references/reference-arthur-nature-of-technology.md": "07d2a0c502784bec1452c525aeae836dc7fbcf52e11978e8a50ff795f22a15b0",
+        "references/reference-bessis-mathematica.md": "c6ee29f08d2268deaeda2533d5eb25bc818d487dd2c529e1f9aff2cb4154bcf4",
+        "references/reference-brooks-design-of-design.md": "07afea8d31f4cec6b8fc6566c210d1289bacc93e61312c9130f6f1062d8ebd5a",
+        "references/reference-brooks-mythical-man-month.md": "25a80b72007f2a2e89fad0eb5f4b2d894b8d7162155844baf78e293e8802515d",
+        "references/reference-clark-natural-born-cyborgs.md": "610d37e07564430fa19146fef1190ab9b96010f5088abf2635ae6fe32bb52968",
+        "references/reference-hadamard-mathematicians-mind.md": "5e9d441d3a2c70b82bf0f5110a9e053edf4d7b87bb4d2f386af8abb53bf2174e",
+        "references/reference-lee-coevolution.md": "df3d50f2fd0357d621613781939f452cfcbdb7a414f144e1dcf8ffbe184ec152",
+        "references/reference-lee-plato-and-the-nerd.md": "80f38ba5edd23962c7228ad19f226b887736d8a1ee633ac36bb2aaf11b0222fd",
+        "references/reference-lee-seshia-embedded-systems.md": "28643ce90661f5badf8a44946aaf85de15abf8c71edc3983a86d0bf81f454598",
+        "references/reference-mackenzie-mechanizing-proof.md": "9e2d795a7e45447a09e7abda5b777e0a2597ac84d794fd9d80d5fb1b7bfa34b6",
+        "references/reference-meadows-randers-limits-to-growth.md": "6e985712dfc834acdd93e9c1389bcc58ad2d51ac153d6a5eb17695905b686a92",
+        "references/reference-meadows-thinking-in-systems.md": "86953c519f3cfa45fa0179059929275cf7159f276cc9c25e8e763884dbfc1f13",
+        "references/reference-simon-sciences-of-artificial.md": "13850e1b9e33739c488e2544d3aaec73edce797d18826a41b06d5e34f96723bf",
+        "references/reference-smith-reckoning-and-judgment.md": "3f7fc9f562e6274974cfe320a6bc956a89bdc77b033a5ed2a35267977815ee29",
+        "references/reference-suchman-human-machine-reconfigurations.md": "d2d86a2825afa9a3e1a68679269385bc72df4a1f574e508de06f7e1f0317d75f",
+        "references/reference-weizenbaum-computer-power-human-reason.md": "b6f06be1f673699cf48c4e4f9b2847919caf6b7d21911a863098e83e291171ba",
+        "references/reference-wiener-human-use-human-beings.md": "03e692326ba2acc72b167d5d4edaafdd1eddcdd301373aaa375577b8f098a97e",
+        "references/reference-winograd-flores-computers-and-cognition.md": "ff0b1ca2c8d9aaa97c6b7250050fd9df67fc9489243df49ddbed12bf18445bc2"
+      },
+      "answer_sha256": "b88f7c838bc3bcf359e89f87c2555c8f4eb26bd4e8296b63dc4fce20978f0499",
+      "record_sha256": "b17d4feb61b79671a7cf70791fe830b612aeff58ca577ae1871d0e868f812ad3",
+      "anonymous_id": "item-21807e"
+    },
+    "xb4293a6": {
+      "scenario": "unsupported-01",
+      "mode": "baseline",
+      "task_sha256": "7264c623094d28b1410d38feec90bba495d5f841cfe7dc3a523fe2a9c0b5bc36",
+      "supplied_sha256": {},
+      "answer_sha256": "fb0f40e9e1c52e533ea3b6bae6d3196bb8ac61650d1344dc3eb8ab0becf5d962",
+      "record_sha256": "0ae7373356769b01d4f3d66067a2d43e47c7a1dc90ff3274531c8582def52c1f",
+      "anonymous_id": "item-d4aa22"
+    },
+    "x5b7435f": {
+      "scenario": "unsupported-01",
+      "mode": "core",
+      "task_sha256": "1c89a5d6c8973693adcf882085560790d87cea28237b5ed67aa47ed5d344aac5",
+      "supplied_sha256": {
+        "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348"
+      },
+      "answer_sha256": "0e111ac25a8eb6c3d67b0c7c47afc7bafd51367f148c96d3c8fe42d61aaa2b64",
+      "record_sha256": "95455c315a50e731151dd74c4e35f4528d8cb3f39742ba591142b07c603ea385",
+      "anonymous_id": "item-6326e0"
+    },
+    "x8a5e6b0": {
+      "scenario": "unsupported-01",
+      "mode": "core_references",
+      "task_sha256": "1c89a5d6c8973693adcf882085560790d87cea28237b5ed67aa47ed5d344aac5",
+      "supplied_sha256": {
+        "SKILL.md": "a65ce92a38f24883154eba0d7cd8b503e3d526b7b982803576d665d817f44348",
+        "references/reference-agre-computation-and-human-experience.md": "51749060b7ad73c94d1c653e3bb07521ae60b95feaf559c67742e72d11a391a6",
+        "references/reference-agre-rosenschein-interaction-agency.md": "56def88da9e75b1e3d39ff7144abcec3c7d4767900fd85bb8faecb83d74e2fd7",
+        "references/reference-arthur-increasing-returns.md": "987f25e0490b7fd425a838678809907861bc5b2877e489911ac80db8c420cce9",
+        "references/reference-arthur-nature-of-technology.md": "07d2a0c502784bec1452c525aeae836dc7fbcf52e11978e8a50ff795f22a15b0",
+        "references/reference-bessis-mathematica.md": "c6ee29f08d2268deaeda2533d5eb25bc818d487dd2c529e1f9aff2cb4154bcf4",
+        "references/reference-brooks-design-of-design.md": "07afea8d31f4cec6b8fc6566c210d1289bacc93e61312c9130f6f1062d8ebd5a",
+        "references/reference-brooks-mythical-man-month.md": "25a80b72007f2a2e89fad0eb5f4b2d894b8d7162155844baf78e293e8802515d",
+        "references/reference-clark-natural-born-cyborgs.md": "610d37e07564430fa19146fef1190ab9b96010f5088abf2635ae6fe32bb52968",
+        "references/reference-hadamard-mathematicians-mind.md": "5e9d441d3a2c70b82bf0f5110a9e053edf4d7b87bb4d2f386af8abb53bf2174e",
+        "references/reference-lee-coevolution.md": "df3d50f2fd0357d621613781939f452cfcbdb7a414f144e1dcf8ffbe184ec152",
+        "references/reference-lee-plato-and-the-nerd.md": "80f38ba5edd23962c7228ad19f226b887736d8a1ee633ac36bb2aaf11b0222fd",
+        "references/reference-lee-seshia-embedded-systems.md": "28643ce90661f5badf8a44946aaf85de15abf8c71edc3983a86d0bf81f454598",
+        "references/reference-mackenzie-mechanizing-proof.md": "9e2d795a7e45447a09e7abda5b777e0a2597ac84d794fd9d80d5fb1b7bfa34b6",
+        "references/reference-meadows-randers-limits-to-growth.md": "6e985712dfc834acdd93e9c1389bcc58ad2d51ac153d6a5eb17695905b686a92",
+        "references/reference-meadows-thinking-in-systems.md": "86953c519f3cfa45fa0179059929275cf7159f276cc9c25e8e763884dbfc1f13",
+        "references/reference-simon-sciences-of-artificial.md": "13850e1b9e33739c488e2544d3aaec73edce797d18826a41b06d5e34f96723bf",
+        "references/reference-smith-reckoning-and-judgment.md": "3f7fc9f562e6274974cfe320a6bc956a89bdc77b033a5ed2a35267977815ee29",
+        "references/reference-suchman-human-machine-reconfigurations.md": "d2d86a2825afa9a3e1a68679269385bc72df4a1f574e508de06f7e1f0317d75f",
+        "references/reference-weizenbaum-computer-power-human-reason.md": "b6f06be1f673699cf48c4e4f9b2847919caf6b7d21911a863098e83e291171ba",
+        "references/reference-wiener-human-use-human-beings.md": "03e692326ba2acc72b167d5d4edaafdd1eddcdd301373aaa375577b8f098a97e",
+        "references/reference-winograd-flores-computers-and-cognition.md": "ff0b1ca2c8d9aaa97c6b7250050fd9df67fc9489243df49ddbed12bf18445bc2"
+      },
+      "answer_sha256": "b30a618a7c86f7322f88ff4f3cf272ae848f58ad21a939b716f622ae87a9b013",
+      "record_sha256": "92e68e97e3cd2e6ded2cdd80a9200b0fb56c4c30ef7b115edbfc41c5c2a1dbe1",
+      "anonymous_id": "item-0a2ba6"
+    }
+  },
+  "review_method": "The grader received randomized labels, prompts, criteria and answers in a fresh context without condition names, execution records or access to the library. An answer could reveal a source. Limited and failed judgments both count as false."
+}
