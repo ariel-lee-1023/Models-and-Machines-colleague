@@ -248,3 +248,7 @@ Two sources added (S20–S21), bringing the library to twenty-one. [Arthur fold-
 | Increasing Returns chs. 5, 7–9 | Information contagion and constriction, full-public-knowledge exception; four generic reinforcement sources; fixed versus expanding population; strategic/expectations/policy limits; learning automaton/calibration limits; strategic-pricing discount dependence | Numerical calibrations, optimal price equations and proof appendices omitted; trade literature and spatial mechanisms compressed; no current market recommendation or neural learning law |
 
 The two books share themes without being collapsed: Nature also discusses persistence, and the collection discusses learning and novelty-adjacent processes. Their assigned roles are task-directed principal contributions, not a claim of mutually exclusive subject matter. Modern migration and interoperability proposals are cross-source design synthesis, not source-validated policies.
+
+## 2026-12-27 · Order at a receiver
+
+The two writes in the core are an original design example linked to M1, M2 and M4. Admissible order comes from the model. A fixed order shifts attention to implementation. Reversing the order is a proposed test, with no assertion about an observed trace. The same editorial check on a missed deadline distinguished what a proof covers from timing at deployment. Source coverage, anchor wording and existing evaluation records are unchanged.
