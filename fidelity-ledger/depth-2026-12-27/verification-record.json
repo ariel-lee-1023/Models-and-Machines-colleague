@@ -38,6 +38,7 @@
     "reference_scan_findings": 0,
     "reading_sources": 21,
     "reading_alerts": [
+      "S15",
       "S16",
       "S17",
       "S18",
@@ -46,6 +47,7 @@
       "S21"
     ],
     "reading_alert_explanations": {
+      "S15": "The two treatments of a failed message differ in the remedies available. Rechecking both required the long paragraphs at Markdown lines 2049 and 2069.",
       "S16": "The appendix and chapter 2 use different descriptions of the thermostat and dealer. Reconciling the rules required comparing the equation, parameters, captions and discussion, including targeted repeat checks.",
       "S17": "Comparing the unconstrained run, ten further scenarios, historical examples and index definitions required checking the feedback variables and reported values in separate passages.",
       "S18": "The twentieth numbered chapter and the endnotes add evidence about practice and the limits of the knot argument. The book’s examples build on earlier operations that had to be checked separately.",
@@ -54,19 +56,19 @@
       "S21": "The collected papers use different assumptions. Additional checks addressed theorem premises, the calibration, the pricing exception and exponents lost during extraction on printed page 148."
     },
     "reading_totals": {
-      "unique_lines": 38939,
-      "repeated_lines": 344,
-      "input_tokens": 553529,
-      "events": 1651,
+      "unique_lines": 39629,
+      "repeated_lines": 1290,
+      "input_tokens": 578204,
+      "events": 1732,
       "groups": 123,
-      "q": 9
+      "q": 90
     },
     "reading_interval_and_token_recheck": "Passed for every recorded selection. No unresolved repeat question in the audit.",
     "installed_host_check": "The unchanged core and revised references copied into a directory named for the lowercase installation slug pass all three host lenses.",
     "section_links": 7,
     "runtime": {
       "passed": true,
-      "tagged_units": 1074,
+      "tagged_units": 1075,
       "routes": 21,
       "discovery_alias": ".agents/skills/models-and-machines-colleague -> ../..",
       "relative_links": "passed"
@@ -74,26 +76,26 @@
   },
   "runtime_sha256": {
     "SKILL.md": "4b2dec10337278131cd9cabbb213eb192deeb8f3d2331e5df4d72a11df4dde88",
-    "references/reference-agre-computation-and-human-experience.md": "52c0911da76bf68ce12e510cce2f430e972edf57dd7234824e1f993a25b655e5",
-    "references/reference-agre-rosenschein-interaction-agency.md": "3565a8e6bada5ce47287ac038635dae4f55daff091b5f8b0239606fd573f0ae5",
-    "references/reference-arthur-increasing-returns.md": "80277b5264f9e59e1db78d486efe62a36e41fd66825c49dfe2f6b4774dd953f3",
-    "references/reference-arthur-nature-of-technology.md": "cea34c3737eddf8cb99891e3ecefe9df48a74bd4e3737427084dd946707ea5ba",
+    "references/reference-agre-computation-and-human-experience.md": "1cc70bc52ad2e220274aedd0f58108b7dd70eb54006382343dcd4a31dc511a26",
+    "references/reference-agre-rosenschein-interaction-agency.md": "8391e1f1b5ac3dbead4b22152cfa2daf2f976ac4dd0de3910d37777743cb748a",
+    "references/reference-arthur-increasing-returns.md": "987f25e0490b7fd425a838678809907861bc5b2877e489911ac80db8c420cce9",
+    "references/reference-arthur-nature-of-technology.md": "07d2a0c502784bec1452c525aeae836dc7fbcf52e11978e8a50ff795f22a15b0",
     "references/reference-bessis-mathematica.md": "c6ee29f08d2268deaeda2533d5eb25bc818d487dd2c529e1f9aff2cb4154bcf4",
-    "references/reference-brooks-design-of-design.md": "ee39fdc40e753480cb37bedf45e3ca15bc8203ee754d6721757529de64d9d029",
-    "references/reference-brooks-mythical-man-month.md": "3b4a7e3be685b5cf037bb7682c6a9158d6a6ae512067688a845c0f422effaf16",
-    "references/reference-clark-natural-born-cyborgs.md": "59f7c946cb4c967392ec4191420eb1ba60cdcecad8b8a5bc43441c5369e67835",
-    "references/reference-hadamard-mathematicians-mind.md": "0161f1c20f0422b144fb23905c8a8e0112444fe02c7f36647970bfd4e6a8d488",
+    "references/reference-brooks-design-of-design.md": "3a1069741034795b8d0b29a8173a237e995d96dbea506e5e6dc8b13b89cd03a9",
+    "references/reference-brooks-mythical-man-month.md": "25a80b72007f2a2e89fad0eb5f4b2d894b8d7162155844baf78e293e8802515d",
+    "references/reference-clark-natural-born-cyborgs.md": "610d37e07564430fa19146fef1190ab9b96010f5088abf2635ae6fe32bb52968",
+    "references/reference-hadamard-mathematicians-mind.md": "5e9d441d3a2c70b82bf0f5110a9e053edf4d7b87bb4d2f386af8abb53bf2174e",
     "references/reference-lee-coevolution.md": "df3d50f2fd0357d621613781939f452cfcbdb7a414f144e1dcf8ffbe184ec152",
-    "references/reference-lee-plato-and-the-nerd.md": "f67e9215ebf6afd702a24f88a65daf7aa7f2b67100f7da4bb922eaeb4f23415c",
-    "references/reference-lee-seshia-embedded-systems.md": "86992b930c2af0865613f16b7688dd9a512d36c818921bfc05c855ee1424b52b",
-    "references/reference-mackenzie-mechanizing-proof.md": "ee756ae0994c404564a40a73b2dcfeb20cfa268ec8805afc829cbff084cda135",
+    "references/reference-lee-plato-and-the-nerd.md": "80f38ba5edd23962c7228ad19f226b887736d8a1ee633ac36bb2aaf11b0222fd",
+    "references/reference-lee-seshia-embedded-systems.md": "28643ce90661f5badf8a44946aaf85de15abf8c71edc3983a86d0bf81f454598",
+    "references/reference-mackenzie-mechanizing-proof.md": "9e2d795a7e45447a09e7abda5b777e0a2597ac84d794fd9d80d5fb1b7bfa34b6",
     "references/reference-meadows-randers-limits-to-growth.md": "6e985712dfc834acdd93e9c1389bcc58ad2d51ac153d6a5eb17695905b686a92",
     "references/reference-meadows-thinking-in-systems.md": "86953c519f3cfa45fa0179059929275cf7159f276cc9c25e8e763884dbfc1f13",
     "references/reference-simon-sciences-of-artificial.md": "13850e1b9e33739c488e2544d3aaec73edce797d18826a41b06d5e34f96723bf",
-    "references/reference-smith-reckoning-and-judgment.md": "31ffbff5d388336b966eb399506b4cf46e53c1c7daf19eae2add03f4064d6675",
-    "references/reference-suchman-human-machine-reconfigurations.md": "3bcaaf0cda8e29fb028921267306cb7ac6e3912344a62ea8dbed6692de3d84e0",
-    "references/reference-weizenbaum-computer-power-human-reason.md": "db9ce307814584825d12f6f14436ff1606fe79656fc4a59ea73e1661c856dfd6",
-    "references/reference-wiener-human-use-human-beings.md": "31bc6d81e8cfb8080aaa26323ad94ef2113003277a8ea99b4b95a7150cc401cd",
+    "references/reference-smith-reckoning-and-judgment.md": "3f7fc9f562e6274974cfe320a6bc956a89bdc77b033a5ed2a35267977815ee29",
+    "references/reference-suchman-human-machine-reconfigurations.md": "4136b3ebe378f85eeb46e895b1548dc9e7e229ca07b70aecedd0fc612b499598",
+    "references/reference-weizenbaum-computer-power-human-reason.md": "b6f06be1f673699cf48c4e4f9b2847919caf6b7d21911a863098e83e291171ba",
+    "references/reference-wiener-human-use-human-beings.md": "03e692326ba2acc72b167d5d4edaafdd1eddcdd301373aaa375577b8f098a97e",
     "references/reference-winograd-flores-computers-and-cognition.md": "ff0b1ca2c8d9aaa97c6b7250050fd9df67fc9489243df49ddbed12bf18445bc2"
   },
   "tool_sha256": {
@@ -102,5 +104,49 @@
     "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f",
     "reading_audit.py": "4ab101e3e1b52faf1ca0171c50fcedcad7a9ce64db8b33e9bba24e7ddff17b83"
   },
-  "history": "previous/ retains the superseded layout, scan and tag reports. The initial and first-review records belong to the versions they describe."
+  "history": "previous/ retains the superseded layout, scan and tag reports. The initial and first-review records belong to the versions they describe.",
+  "follow_up": {
+    "evidence": "../depth-review-2026-12-27.md#follow-up-on-boundary-cases",
+    "further_checks": 21,
+    "revised": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S10",
+      "S11",
+      "S12",
+      "S13",
+      "S19",
+      "S20",
+      "S21"
+    ],
+    "retained": [
+      "S09",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18"
+    ],
+    "additional_reading": {
+      "start_selection": 1652,
+      "additional_selections": 81,
+      "questions": 46,
+      "review": "../depth-review-2026-12-27.md#follow-up-on-boundary-cases",
+      "scope": "Each of the 21 works received a further check of a selected boundary case. Targeted repeats are included. The normalized_sha256 fields hash only the additional cleaned selections in UTF-8 without a terminal newline.",
+      "visual_checks": [
+        "S02 PDF 160, printed page 146. Correct-observation threshold greater than one half.",
+        "S21 PDF 64, printed page 41. Rate measured against 1/n.",
+        "S21 PDF 80, printed page 57. Slope bound and exponent condition."
+      ]
+    },
+    "additional_cleaned_tokens": 24675,
+    "recalculation": "S08. Exact rational pairwise update for masses 1, 2 and 1 and velocities 1, 0 and −1, taking adjacent pairs left, right, left. Result −13/27, −10/27 and 11/9. Total momentum 0 and kinetic energy 1 before and after.",
+    "limits": "Only the selected passages and stated conditions were checked. The collision calculation uses the discrete pair model. The circuit experiment was not rerun."
+  }
 }

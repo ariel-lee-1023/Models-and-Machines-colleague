@@ -8,27 +8,56 @@ The 123 groups below account for the structure of the books. The right column re
 
 - The [source manifest](source-manifest.json) remains the historical record. All 21 original Markdown digests matched. The [runtime audit](runtime-audit.json) gives the current hashes and tag counts. S18 corrects an earlier count of nineteen to twenty numbered chapters. Its Epilogue is separate.
 - The [reading ledger](depth-2026-12-27/reading-ledger.json) identifies the matching PDF for twenty books and maps the extracted lines to physical pages counted from the beginning of each file. S03 uses selected English OCR pages because the supplied Markdown has no body. Its coverage denominator is the indexed OCR subset. S15 uses the supplied English Markdown directly. S18 uses Kevin Frey’s English translation. No other edition was substituted.
-- The [reading report](depth-2026-12-27/reading-report.json) covers 1,651 selections with an estimated 553,529 cleaned tokens, 38,939 distinct source-local lines and 344 repeated lines within this review. Nine questions prompted repeat checks in S16 and S21. The latter included visual confirmation of the two exponents in the payoffs on printed page 148. Some selected passages had to be redisplayed after incomplete delivery. The estimates count each selection once and include short fragments, headers and damaged formulae. They measure the material selected, without implying a word-by-word audit.
-- This pass has its own coordinates. Compared with the [first review on this date](review-2026-12-27/reading-ledger.json), S03 draws on forty further PDF pages. S12 shares two PDF pages with that review and S21 shares twenty-six. S15 revisits four Markdown lines. Same-page selections can differ within a page. The earlier Markdown readings and the new PDF readings elsewhere lack common line coordinates, so no total of unique reading across reviews is claimed.
+- The [reading report](depth-2026-12-27/reading-report.json) covers 1,732 selections with an estimated 578,204 cleaned tokens, 39,629 distinct source-local lines and 1,290 repeated lines within this review. Before the follow-up, nine selections revisited S16 and S21. The latter included visual confirmation of the two exponents in the payoffs on printed page 148. Some selected passages had to be redisplayed after incomplete delivery. The estimates count each selection once and include short fragments, headers and damaged formulae. They measure the material selected, without implying a word-by-word audit.
+- This pass has its own coordinates. Compared with the [first review on this date](review-2026-12-27/reading-ledger.json), S03 draws on forty further PDF pages. S12 shares six PDF pages with that review and S21 shares twenty-six. S15 revisits four Markdown lines. Same-page selections can differ within a page. The earlier Markdown readings and the new PDF readings elsewhere lack common line coordinates, so no total of unique reading across reviews is claimed.
 
 ## Additional reading
 
-Six estimates exceeded four times the conventional chapter allowance. The [verification record](depth-2026-12-27/verification-record.json) reports the separate structural checks. The additional reading addressed these questions.
+Seven estimates exceeded four times the conventional chapter allowance. The [verification record](depth-2026-12-27/verification-record.json) reports the separate structural checks. The additional reading addressed these questions.
 
 | Work | Estimated input | Four times the allowance | Reason |
 |---|---:|---:|---|
-| S16 | 31,073 | 29,076 | The appendix and chapter 2 use different descriptions of the thermostat and dealer. Reconciling the rules required comparing the equation, parameters, captions and discussion, including targeted repeat checks. |
-| S17 | 33,718 | 30,172 | Comparing the unconstrained run, ten further scenarios, historical examples and index definitions required checking the feedback variables and reported values in separate passages. |
-| S18 | 42,143 | 40,032 | The twentieth numbered chapter and the endnotes add evidence about practice and the limits of the knot argument. The book’s examples build on earlier operations that had to be checked separately. |
-| S19 | 35,399 | 31,200 | The introduction, original argument, appended letter, questionnaire and later preface have different speakers. The extra checks concern contrary testimony and the scope of examples of proof. |
-| S20 | 42,609 | 33,100 | The generation account depends on examples spread across the book, including the assumed repertoire, the experiment’s fixed list, its stopping conditions and later qualifications about needs. |
-| S21 | 46,863 | 42,600 | The collected papers use different assumptions. Additional checks addressed theorem premises, the calibration, the pricing exception and exponents lost during extraction on printed page 148. |
+| S15 | 34,425 | 33,984 | The two treatments of a failed message differ in the remedies available. Rechecking both required the long paragraphs at Markdown lines 2049 and 2069. |
+| S16 | 31,275 | 29,076 | The appendix and chapter 2 use different descriptions of the thermostat and dealer. Reconciling the rules required comparing the equation, parameters, captions and discussion, including targeted repeat checks. |
+| S17 | 34,343 | 30,172 | Comparing the unconstrained run, ten further scenarios, historical examples and index definitions required checking the feedback variables and reported values in separate passages. |
+| S18 | 42,690 | 40,032 | The twentieth numbered chapter and the endnotes add evidence about practice and the limits of the knot argument. The book’s examples build on earlier operations that had to be checked separately. |
+| S19 | 35,803 | 31,200 | The introduction, original argument, appended letter, questionnaire and later preface have different speakers. The extra checks concern contrary testimony and the scope of examples of proof. |
+| S20 | 44,173 | 33,100 | The generation account depends on examples spread across the book, including the assumed repertoire, the experiment’s fixed list, its stopping conditions and later qualifications about needs. |
+| S21 | 49,548 | 42,600 | The collected papers use different assumptions. Additional checks addressed theorem premises, the calibration, the pricing exception and exponents lost during extraction on printed page 148. |
+
+## Follow-up on boundary cases
+
+A further check of all 21 works asked what would break each explanation. It sharpened 15 references and left six unchanged. The questions below point to the corresponding evidence and decisions under each work. The [reading ledger](depth-2026-12-27/reading-ledger.json) records 46 questions across 81 additional selections, including deliberate rereading. These selections account for 24,675 of the estimated tokens above. Checks of the printed notation settled the observation threshold in S02 and two rate conditions in S21. The exact velocities in S08 were calculated independently from the stated masses and collision order. The interpretation of the odds in S20 is an editorial qualification.
+
+| Work | Boundary question | Disposition |
+|---|---|---|
+| S01 | What follows when work ends indoors? | Revised |
+| S02 | What must repeated trials preserve? | Revised |
+| S03 | Would matching the total errors suffice? | Revised |
+| S04 | Can a timely display answer the wrong question? | Revised |
+| S05 | Can a job due at 5 have to finish by 2? | Revised |
+| S06 | Would accepting a hand proof settle VIPER? | Revised |
+| S07 | What happens when the nearest food runs out? | Revised |
+| S08 | Can an asymmetric result pass both conservation tests? | Revised |
+| S09 | Could both directions work separately? | Retained |
+| S10 | Does one delegate have a veto? | Revised |
+| S11 | What can fail if the listener hears the speaker? | Revised |
+| S12 | How many hires cover training alone? | Revised |
+| S13 | Would a successful check on the written contents suffice? | Revised |
+| S14 | Can a poor prospect still deserve investigation? | Retained |
+| S15 | When should the user see the server? | Retained |
+| S16 | Does every order replace a third of the gap? | Retained |
+| S17 | Does the footprint index trigger action? | Retained |
+| S18 | Does coloring one drawing decide the knot question? | Retained |
+| S19 | How strong is the everyday expectation about a tangent? | Revised |
+| S20 | Does counting functions give the odds of success? | Revised |
+| S21 | Which exceptional histories are ruled out? | Revised |
 
 ## S01 · [Computation and Human Experience — Philip E. Agre](../references/reference-agre-computation-and-human-experience.md)
 
 The description of generative reasoning confused a formal range of possibilities with an actual sequence of action. Life and RA lacked the mechanism that connects a changing reason to a move.
 
-**Revision.** An objection can block a move while its own support can be contested. A fast reused circuit can coexist with costly construction and a simulated pause. The generative claim is independently testable.
+**Revision.** An objection can block a move while its own support can be contested. A fast reused circuit can coexist with costly construction and a simulated pause. The generative claim is independently testable. Brightness only counts outdoors. Both time claims can lapse. Even a continuing compound action needs fresh adoption each cycle.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -38,7 +67,7 @@ The description of generative reasoning confused a formal range of possibilities
 | Chs. 8–10. | Contrast plan coordination with maintained argument and its costs. | PDF 173, 189, 193, 232. Retained prior transfer example, added a defeated proposal and a timing objection. |
 | Chs. 11–14. | Connect indexical language, activity-relative roles, operator contention and the limits of critique. | PDF 249, 267, 269–270, 272, 297, 304, 328, 331. Kept the game example. No full reconstruction of the visual circuitry. |
 
-**Evidence.** PDF 101 and 103 distinguish generative tests and realization. PDF 136–138 give alternative supports, 154–156 retrace the bell, 189 and 193 connect objections to motor sampling, 232 separates depth and elapsed time. PDF 269–270 and 304 locate the visual and naming costs.
+**Evidence.** PDF 101 and 103 distinguish generative tests and realization. PDF 136–138 give alternative supports, 154–156 retrace the bell, 189 and 193 connect objections to motor sampling, 232 separates depth and elapsed time. PDF 269–270 and 304 locate the visual and naming costs. Additional selections (PDF 138–139, 189, 232).
 
 **Question.** Why can the cost of a second move be high if hardly any rules fire, and how could stopping the world hide the cost?
 
@@ -48,7 +77,7 @@ The description of generative reasoning confused a formal range of possibilities
 
 Several named approaches stopped at a label, obscuring how simplifications actually work and which resources they consume.
 
-**Revision.** Each research paper now has a traceable condition or mechanism, including why a scarce container restores scheduling, how orientation stores state and when a zero bit fails to establish absence.
+**Revision.** Each research paper now has a traceable condition or mechanism, including why a scarce container restores scheduling, how orientation stores state and when a zero bit fails to establish absence. Restricted starts recur indefinitely with fair ties. Phase pooling needs independent observations above half accuracy at each state under stable error laws. For RULER, intersect broad bounds with the tighter consequences of known actions.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -60,7 +89,7 @@ Several named approaches stopped at a label, obscuring how simplifications actua
 | Papers 15–17. | Recover restart costs, costly sensing and alternative recurrent targets. | PDF 620, 643–644, 680. Retained prior legal-plan quantifier and memory distinction. |
 | Reviews 18–22. | Exclude the five secondary reviews as independent method sources. | Review openings checked at PDF 687, 703, 751, 759 and 767. No reading claim for the review bodies. PDF 750 is a garbled intervening scan. |
 
-**Evidence.** PDF 61–62 give the kitchen progress argument, 161 gives cyclic localization, 217 entrainment, 257 installation, 334 repair and 406–407 independent navigation reductions. PDF 517–518 add decreasing distance, 545–546 intersection of bounds, 644 costs of observing, 680 different training signals.
+**Evidence.** PDF 61–62 give the kitchen progress argument, 161 gives cyclic localization, 217 entrainment, 257 installation, 334 repair and 406–407 independent navigation reductions. PDF 517–518 add decreasing distance, 545–546 intersection of bounds, 644 costs of observing, 680 different training signals. Additional selections (PDF 117–119, 147, 158, 160–161, 406–407, 545–546, 625).
 
 **Question.** If a navigation policy uses no plan register, which of its reductions fails when destinations can be midway along a corridor, and which require a grid or a stable orientation?
 
@@ -70,7 +99,7 @@ Several named approaches stopped at a label, obscuring how simplifications actua
 
 The link between purposeful exclusion and psychological modeling was thin. The ethical account omitted the separate arguments about constitutive human roles and irreversible consequences.
 
-**Revision.** A failed association can help a memory model. Inability to verbalize a skill leaves demonstration available. An aid to reflection does not by itself answer a question about substitution. Irreversibility raises a distinct inquiry about need and alternatives.
+**Revision.** A failed association can help a memory model. Inability to verbalize a skill leaves demonstration available. An aid to reflection does not by itself answer a question about substitution. Irreversibility raises a distinct inquiry about need and alternatives. Omissions, intrusions from the intervening list and rapid recovery give separate targets for a model of recall.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -80,7 +109,7 @@ The link between purposeful exclusion and psychological modeling was thin. The e
 | Chs. 6–8. | Recover error as evidence, the limits of a program as theory, and objections that survive technical success. | OCR PDF 176–177, 182–183, 189, 195, 202, 208–209, 215, 223, 233, 240. Retained demonstrations, omitted generalizations about populations. |
 | Chs. 9–10. | Separate opacity of construction, historical selection and responsibility for deployment. | OCR PDF 247, 252–253, 260, 272, 279, 284–285, 291, 293, 295. Kept ethical criteria as the author’s position. Notes outside the probe. |
 
-**Evidence.** OCR PDF 104–105 describes the call convention, 176–177 the sparse cue and interference, 202 context deferred across a story, 223 learning by demonstration, 252–253 the earthquake record, 284–285 the two grounds for declining a project.
+**Evidence.** OCR PDF 104–105 describes the call convention, 176–177 the sparse cue and interference, 202 context deferred across a story, 223 learning by demonstration, 252–253 the earthquake record, 284–285 the two grounds for declining a project. Additional selections (PDF 176–177).
 
 **Question.** Would perfect recall make the model of syllable learning better, and what error pattern would cease to be explained?
 
@@ -90,7 +119,7 @@ The link between purposeful exclusion and psychological modeling was thin. The e
 
 A strong copier example lacked its method of comparison and a successful countercase. The second edition’s account of material agency remained abstract.
 
-**Revision.** The four-column transcript distinguishes detection from inference. An unsensed question can receive a timely picture. A responsive installation can deliberately leave intent open. Scope and responsibility change with the chosen boundary.
+**Revision.** The four-column transcript distinguishes detection from inference. An unsensed question can receive a timely picture. A responsive installation can deliberately leave intent open. Scope and responsibility change with the chosen boundary. Sequence VIII contrasts a request to identify the object with the designer’s explanation of purpose. It tests the apparent responsiveness in VII.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -100,7 +129,7 @@ A strong copier example lacked its method of comparison and a successful counter
 | Chs. 11–12. | Trace how scripts, trained perception and identification create practical order. | PDF 203, 210, 215–216, 222, 236. Kept prior service analysis, compressed the chatbot transcript. |
 | Chs. 13–15. | Separate recorded performance, collective animation and redesign without intent recognition. | PDF 246, 252, 262–263, 270, 279, 286, 294–295, 298–300. Concentrated on demonstrations, installations and boundary making. Other case histories are omitted. |
 
-**Evidence.** PDF 137–138 give fig. 8.2 and the role of the middle columns. PDF 154 gives sequence VII and the control-panel timing. PDF 210 gives local universality, 252 replay, 262–263 audience participation and 295, 298–300 tracking and accountable cuts.
+**Evidence.** PDF 137–138 give fig. 8.2 and the role of the middle columns. PDF 154 gives sequence VII and the control-panel timing. PDF 210 gives local universality, 252 replay, 262–263 audience participation and 295, 298–300 tracking and accountable cuts. Additional selections (PDF 138, 154, 174, 295).
 
 **Question.** If the display appears just as C asks where the aid is, which column establishes whether C’s question could have triggered it?
 
@@ -110,7 +139,7 @@ A strong copier example lacked its method of comparison and a successful counter
 
 Three broad lines covered six implementation chapters. The assurance section named relations and verification methods without enough detail to select one or diagnose a failed proof.
 
-**Revision.** The source now distinguishes absence from zero, sampling from quantization, inheritance from ceiling, trace inclusion from simulation, strong until from indefinite holding, and feasible paths from credible costs. Hardware assumptions accompany schedulability.
+**Revision.** The source now distinguishes absence from zero, sampling from quantization, inheritance from ceiling, trace inclusion from simulation, strong until from indefinite holding, and feasible paths from credible costs. Hardware assumptions accompany schedulability. A successor due at 3 takes one unit. The worked schedule now distinguishes the utilization bound, backward ordering and backward adjustment of deadlines.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -121,7 +150,7 @@ Three broad lines covered six implementation chapters. The assurance section nam
 | Chs. 13–16. | Restore temporal quantification, replacement direction, refinement, accepting cycles and path-cost bounds. | PDF 387, 389, 394, 400, 408, 413, 417, 426, 435–437, 439–440, 442, 462–466, 469–470, 473. Used the timing formulation alone. Unrelated exercise at PDF 477 excluded. |
 | Ch. 17 and appendices A–B. | Retain the existing scope description for security and privacy. Compress notation and complexity foundations into the methods that rely on them. | Ch. 17 mapped by contents only in this pass. No new technical treatment. PDF 515, 538 checked appendix roles. Bibliography and indexes excluded. |
 
-**Evidence.** PDF 148–149 contrast preemption and history. PDF 207, 211 separate two measurement losses. PDF 360, 363 distinguish resource protocols. PDF 389 supplies the strong-until caveat, 408 the timing of a choice, 436–437 the abstraction loop, 439–440, 442 the acceptance witness and 463–466, 469–470 the separate cost and flow premises.
+**Evidence.** PDF 148–149 contrast preemption and history. PDF 207, 211 separate two measurement losses. PDF 360, 363 distinguish resource protocols. PDF 389 supplies the strong-until caveat, 408 the timing of a choice, 436–437 the abstraction loop, 439–440, 442 the acceptance witness and 463–466, 469–470 the separate cost and flow premises. Additional selections (PDF 349–359).
 
 **Question.** If reset remains asserted forever and the controller never leaves its reset state, why can the stated temporal formula still fail, and whose behavior would have to change?
 
@@ -131,7 +160,7 @@ Three broad lines covered six implementation chapters. The assurance section nam
 
 The final chapter was one general statement. Reliability growth, conflicting positions on proof and the difference between commentary and a reusable derivation were hard to recover.
 
-**Revision.** Formality and mechanization can vary independently. A report of a lemma may leave its instantiation unavailable. A changing population of deployed projects complicates claims about verification and dependable operation.
+**Revision.** Formality and mechanization can vary independently. A report of a lemma may leave its instantiation unavailable. A changing population of deployed projects complicates claims about verification and dependable operation. Thomas defended a broader standard. Translation and coverage still require evidence. The dispute ended without a hearing. The different-median example remains sound.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -141,7 +170,7 @@ The final chapter was one general statement. Reliability growth, conflicting pos
 | Chs. 7–8. | Compare component agreement, refinement levels, tool records and changes in evaluation. | PDF 242–243, 265, 267, 277, 284, 301, 304, 311. Preserved earlier VIPER reconstruction. Compressed institutional biographies. |
 | Ch. 9. | Restore the Hoare paradox, plural proof cultures and distance from production. | PDF 315, 318, 320, 324, 328, 331, 338–339, 347. Later evidence outside the edition excluded. Endnotes not audited as a body. |
 
-**Evidence.** PDF 56 contrasts growth estimates and repair risks, 67–68 conditional correctness and termination, 128 two conflicting swaps, 139 the missing output, 206 procurement incentives, 242 inconsistent clock observations, 304 proof records, 315 and 318 selection and 347 public certainty.
+**Evidence.** PDF 56 contrasts growth estimates and repair risks, 67–68 conditional correctness and termination, 128 two conflicting swaps, 139 the missing output, 206 procurement incentives, 242 inconsistent clock observations, 304 proof records, 315 and 318 selection and 347 public certainty. Additional selections (PDF 242, 261–264).
 
 **Question.** If a prover reports every lemma by name but records no instantiations, what can later reviewers verify independently and what remains a matter of trust?
 
@@ -151,7 +180,7 @@ The final chapter was one general statement. Reliability growth, conflicting pos
 
 Transparency, bodily plasticity, distributed coordination and the closing historical claim were named without separating the mechanisms that could warrant them.
 
-**Revision.** A symbol can reorganize later unaided comparison. A sketch can change what is seen. A remote viewpoint depends on temporal correlation, while a narrative identity depends on continuing projects. Trail reinforcement and mutually weighted authority have different inputs.
+**Revision.** A symbol can reorganize later unaided comparison. A sketch can change what is seen. A remote viewpoint depends on temporal correlation, while a narrative identity depends on continuing projects. Trail reinforcement and mutually weighted authority have different inputs. The nearer route gets its second marking sooner. Depletion can shift traffic. A record of shared purchases need not favor short distances.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -161,7 +190,7 @@ Transparency, bodily plasticity, distributed coordination and the closing histor
 | Chs. 6–7. | Compare trail amplification, authority ranking and deliberate changes to collective filters. | PDF 156, 160, 162–164, 166, 171, 180, 186–187, 190, 199–201. Kept adverse feedback examples. Condensed the remaining objection list. |
 | Ch. 8. | Recover the successive reconstruction of environments. | PDF 208–209. Concluding argument retained. Notes and index outside the body audit. |
 
-**Evidence.** PDF 81–82 give relational transfer, 88 the sketch loop, 116 variable lag, 123 a different aim for telepresence, 137 active exploration, 143 narrative identity, 156 trail timing, 162–163 hub weighting and 199–200 the moderation variant.
+**Evidence.** PDF 81–82 give relational transfer, 88 the sketch loop, 116 variable lag, 123 a different aim for telepresence, 137 active exploration, 143 narrative identity, 156 trail timing, 162–163 hub weighting and 199–200 the moderation variant. Additional selections (PDF 155–156).
 
 **Question.** If the token has disappeared before a relation is recognized, what role could prior external scaffolding still have played, and how does that differ from looking back at a sketch?
 
@@ -171,7 +200,7 @@ Transparency, bodily plasticity, distributed coordination and the closing histor
 
 A central book on model layers had a detailed collision example but little method for tracing an operation, identifying lost timing, or interpreting a negative entropy.
 
-**Revision.** The reader can follow equality through a circuit and its instruction, see why operating time disappears, distinguish net information gain from differential entropy, and identify three ways a deterministic forecast can fail.
+**Revision.** The reader can follow equality through a circuit and its instruction, see why operating time disappears, distinguish net information gain from differential entropy, and identify three ways a deterministic forecast can fail. The exact velocities reconstructed from three pairwise impacts reproduce the printed approximations. The calculation preserves momentum and energy while selecting a direction.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -181,7 +210,7 @@ A central book on model layers had a detailed collision example but little metho
 | Chs. 10–11. | Distinguish failed forecasts from failed determinism and probability as belief from aggregate frequency. | PDF 219, 233, 243, 245. Preserved preceding collision and zero-probability examples. |
 | Ch. 12. | Link inherited paradigms and creative recombination to the evaluation of partnership. | PDF 255, 262, 264, 266–267. Used the final complementarity argument, omitted unrelated scenarios. Bibliography excluded. |
 
-**Evidence.** PDF 85–87 and 89 trace abstraction through logic and a processor, 136–139 motivate timed interfaces, 148–149 compare outcomes and averages, 154 and 157–158 distinguish density from information gain, 193 distinguishes naming from expansion, 219 bounds forecasts.
+**Evidence.** PDF 85–87 and 89 trace abstraction through logic and a processor, 136–139 motivate timed interfaces, 148–149 compare outcomes and averages, 154 and 157–158 distinguish density from information gain, 193 distinguishes naming from expansion, 219 bounds forecasts. Additional selections (PDF 228–229, 231).
 
 **Question.** If the differential entropy of a uniform measurement model is negative, what can still be measured in bits and what has not been encoded?
 
@@ -191,7 +220,7 @@ A central book on model layers had a detailed collision example but little metho
 
 Broad summaries obscured the difference between performance and understanding, and between trace matching, reciprocal simulation and a single bisimulation.
 
-**Revision.** The cache has a defensible performance measure while collective understanding lacks one. The switching game isolates how a first mover can lose the ability to respond. The policy question remains open.
+**Revision.** The cache has a defensible performance measure while collective understanding lacks one. The switching game isolates how a first mover can lose the ability to respond. The policy question remains open. Eduardo reaches being1. Pablo can then choose tock while Eduardo can only emit tick. The existing switch of leader already distinguishes the two tests.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -201,7 +230,7 @@ Broad summaries obscured the difference between performance and understanding, a
 | Chs. 10–12. | Trace attribution, intervention and the branching game. | PDF 157, 160, 174, 185, 190–191, 193, 199, 214–216, 219. Kept the prior artist study. Expanded automata only for the formal interaction question. |
 | Chs. 13–14. | Identify human attention limits, non-genetic transmission and open policy questions. | PDF 226, 232, 240, 247, 249, 258, 263, 265–267. Kept social selection and inheritance analogies. Biological history, notes and bibliography compressed or omitted. |
 
-**Evidence.** PDF 54–55 compare cache time and editing, 96–99 compare plausibility and trust, 112 gives gait recalibration, 193 intervention, 215–216 the Eduardo and Pablo switch, 232 attention and 266 the open collective issue.
+**Evidence.** PDF 54–55 compare cache time and editing, 96–99 compare plausibility and trust, 112 gives gait recalibration, 193 intervention, 215–216 the Eduardo and Pablo switch, 232 attention and 266 the open collective issue. Additional selections (PDF 215–216).
 
 **Question.** If both machines can imitate a fixed leader, which change of turn shows why they may still fail bisimulation?
 
@@ -211,7 +240,7 @@ Broad summaries obscured the difference between performance and understanding, a
 
 Process models and many cases had become lists of themes, especially the proposals for tools and the last five design cases.
 
-**Revision.** The sequence from changing goals to design alternatives and constraints is recoverable, with tests that expose different failures and contrary experiences of shared interfaces and shared internals.
+**Revision.** The sequence from changing goals to design alternatives and constraints is recoverable, with tests that expose different failures and contrary experiences of shared interfaces and shared internals. In the original delegations, two of three decide each owner’s vote. The budget exception starts strictly above ten percent. The separate route for escalation still applies.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -223,7 +252,7 @@ Process models and many cases had become lists of themes, especially the proposa
 | Chs. 21–27. | Preserve the different tests each building, machine, book or organization underwent. | PDF 282, 292, 302, 309, 311, 319–320, 326–327, 332, 338, 343, 352, 357, 359, 367, 369, 375, 378–380. Expand trade-offs and later failures. |
 | Ch. 28 and back matter. | Keep recommendations, bibliography and indexes outside the operational account. | PDF 384 identifies the annotated recommendations. No independent reading of the works recommended. |
 
-**Evidence.** PDF 208–209 (pp. 191–192) pavilion and study entries reveal changing questions. PDF 319–320 and 326–327 (pp. 302–303, 309–310) separate door clearance from visual space. PDF 357, 359 (pp. 340, 342) contrast dataset binding and common control blocks.
+**Evidence.** PDF 208–209 (pp. 191–192) pavilion and study entries reveal changing questions. PDF 319–320 and 326–327 (pp. 302–303, 309–310) separate door clearance from visual space. PDF 357, 359 (pp. 340, 342) contrast dataset binding and common control blocks. Additional selections (PDF 319, 326, 357, 359, 378–380).
 
 **Question.** How could a kitchen with adequate circulation still need different cabinets, and which test exposed each issue?
 
@@ -233,7 +262,7 @@ Process models and many cases had become lists of themes, especially the proposa
 
 The main examples established ordinary feedback but skipped unstable nested control, receiver limits, the institutional argument and how an experiment could discriminate competing accounts.
 
-**Revision.** A pair of loops can be distinguished by their behavior with and without a target. The three levels of language and the tactile speech test separate received variation from usable action.
+**Revision.** A pair of loops can be distinguished by their behavior with and without a target. The three levels of language and the tactile speech test separate received variation from usable action. Removing the speaker’s own signal from the receiver can elicit shouting even with a working outgoing line. The twelve-word test measures a narrower skill.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -244,7 +273,7 @@ The main examples established ordinary feedback but skipped unstable nested cont
 | IX–XI. | Follow mechanization, comparative experiments and active opposition through to induction. | PDF 119–120, 124, 130, 134–143, 146, 151, 153–155, 157, 159. Add operating distinctions, limited test results and the closing qualification. |
 | Foreword and back matter. | Keep the modern editorial voice, index and publication apparatus outside Wiener’s argument. | Contents boundary only. No fresh substantive review of the foreword. |
 
-**Evidence.** PDF 69–71 and 81 identify the receiving apparatus and three levels. PDF 138 gives the two gains and opposite activation conditions. PDF 140–143 delimit the tactile vocabulary trial. PDF 159 closes on induction.
+**Evidence.** PDF 69–71 and 81 identify the receiving apparatus and three levels. PDF 138 gives the two gains and opposite activation conditions. PDF 140–143 delimit the tactile vocabulary trial. PDF 159 closes on induction. Additional selections (PDF 140–142).
 
 **Question.** If the cart trembles only in darkness, which control relation is implicated, and why can introducing a purpose suppress the tremor?
 
@@ -254,7 +283,7 @@ The main examples established ordinary feedback but skipped unstable nested cont
 
 Chapters on specification, budgets, productivity, tooling and user documentation scarcely conveyed the procedures or their scope conditions.
 
-**Revision.** A maintainer can distinguish a standard from an accidental implementation behavior, identify noncomparable estimates, and connect the identity of the test copy to the sort of evidence needed after modification.
+**Revision.** A maintainer can distinguish a standard from an accidental implementation behavior, identify noncomparable estimates, and connect the identity of the test copy to the sort of evidence needed after modification. Two veterans reduce the remaining nine person-months to seven while the third trains new hires. Four hires would cover that estimate before repartitioning and extra testing.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -264,7 +293,7 @@ Chapters on specification, budgets, productivity, tooling and user documentation
 | Chs. 11–12. | Connect change control, maintenance, simulation and versions. | PDF 131–133, 135–136, 142, 144, 146–149. Add release and library distinctions without prescribing contemporary tooling. |
 | Chs. 13–15 and epilogue. | Link refinement, testing, the critical path and three levels of documentation. The epilogue qualifies expectations. | PDF 156–161, 163, 169–171, 178–180, 183, 188–189, 191. PDF 173 figure is not reliable text. Notes and index serve as apparatus. |
 
-**Evidence.** PDF 77–79 (pp. 63–65) limits of compatibility and IBM 1401 side effects. PDF 102, 104 (pp. 88, 90) warn against grossing up coding time. PDF 147, 180 (pp. 133, 166) controlled copies and tests just inside and outside the domain.
+**Evidence.** PDF 77–79 (pp. 63–65) limits of compatibility and IBM 1401 side effects. PDF 102, 104 (pp. 88, 90) warn against grossing up coding time. PDF 147, 180 (pp. 133, 166) controlled copies and tests just inside and outside the domain. Additional selections (PDF 36–39).
 
 **Question.** Why would a runnable definition answer every question yet make emulation harder, and which observations should be left open?
 
@@ -274,7 +303,7 @@ Chapters on specification, budgets, productivity, tooling and user documentation
 
 Several requirements for objecthood had been reduced to the injunction to care about accuracy. Context, integration and the architecture proposal lost their different burdens.
 
-**Revision.** The account distinguishes effective operation, grounded interpretation and commitment, and explains why a false report, an apparently impossible event and a failing ontology demand different responses.
+**Revision.** The account distinguishes effective operation, grounded interpretation and commitment, and explains why a false report, an apparently impossible event and a failing ontology demand different responses. The same local result can accompany a different destination. The reference now asks what would connect this write to the intended object.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -284,7 +313,7 @@ Several requirements for objecthood had been reduced to the injunction to care a
 | Chs. 10–11. | Differentiate stakes, language, practical judgment, delegation and possible cultivation. | PDF 126–127, 129–133, 138, 141, 143, 146, 148, 152, 154. Mark historical expectations and conjectures. |
 | Chs. 12–13. | Link reference, open-ended relevance and the TW distinction to data integration. References and index remain apparatus. | PDF 157, 159–165, 167–168. Preserve hypothetical enlargement and the difference between individuation and reality. No independent review of the bibliography. |
 
-**Evidence.** PDF 95–100 (selected pp. 74–79) articulate distributed contents and the recursion of a model tag. PDF 109–114 (pp. 88–93) three modalities, coffee, multiple registrations and commitment. PDF 164–165, 168 (pp. 143–144, 147) TW and the integration constraint.
+**Evidence.** PDF 95–100 (selected pp. 74–79) articulate distributed contents and the recursion of a model tag. PDF 109–114 (pp. 88–93) three modalities, coffee, multiple registrations and commitment. PDF 164–165, 168 (pp. 143–144, 147) TW and the integration constraint. Additional selections (PDF 103–105).
 
 **Question.** When two sources are related by a complete translation dictionary, why might the dictionary itself be the next registration requiring judgment?
 
@@ -294,7 +323,7 @@ Several requirements for objecthood had been reduced to the injunction to care a
 
 The eight chapters had only brief labels for experimental methods, generation of designs, the cost of searching and the feedback conditions on a long-range plan.
 
-**Revision.** Moves from representation to feasible procedure are explicit, including how a search branch can be worth pursuing yet yield an unacceptable artifact and why an aggregate may remain usable when details cannot be forecast.
+**Revision.** Moves from representation to feasible procedure are explicit, including how a search branch can be worth pursuing yet yield an unacceptable artifact and why an aggregate may remain usable when details cannot be forecast. The designer can abandon a route after paying for the search. The existing discussion separates the value of more information from that of the finished road.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -306,7 +335,7 @@ The eight chapters had only brief labels for experimental methods, generation of
 | Chs. 7–8. | Distinguish explanations of complexity, time scales, stable forms, compressibility and descriptions. | PDF 239, 241–242, 245, 248–249, 251, 253, 256, 259, 267, 270, 272, 276, 278, 281, 285, 287–289, 291, 294. Keep earlier watch and thermal accounts, add criteria for grouping. |
 | Front and end matter. | Separate Laird’s later introduction, prefaces and indexes from the eight chapters. | PDF 18 samples Simon’s revision note. No independent reading claim for the introduction, indexes or all endnotes. |
 
-**Evidence.** PDF 138, 140 distinguish two routes from text to operators or equations. PDF 179, 181, 183–184 separate value of inquiry from value of a road and style from objectives. PDF 204, 207, 211 qualify optimization and prediction. PDF 285, 289 contrast aggregation and generation.
+**Evidence.** PDF 138, 140 distinguish two routes from text to operators or equations. PDF 179, 181, 183–184 separate value of inquiry from value of a road and style from objectives. PDF 204, 207, 211 qualify optimization and prediction. PDF 285, 289 contrast aggregation and generation. Additional selections (PDF 181).
 
 **Question.** Why might the more expensive and less promising highway location deserve the next design study, without thereby becoming the chosen route?
 
@@ -316,7 +345,7 @@ The eight chapters had only brief labels for experimental methods, generation of
 
 The detailed request sequence survived but most material on kinds of breakdown, machine levels, language programs, professional domains and the authors’ full design example had contracted to slogans.
 
-**Revision.** The reader can see when naming a server intrudes, when it enables a remedy, how a store’s commitments can be reconfigured, and why formal design work creates distinctions and responsibility.
+**Revision.** The reader can see when naming a server intrudes, when it enables a remedy, how a store’s commitments can be reconfigured, and why formal design work creates distinctions and responsibility. Retrying and choosing a different server for forwarding require different terms. The existing example already changes the vocabulary with the available action.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -326,7 +355,7 @@ The detailed request sequence survived but most material on kinds of breakdown, 
 | Chs. 9–10. | Contrast formal conversations, frames and scripts with open-ended interpretation and evaluate the claims of expert-system projects. | Markdown 1438, 1465, 1504, 1522, 1568, 1576, 1596, 1663, 1689, 1752–1753, 1761. Keep historical examples within their setting. |
 | Chs. 11–12. | Connect deliberation, decision support, coordination and ontological design. Bibliography and indexes remain apparatus. | Markdown 1848–1850, 1856, 1870, 1912, 1926–1928, 1940, 2011, 2019, 2049, 2069, 2101, 2115, 2125, 2149, 2179, 2183–2184, 2192, 2221. Restore shop and server examples and the open-ended effect of tools. |
 
-**Evidence.** Markdown 1149–1159 (§7.2) separates hardware decomposition from representation. Markdown 1848–1856 (selected, §11.2) compares three ways out of the transport difficulty. Markdown 2049, 2069 (§12.1) tie server visibility to forwarding. Markdown 2101, 2125, 2149 (§12.2) specify stock, fit and alteration commitments.
+**Evidence.** Markdown 1149–1159 (§7.2) separates hardware decomposition from representation. Markdown 1848–1856 (selected, §11.2) compares three ways out of the transport difficulty. Markdown 2049, 2069 (§12.1) tie server visibility to forwarding. Markdown 2101, 2125, 2149 (§12.2) specify stock, fit and alteration commitments. Additional selections (Markdown 2049, 2069).
 
 **Question.** When could naming the mail server in an error message be precisely the right action after all, according to the authors?
 
@@ -336,7 +365,7 @@ The detailed request sequence survived but most material on kinds of breakdown, 
 
 The earlier note named the traps and leverage points but largely bypassed the nine models. Its thermostat account could be read as a claim that the printed equation implemented binary switching.
 
-**Revision.** The reconstructed 17.27°C equilibrium follows from bounded proportional heating. The order response is distinguished from perception and delivery, including an internal baseline discrepancy. The fishery and field compare changes in profitability with physical renewal.
+**Revision.** The reconstructed 17.27°C equilibrium follows from bounded proportional heating. The order response is distinguished from perception and delivery, including an internal baseline discrepancy. The fishery and field compare changes in profitability with physical renewal. The appendix adds the whole discrepancy in figure 32 and divides by the response delay in figures 34–36. The chapter conflict remains explicit.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -347,7 +376,7 @@ The earlier note named the traps and leverage points but largely bypassed the ni
 | Chs. 6–7. | Retain twelve leverage points and integrate the fifteen closing guidelines around evidence, responsibility and aims. | PDF 155, 157–161, 163, 165–169, 171–173, 176, 179, 181, 183, 185, 187, 190, 192–193. Retain the aquifer contrast. Identify the tax as an unimplemented proposal. |
 | Appendix. | Merge glossary, summaries and lists with the chapters and use the nine model specifications to check assumptions and qualifications. | PDF 194, 196, 198, 200–210. Recheck the thermostat and order rules against the text. Notes, bibliography, editorial matter and index are outside the model review. |
 
-**Evidence.** Ch. 2 pp. 36–39, 52–57, 62–65, 67–72 and Appendix pp. 195–203 (PDF 47–50, 63–68, 73–74, 76, 78–83, 202–210) show the hourly cap, order-rule mismatch, constrained investment and three yield schedules. Ch. 7 p. 177 distinguishes feedback design from enacted policy.
+**Evidence.** Ch. 2 pp. 36–39, 52–57, 62–65, 67–72 and Appendix pp. 195–203 (PDF 47–50, 63–68, 73–74, 76, 78–83, 202–210) show the hourly cap, order-rule mismatch, constrained investment and three yield schedules. Ch. 7 p. 177 distinguishes feedback design from enacted policy. Additional selections (PDF 207).
 
 **Question.** Does the appendix support both an on/off furnace in figure 18 and ordering one third of the inventory gap in figure 32?
 
@@ -357,7 +386,7 @@ The earlier note named the traps and leverage points but largely bypassed the ni
 
 Scenario 0, graph conventions, the IPAT decomposition, construction of both reported indices and the two market cases were missing or too compressed. The earlier scenario 1–10 contrasts remained useful.
 
-**Revision.** Explains how to compare plotted variables and separate a true trigger for technological change from a descriptive index. Contrasts the limiting experiment with subsequent runs and follows external cases through pressure, signal, delayed response and redistributed impact.
+**Revision.** Explains how to compare plotted variables and separate a true trigger for technological change from a descriptive index. Contrasts the limiting experiment with subsequent runs and follows external cases through pressure, signal, delayed response and redistributed impact. The summary indicators report outcomes. The reference already distinguishes these from feedback and separates the 1970 baseline from the tentative sustainable value.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -369,7 +398,7 @@ Scenario 0, graph conventions, the IPAT decomposition, construction of both repo
 | Ch. 8. | Separate institutional and ethical proposals from simulated results. | PDF 292, 295, 298, 300, 302, 305, 307–308. Compress the historical analogies, preserve the authors’ differing expectations. |
 | Appendices 1–2. | Account for the revision, scale conventions and two indicator constructions. | PDF 310–318. Expand feedback versus reporting and distinguish the normalization year from an estimated threshold. Endnotes, credits and index are locator aids. The separate software is outside this reading. |
 
-**Evidence.** Ch. 3 pp. 124–127 separate IPAT from dynamics. Ch. 4 pp. 152–156 and 172–174 isolate the relaxed assumptions and the welfare loss during footprint decline. Ch. 7 pp. 239–242, 248–252 separate multiple changes and timing. Appendices pp. 286–293 specify the triggers, plotting scales, welfare proxies and 1970 baseline.
+**Evidence.** Ch. 3 pp. 124–127 separate IPAT from dynamics. Ch. 4 pp. 152–156 and 172–174 isolate the relaxed assumptions and the welfare loss during footprint decline. Ch. 7 pp. 239–242, 248–252 separate multiple changes and timing. Appendices pp. 286–293 specify the triggers, plotting scales, welfare proxies and 1970 baseline. Additional selections (PDF 310–311, 318, 320).
 
 **Question.** Could a fall in the plotted footprint indicate a collapse, and does a value of one tell the simulation to start a corrective loop?
 
@@ -379,7 +408,7 @@ Scenario 0, graph conventions, the IPAT decomposition, construction of both repo
 
 The reference counted nineteen chapters although A Mathematical Awakening is chapter 20. It stopped at rotation in the tactile model, skipped the alternative sum reconstructions and left the role of a knot invariant invisible.
 
-**Revision.** Restores the mirror operation and why it survives rotation, three treatments of the same sum, practice in changing viewpoint and the proof obligations that distinguish a new drawing from a different knot.
+**Revision.** Restores the mirror operation and why it survives rotation, three treatments of the same sum, practice in changing viewpoint and the proof obligations that distinguish a new drawing from a different knot. The argument needs all three colors and preservation under moves connecting equivalent diagrams. The reference already identifies both obligations.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -391,7 +420,7 @@ The reference counted nineteen chapters although A Mathematical Awakening is cha
 | Chs. 17–19. | Separate social purpose and reason outside mathematics from deductions in an explicit model and the neural analogy. | PDF 178, 180, 182, 184, 186–187, 189, 192, 195, 198, 200, 202, 204, 206, 208, 210, 212–214. Keep the uncertain attribution and elephant counterexample. Omit crime narrative and anatomical detail. |
 | Ch. 20, Epilogue and notes. | Restore the numbered chapter and distinguish testimony, teaching, discovery and eventual proof. | PDF 7–8, 215–216, 218, 220, 222, 224, 226, 228–229, 231, 233, 235, 237, 239–248. Sample notes for evidence limits and the knot outline. Credits, acknowledgments and index supply no additional practice. |
 
-**Evidence.** PDF 7–8, 215 establish the count. PDF 76–79 show the exchange of signs and rotation. PDF 118, 124–128 give the staircase, its missing half cubes and the random draw. PDF 162–163, 244–245 supply the knot test and Reidemeister dependence. PDF 198 separates an exhaustive classification from a scientific model.
+**Evidence.** PDF 7–8, 215 establish the count. PDF 76–79 show the exchange of signs and rotation. PDF 118, 124–128 give the staircase, its missing half cubes and the random draw. PDF 162–163, 244–245 supply the knot test and Reidemeister dependence. PDF 198 separates an exhaustive classification from a scientific model. Additional selections (PDF 244–245).
 
 **Question.** If a trefoil drawing uses three colors and a plain circle uses one, what still has to be shown before these drawings decide whether the knots differ?
 
@@ -401,7 +430,7 @@ The reference counted nineteen chapters although A Mathematical Awakening is cha
 
 The previous account recited stages and differences but lacked the prefacer’s counterevidence, opposing errors of search, what the visible schema preserves and why an entirely explicit proof can leave a student lost.
 
-**Revision.** Relates provisional search to concentrated and scattered attempts, distinguishes an idea intruding during interruption from a result after renewed work and gives a concrete reason to preserve a precise intermediate result.
+**Revision.** Relates provisional search to concentrated and scattered attempts, distinguishes an idea intruding during interruption from a result after renewed work and gives a concrete reason to preserve a precise intermediate result. Common sense may allow exceptional points. Hadamard counters it with a curve lacking a tangent everywhere and contrasts a correct intuition about separation.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -413,7 +442,7 @@ The previous account recited stages and differences but lacked the prefacer’s 
 | Chs. VIII–IX and Final Remarks. | Keep historical confidence separate from reconstruction, then ask what selects a problem. | PDF 142–151, 153–159. Sample Galois, Poincaré, Cardan and the question of direction. Retain the earlier historical caution for Fermat and Riemann without developing their technical problems. |
 | Appendices I–II. | Locate separate questions on access to a sign and its argument and compare Einstein’s reservations. | PDF 160–166. Preserve the distinction between exact testimony, survey question and authorial inference. Bibliographic notes were used selectively. |
 
-**Evidence.** Preface pp. xii–xiv contrasts competing mechanisms. Pp. 34–39 qualify incubation, pp. 49–55 report opposite failures, pp. 78–82 contrast a visible ribbon and a reusable formula. Pp. 102–105 and 141 pair the plane-curve examples with the appended inquiry on where the argument appears.
+**Evidence.** Preface pp. xii–xiv contrasts competing mechanisms. Pp. 34–39 qualify incubation, pp. 49–55 report opposite failures, pp. 78–82 contrast a visible ribbon and a reusable formula. Pp. 102–105 and 141 pair the plane-curve examples with the appended inquiry on where the argument appears. Additional selections (PDF 125).
 
 **Question.** If the student sees immediately that a closed curve separates the plane, which part of that knowledge is actually available and how does that differ from expecting a tangent?
 
@@ -423,7 +452,7 @@ The previous account recited stages and differences but lacked the prefacer’s 
 
 The three principles and the six events were present, but the circuit experiment, fixed-list simplification, multiple routes to new elements and the time needed to learn a different organization were largely absent.
 
-**Revision.** Follows effects into a measuring instrument and assemblies into revised organizations. The restricted experiment with Polak shows the contribution of intermediate functions while leaving endogenous needs outside the experiment.
+**Revision.** Follows effects into a measuring instrument and assemblies into revised organizations. The restricted experiment with Polak shows the contribution of intermediate functions while leaving endogenous needs outside the experiment. The adder’s sixteen inputs and nine outputs identify a function. Reuse and retention alter the sampling process. The probability caution is an editorial inference.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -435,7 +464,7 @@ The three principles and the six events were present, but the circuit experiment
 | Chs. 10–11. | Trace structural and social changes and separate human evaluation from generation. | PDF 187, 189, 191–193, 195, 197, 199–201, 203, 205, 207, 209, 211. Reconstruct the branching consequences of the factory and the alliance argument. |
 | Notes. | Check selected qualifications to the narrative. | PDF 214, 217, 224. Include the qualification about newly constructed prerequisites. Bibliography, acknowledgments and index are navigation, not further chapters. |
 
-**Evidence.** PDF 48–51 distinguish a signal from a reference. PDF 91–93, 119, 129 trace subproblems and three routes. PDF 138, 154–155 compare the Lancashire buildings and electrification. PDF 169–170, 179–181 separate the subset count from the reported experiment. PDF 191–193 trace textile machinery into institutions.
+**Evidence.** PDF 48–51 distinguish a signal from a reference. PDF 91–93, 119, 129 trace subproblems and three routes. PDF 138, 154–155 compare the Lancashire buildings and electrification. PDF 169–170, 179–181 separate the subset count from the reported experiment. PDF 191–193 trace textile machinery into institutions. Additional selections (PDF 178–181).
 
 **Question.** Can the reported circuit experiment establish that newly invented means create their own needs, or only the importance of retaining means useful at intermediate stages?
 
@@ -445,7 +474,7 @@ The three principles and the six events were present, but the circuit experiment
 
 The overview left distinct forms of dominance implicit, did not specify the exploration schedule and lacked the substitution exception to strategic price cutting.
 
-**Revision.** The next-entry probability can now be reconstructed from several choice rules. Limited private samples can support near dominance even though neither endpoint is a limit. The learning theorem, fitted behavior and pricing experiment have separate assumptions.
+**Revision.** The next-entry probability can now be reconstructed from several choice rules. Limited private samples can support near dominance even though neither endpoint is a limit. The learning theorem, fitted behavior and pricing experiment have separate assumptions. The urn result specifies a convergence rate and leaves unstable vertices open. With sufficiently fast agglomeration growth, persistent sharing can occur on sequences of probability zero.
 
 | Part of the source | Role in this reference | Selected checks and editorial disposition |
 |---|---|---|
@@ -456,7 +485,7 @@ The overview left distinct forms of dominance implicit, did not specify the expl
 | Chs. 8–9. | Distinguish schedules of exploration, lab evidence and strategic adjustment of switching prices. Summarize appendix arguments selectively. | PDF 161–174, 176–179, 184–186, 188–192, 194–199, 201–204. Added normalization, calibration, melioration, continuation values and the substitution exception. |
 | Ch. 10. | Separate convergence tests, attainable vertices, local stability and separability. Compress proofs and retain only pertinent closing applications. | PDF 209–223. Restored the product argument and the coordinate restriction. The reaction example joins ch. 3’s worked calculation. |
 
-**Evidence.** Ch. 3 pp. 38–45 on mobile spin-offs and majority sampling. Ch. 5 pp. 74–82, 86–88, 93–96 on Bayesian updating, the endpoint test and opposite stopping rules. Ch. 8 pp. 138–149, 154–156 on learning speed and melioration. Ch. 9 pp. 166–175, 178–179 on continuation and substitution. Ch. 10 pp. 191–199 on reachable vertices and separability.
+**Evidence.** Ch. 3 pp. 38–45 on mobile spin-offs and majority sampling. Ch. 5 pp. 74–82, 86–88, 93–96 on Bayesian updating, the endpoint test and opposite stopping rules. Ch. 8 pp. 138–149, 154–156 on learning speed and melioration. Ch. 9 pp. 166–175, 178–179 on continuation and substitution. Ch. 10 pp. 191–199 on reachable vertices and separability. Additional selections (PDF 64–66, 79–85).
 
 **Question.** If buyers can observe noisy performance from a bounded private sample, does a product with almost every sale eventually make every sale, and what would change under a common public record?
 

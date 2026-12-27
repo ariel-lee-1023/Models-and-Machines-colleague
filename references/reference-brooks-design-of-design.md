@@ -77,7 +77,7 @@
 
 - [M1,M3] The joint computer center turned decision-making power into the scarce resource. Three universities wanted the advantages of pooling equipment while preserving distinct institutional interests. Shared ownership made the allocation of authority a design question.
 
-- [M3,M4] Ordinary board decisions required a majority of members voting as individuals. Fundamental matters required agreement among institutions. An owner could table a question for a month and elevate it by a letter from its chief executive. Brooks recalls no use of the safeguard and credits its availability with making cooperation easier. As shares of use diverged, the owners ultimately tied an additional representative to a threshold share (ch. 27, pp. 361–363).
+- [M3,M4] Ordinary decisions needed a simple majority of the directors present and voting as individuals. An annual budget increase above 10 percent counted as fundamental. Exactly 10 percent did not trigger that rule. All the institutions had to agree on fundamental matters. Each institution needed a two-thirds vote within its delegation, originally two directors out of three. One dissenting director could therefore lose even on a fundamental issue. An owner could table a question for a month and elevate it by a letter from its chief executive. Brooks recalls no use of the safeguard and credits its availability with making cooperation easier. As shares of use diverged, the owners ultimately tied an additional representative to a threshold share (ch. 27, pp. 361–363).
 
 ## Worked Example
 
