@@ -5,7 +5,7 @@
 
 ## Mental Model (read first)
 
-[M1,M3,M4] The agent–environment relationship is an object of analysis and design. The volume contains disagreements about architecture and representation: logical methods, dynamic programming, dynamical systems, and situated control coexist. The shared lesson is to identify the environmental properties that make a mechanism successful instead of attributing all success to intelligence inside the agent. M-tags are an editorial bridge to Lee, not claims of a single theory shared by the volume.
+[M1,M3,M4] A simple controller may succeed because the environment reliably provides the information needed to act. What can the agent sense now? Which conditions does its own activity maintain? What must it remember? Logical specifications, dynamic programming, dynamical systems and situated control give different accounts of how much representation the work requires.
 
 ## Frameworks & Structure
 
@@ -19,7 +19,8 @@
 
 ### 3. Barto, Bradtke, and Singh — Real-time dynamic programming (p. 81)
 
-- [M1,M2,M3] **Real-Time Dynamic Programming (RTDP); Asynchronous DP**: improve decisions through value backups concentrated on states encountered during interaction. The method bridges planning and reinforcement learning, including uncertain transitions. Its optimality results depend on the stated problem class and update assumptions; “real-time” in the title is not a hard deadline guarantee on a deployed processor.
+- [M1,M2,M3] **Real-Time Dynamic Programming (RTDP) and asynchronous updates** (§§6.1–6.2): between consecutive decisions, update the estimated cost of the state just visited and optionally those of other states. Act greedily on the latest estimates, giving every tied action continuing opportunities. An all-states convergence result requires continuing updates throughout the state space. Under the unrestricted trial scheme each state starts infinitely many trials with probability one. Interrupt the update at the boundary so a trainer’s reset never contributes to the cost. For the discounted problem this yields convergence with probability one from any initial estimates (theorem 1). Optimal actions can still alternate. The result gives no processor deadline.
+- [M1,M2,M3] **Restricted starts in stochastic shortest paths** (§§5.3 and 6.2, theorem 3): an absorbing goal usually prevents all states from remaining mutually accessible. With trials restricted to designated starts, a state is relevant if some optimal policy can reach it from one of them. For the undiscounted result, initialize goal costs to zero and never overestimate initial costs. Every non-goal action must have positive cost and some policy must lead eventually to a goal from every state with probability one. Then optimal values and behavior on the relevant states can emerge with probability one without continuing to update every irrelevant state. The savings depend on how widely the search branches.
 - [M1,M3] **Markovian Decision Problems; Discounted Cost**: in the discounted formulation, a policy is assessed by expected accumulated cost with discount factor strictly between zero and one. The recurrence exploits the modeled state structure. Before using its conclusion, establish that the state carries the relevant history and that the objective reflects the task; optimization cannot repair a misframed cost function.
 
 ### 4. Basye, Dean, and Kaelbling — Learning dynamics (p. 139)
@@ -44,7 +45,7 @@
 
 ### 9. Horswill — Analysis of adaptation and environment (p. 367)
 
-- [M1,M3] **Conditional Optimizations**: an environmental constraint licenses a transformation into a more efficient mechanism with equivalent behavior under that constraint. Post-hoc analysis can reveal what a working robot relies on and why it fails elsewhere. Record each constraint with its optimization; without the condition, the preserved-behavior argument does not travel.
+- [M1,M3] **Conditional Optimizations**: an environmental constraint licenses a transformation into a more efficient mechanism with equivalent behavior under that constraint. Post-hoc analysis can reveal what a working robot relies on and why it fails elsewhere. A transformation may transfer to another design that meets its condition. This retrospective account does not automatically synthesize an agent for an arbitrary new task.
 
 ### 10. Kirsh — The intelligent use of space (p. 397)
 
@@ -52,7 +53,7 @@
 
 ### 11. Lespérance and Levesque — Indexical knowledge and robot action (p. 435)
 
-- [M1,M3,M4] **Indexical vs. Objective Knowledge**: knowing an object's position relative to oneself can suffice to act without knowing its absolute coordinates. Their modal-logical account specifies knowledge prerequisites and effects in this setting. Logic is therefore compatible with situated knowledge; do not treat every logical formalism as committed to a complete detached world model.
+- [M1,M3,M4] **Indexical vs. Objective Knowledge**: knowing an object's position relative to oneself can suffice to act without knowing its absolute coordinates. A modal logic can specify these knowledge prerequisites and effects without presupposing a complete detached world model.
 
 ### 12. Lyons and Hendriks — Exploiting patterns of interaction (p. 483)
 
@@ -68,7 +69,7 @@
 
 ### 15. Shoham and Tennenholtz — Social laws, off-line design (p. 597)
 
-- [M1,M3,M4] **Social Laws for Artificial Agent Societies**: constrain individual behavior in advance to make coexistence and goal achievement possible. Assess what restrictions preserve useful possibilities for participants and what the model assumes about their compliance. An admissible coordination law in a formal society is not thereby a legitimate policy for humans.
+- [M1,M3,M4] **Social Laws for Artificial Agent Societies**: constrain individual behavior in advance to make coexistence and goal achievement possible. For each pair of focal states there must be a legal plan under which every execution from the first visits the second (defs. 3.4–3.5, p. 611). The plan selects an action at each state. Different successors can call for different next actions, so a fixed sequence need not suffice. One successful path alone cannot witness this guarantee. The off-line savings depend on stability of the system.
 
 ### 16. Webber and colleagues — Instructions, intentions, and expectations (p. 619)
 
@@ -77,12 +78,12 @@
 ### 17. Whitehead and Lin — Non-Markov decision processes (p. 637)
 
 - [M1,M2,M3] **Hidden State Tasks; Markov Assumption**: the agent's current representation must contain information relevant to predicting action effects for the usual Markov formulation. Limited sensors and controllable sensing can violate that condition even when the underlying environment admits a state model. Distinguish environmental state from current observation.
-- [M1,M3,M4] **Consistent Representation (CR) Method**: first choose perceptual actions to obtain an adequate representation, then choose overt action. It unifies approaches including Lion, G-algorithm, and CS-QL. It assumes suitable sensing can identify the relevant current condition; it is unsuitable where information must be remembered across time.
-- [M1,M3] **Stored-State Algorithms**: combine current input with maintained internal state when immediate sensing cannot disambiguate the situation. A better current observation and a history-sensitive representation solve different problems. Choose based on what is hidden and whether present sensing can recover it; the reference does not reproduce individual algorithm convergence proofs.
+- [M1,M3,M4] **Consistent Representation (CR) Method**: first choose perceptual actions to obtain an adequate representation, then choose overt action. It unifies approaches including Lion, G-algorithm, and CS-QL. The perceptual controller adapts when a monitor detects that its representation loses predictive distinctions. A distinction between external states may safely disappear if the resulting representation still suffices to predict future rewards (fig. 8 and §4.4, pp. 656–657). This does not rescue a strategy limited to immediate sensing when the crucial evidence occurred earlier. The G-algorithm can also miss bits whose relevance appears only in combination.
+- [M1,M3] **Stored-State Algorithms** (§5.1, fig. 10, pp. 658–659): when a cue has disappeared, two situations that look identical now may still demand different actions. Window-Q adds the last *N* sensations and actions to the current sensation. A short window can lose the cue. A long one burdens training with irrelevant differences. Recurrent-Q and recurrent-model instead retain contextual features. In principle a feature can preserve a much older distinction. Learning which distinction matters remains difficult.
 
 ## Worked Example
 
-[M1,M3,M4] **Reconstructed from Kirsh's spatial analysis (p. 397 onward).** A person rearranges task materials so that the next choice is easier to see, or manipulates a Tetris piece to expose its relation to available space. An action-only model can count the move as unnecessary because it does not directly advance the final arrangement. A model including perception and computation can explain its contribution. Before deleting the move from a workflow, test whether the replacement preserves those cognitive benefits. The categories distinguish simplified choice, perception, and computation; this example compresses their use rather than reproducing an experiment or effect size.
+[M1,M3,M4] **Kirsh, external rotation in Tetris (figs. 10–11 and §6, pp. 428–431).** Players often rotate pieces while still deciding where to put them. On one hypothesis the movement supplies a view of a possible orientation sooner than a mental rotation would. Physical rotation can then aid the search even if the player chooses a different orientation. The timing matters. A view that arrives after the placement comparison contributes nothing to that comparison. The computation has moved into the coordinated sequence of motor action and perception. The observed burst of rotations alone does not show that every turn has this function.
 
 ## Decision Rules & Judgment
 
@@ -90,7 +91,7 @@
 - [M1,M2] If learning fails, distinguish stochastic transitions, noisy observations, unknown actions, and inadequate state representation.
 - [M3,M4] If an agent changes its environment, include the setup and maintenance work when assessing performance.
 - [M1,M3] If a formal guarantee is transferred, carry its objective, state definition, environment constraints, and execution assumptions with it.
-- [M1,M4] If comparing “reactive” and “deliberative” systems, compare actual runtime and design-time mechanisms rather than treating the labels as exclusive camps.
+- [M1,M4] A logical analysis can justify a controller whose operation requires no symbolic deduction. Locate the inference in the design process or in the running agent before classifying the system.
 
 ## Key Takeaways
 

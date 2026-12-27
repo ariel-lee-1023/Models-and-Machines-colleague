@@ -16,7 +16,7 @@
 ### Chapters 3–4: Proof by and with machines
 
 - [M1,M3] **Artificial Mathematicians?; Resolution** (ch. 3): automated theorem proving combines logical representations, inference rules, and search. Logical capability does not make search tractable or determine mathematical interest. Distinguish a proof's validity, the process of finding it, and its usefulness to a community.
-- [M1,M3] **Eden Defiled; Four-Color Proof** (ch. 4): the Appel–Haken case altered the relationship between mathematical argument, computation, and surveyability. Community acceptance involved judgments about programs and machines as well as the mathematical reduction. Do not report “computer-assisted” as either a defect or a guarantee without examining the dependency.
+- [M1,M3] **Eden Defiled; Four-Color Proof** (ch. 4): the Appel–Haken case altered the relationship between mathematical argument, computation, and surveyability. Appel and Haken's discharging procedure produced an unavoidable set of configurations. The part credited to Appel, Haken and Koch described how programs checked reducibility for each member. The former could be checked by hand with sustained effort, the mass of reductions practically could not. Confidence in the two parts rested on different forms of inspection.
 
 ### Chapter 5: Security models and excluded channels
 
@@ -27,14 +27,14 @@
 ### Chapter 6: Competing critiques
 
 - [M1,M3] **Social Processes** (ch. 6): Understandable arguments are checked, reused, corrected, and accepted through social practices [DeMillo, Lipton, and Perlis, as discussed in ch. 6]. A large formal derivation can be difficult to integrate into such practices. This disputed objection concerns acceptance practices; it does not demonstrate logical invalidity.
-- [M1,M3] **Category Mistakes** (ch. 6): Fetzer distinguishes formal mathematical objects from causally operating physical programs. That differs from the social-process critique. The useful design consequence is to label proof about a description separately from evidence that an actual device realizes it; it is not to abandon proof.
+- [M1,M3] **Category Mistakes** (ch. 6): A formal mathematical object and a causally operating physical program require different warrants (Fetzer's objection). Even perfect social agreement on a derivation leaves open whether the actual device realizes the description.
 
 ### Chapters 7–8: Machines and trusted mechanisms
 
 - [M1,M2,M3,M4] **SIFT; Clock Synchronization; Byzantine Faults** (ch. 7): fault-tolerant control depends on assumptions about components, clocks, and communication. Mathematical treatment of severe fault behavior can clarify what a system tolerates. A physical implementation must still meet the relevant timing and failure assumptions.
 - [M1,M3] **VIPER** (ch. 7): disputes about a verified microprocessor involved which design levels were connected by proof and which relied on other evidence. Identify every correspondence step from specification through circuit description to fabricated hardware. “Verified chip” is too broad unless those boundaries are supplied.
 - [M1,M3] **Pentium Division and Industrial Model Checking** (ch. 7): a concrete arithmetic fault can change commercial and engineering attitudes toward assurance. The historical case shows how mathematical concerns become consequential through actual use and trust; it does not supply current defect rates or a universal hierarchy of verification tools.
-- [M1,M3] **Logics, Machines, and Trust; LCF** (ch. 8): proof assistants embody particular logics and implementation strategies. The LCF tradition controls construction of theorem objects through a small trusted mechanism. Reducing the trusted base is useful without making compilers, runtime, hardware, or the chosen logic disappear.
+- [M1,M3] **Logics, Machines, and Trust; LCF** (ch. 8): proof assistants embody particular logics and implementation strategies. In Edinburgh LCF, a value of ML type `thm` is an axiom or results from applying an inference rule to existing theorems. Users can compose tactics that reduce a goal to subgoals. Such a recipe still has to produce theorem values through the permitted operations. Dependability at this level rests on the encoding of the axioms, the inference rules and the type checker. This protects derivability relative to the chosen axioms, which can themselves be user supplied.
 
 ### Chapter 9: Proof cultures and dependability
 
@@ -42,11 +42,11 @@
 
 ## Worked Example
 
-[M1,M3,M4] **Reconstructed from the security-model discussion in ch. 5.** A system is judged against a specified information-flow policy. Its proof succeeds, yet an omitted communication path or a permitted policy transition defeats the intended protection. First inspect whether the contested behavior is represented and whether it is allowed by the formal rules. If it is allowed, repair the policy or its assumptions; if it lies outside the model, widen the assurance boundary. Only if the proved relation fails on its own terms is a faulty proof or implementation the immediate diagnosis. The generalized sequence here distills the Bell–LaPadula, covert-channel, and System Z discussions rather than presenting them as one identical incident.
+[M1,M3,M4] **Where did the VIPER proof end? (ch. 7, figs. 7.6–7.7).** The intended chain ran from instruction specification through the major-state machine and block model to the logic gates. RSRE had a hand proof at the top and used intelligent exhaustive simulation for individual blocks below. Where the block specification made certain inputs irrelevant, the simulation could group many test cases together. Cambridge's Avra Cohn repeated the upper proof in HOL and attempted a direct link from specification to block model. Arithmetic obligations remained outside that mechanized proof. RSRE reported hand proofs for them. Cohn disputed whether the simulation constituted formal proof, and Brock and Hunt questioned whether the grouped tests covered every case. Agreement on this dispute would still leave a separate step. The lowest description in the chain was a model of the circuit, while the behavior of manufactured silicon required empirical evidence.
 
 ## Decision Rules & Judgment
 
-- [M1,M3] When told “proved correct,” ask: which description, specification, logic, assumptions, and correspondence steps?
+- [M1,M3] A correctness claim needs the description under proof, the specification it meets, the assumptions of the logic and the correspondence still to be shown.
 - [M1,M3] When a verified system disappoints, distinguish wrong specification, missing environment behavior, failed realization, and flawed deduction.
 - [M3,M4] When trust is delegated to a checker, identify its trusted base and the people responsible for maintaining that base.
 - [M3] When verification adoption fails, inspect institutional and economic conditions alongside mathematical strength.

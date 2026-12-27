@@ -1,0 +1,3449 @@
+{
+  "review": "2026-12-27",
+  "source_key": "IDs follow ../source-manifest.json. English reading copies. No source text is included.",
+  "coordinates": "One-based inclusive lines local to each reading copy. Physical PDF pages are one-based and distinct from printed page labels. A page map indexes extracted pages. Only reads record inspected ranges.",
+  "counts": "Input tokens estimate the cleaned text returned for each interval, including recorded headings. Apply bookrefs.denoise.clean with pdf, rst and blanks filters, collapse whitespace and use bookrefs.tokens.estimate_tokens. Zero-token spans returned no usable text. Output budgets are the planning allowances at the time of reading.",
+  "identity": "sha256 identifies the reading copy. For the three PDF-assisted readings, store the original Markdown and PDF hashes separately. Derived reading copies join lines with LF, with one final LF.",
+  "sources": {
+    "S01": {
+      "lines": 16540,
+      "output_budget": 2400,
+      "sha256": "4f00b98b84f6c105a430b8b252a7e9ed73677e680e714066695e45b8ca28df03",
+      "reference": "references/reference-agre-computation-and-human-experience.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S02": {
+      "lines": 45642,
+      "output_budget": 3800,
+      "sha256": "798b383d3c1933ef542a4b81e3ca0b7ab4797fc3ed9dc6bef73ded6da63a8f85",
+      "reference": "references/reference-agre-rosenschein-interaction-agency.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S03": {
+      "lines": 1079,
+      "output_budget": 2300,
+      "sha256": "43a398c3f543225856cd4528bd110935a5b9892b154face4467e00baddb68940",
+      "reference": "references/reference-weizenbaum-computer-power-human-reason.md",
+      "language": "English",
+      "coordinate_system": "Selected PDF pages only, via English OCR at 200 dpi. Concatenate the nonempty page texts, trimmed and split into lines, in physical page order.",
+      "original_markdown_sha256": "b1e97c4f09072e437cf7c1011a891aa1dce4806bc36be45f7f08e810c9e3c788",
+      "original_markdown_lines": 627,
+      "pdf_sha256": "6cbe7ef6754b32331517095f540ffad901bac79eccac5df7effce6ad475450fa",
+      "pdf_page_line_map": {
+        "4": [
+          1,
+          15
+        ],
+        "5": [
+          16,
+          39
+        ],
+        "6": [
+          40,
+          40
+        ],
+        "13": [
+          41,
+          55
+        ],
+        "17": [
+          56,
+          97
+        ],
+        "21": [
+          98,
+          138
+        ],
+        "126": [
+          139,
+          157
+        ],
+        "147": [
+          158,
+          175
+        ],
+        "148": [
+          176,
+          216
+        ],
+        "149": [
+          217,
+          257
+        ],
+        "150": [
+          258,
+          298
+        ],
+        "151": [
+          299,
+          339
+        ],
+        "152": [
+          340,
+          379
+        ],
+        "153": [
+          380,
+          422
+        ],
+        "154": [
+          423,
+          463
+        ],
+        "155": [
+          464,
+          503
+        ],
+        "156": [
+          504,
+          542
+        ],
+        "157": [
+          543,
+          586
+        ],
+        "165": [
+          587,
+          626
+        ],
+        "166": [
+          627,
+          666
+        ],
+        "244": [
+          667,
+          708
+        ],
+        "245": [
+          709,
+          746
+        ],
+        "247": [
+          747,
+          788
+        ],
+        "248": [
+          789,
+          830
+        ],
+        "274": [
+          831,
+          873
+        ],
+        "275": [
+          874,
+          913
+        ],
+        "276": [
+          914,
+          955
+        ],
+        "278": [
+          956,
+          998
+        ],
+        "280": [
+          999,
+          1038
+        ],
+        "281": [
+          1039,
+          1079
+        ]
+      },
+      "pdf_pages_read": [
+        4,
+        5,
+        21,
+        147,
+        148,
+        149,
+        165,
+        166,
+        244,
+        245,
+        275
+      ]
+    },
+    "S04": {
+      "lines": 3961,
+      "output_budget": 2300,
+      "sha256": "33a38018c3d21e40e6807de4c901227f1b049cb5b0a74612a706ea997c81bc2c",
+      "reference": "references/reference-suchman-human-machine-reconfigurations.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S05": {
+      "lines": 10706,
+      "output_budget": 3000,
+      "sha256": "a6e2eede1f3d1bc53de13b61ca9c44b5c1e0f01ef7761b580e8f73a28a77298c",
+      "reference": "references/reference-lee-seshia-embedded-systems.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S06": {
+      "lines": 4999,
+      "output_budget": 2400,
+      "sha256": "76572194c49abad532c2157de846073ff7841449984dcee02a5fdf43ed21699c",
+      "reference": "references/reference-mackenzie-mechanizing-proof.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S07": {
+      "lines": 2938,
+      "output_budget": 2100,
+      "sha256": "ca711a2ae6cf7b4e9e000bec12e990147d5e17bcdae972df8c86b68d1b267c76",
+      "reference": "references/reference-clark-natural-born-cyborgs.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S08": {
+      "lines": 3462,
+      "output_budget": 2800,
+      "sha256": "21df34b011c7b4dbf2af3d4e530a12538879ce96e7ed7543d8369cc45a9cbfce",
+      "reference": "references/reference-lee-plato-and-the-nerd.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S09": {
+      "lines": 2859,
+      "output_budget": 2400,
+      "sha256": "b1146e62127461428daeaf4d0761b89fb48f6419244bd1c2633730063dbbf364",
+      "reference": "references/reference-lee-coevolution.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S10": {
+      "lines": 6874,
+      "output_budget": 2500,
+      "sha256": "1561096eeeba2eaf41ef943ae6277d53841fb8f38b83d260db21873782b44341",
+      "reference": "references/reference-brooks-design-of-design.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S11": {
+      "lines": 910,
+      "output_budget": 2300,
+      "sha256": "ff8156003dad21b3017ae937ac974e72b21237c84b293b6a8b33a8e9ea31fd99",
+      "reference": "references/reference-wiener-human-use-human-beings.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S12": {
+      "lines": 6238,
+      "output_budget": 2300,
+      "sha256": "0781aead6c947b52459bbd60aff263001f0a8e13a7482172acf07d34d3ab94ad",
+      "reference": "references/reference-brooks-mythical-man-month.md",
+      "language": "English",
+      "coordinate_system": "Original Markdown lines followed by selected native PDF text pages, trimmed and split into lines, in physical page order.",
+      "original_markdown_sha256": "1527f810aafb351448f04b0e957bccd3e81a73427dc8b6310a434de993f50523",
+      "original_markdown_lines": 5448,
+      "pdf_sha256": "9765594ec9da26f32f3ce1d99f3972cdf6300737d403b432872d2639254f6e63",
+      "pdf_page_line_map": {
+        "6": [
+          5449,
+          5464
+        ],
+        "36": [
+          5465,
+          5496
+        ],
+        "37": [
+          5497,
+          5532
+        ],
+        "38": [
+          5533,
+          5588
+        ],
+        "39": [
+          5589,
+          5624
+        ],
+        "40": [
+          5625,
+          5634
+        ],
+        "46": [
+          5635,
+          5690
+        ],
+        "47": [
+          5691,
+          5735
+        ],
+        "48": [
+          5736,
+          5782
+        ],
+        "49": [
+          5783,
+          5827
+        ],
+        "130": [
+          5828,
+          5872
+        ],
+        "131": [
+          5873,
+          5921
+        ],
+        "162": [
+          5922,
+          5976
+        ],
+        "163": [
+          5977,
+          6038
+        ],
+        "164": [
+          6039,
+          6082
+        ],
+        "168": [
+          6083,
+          6132
+        ],
+        "169": [
+          6133,
+          6186
+        ],
+        "172": [
+          6187,
+          6238
+        ]
+      },
+      "pdf_pages_read": [
+        6,
+        36,
+        37,
+        38,
+        39,
+        40,
+        46,
+        47,
+        130,
+        162,
+        163,
+        164,
+        168,
+        169,
+        172
+      ]
+    },
+    "S13": {
+      "lines": 1597,
+      "output_budget": 2400,
+      "sha256": "597cb3802c8f5c9e8ed58d336cebafcc7c19eba648f22e1d11a27339bd9dcf86",
+      "reference": "references/reference-smith-reckoning-and-judgment.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S14": {
+      "lines": 2316,
+      "output_budget": 2600,
+      "sha256": "5ac5e9809728b19a9faf347f3431256f22f856bfdb6fcacd6458ba1d1c4b9723",
+      "reference": "references/reference-simon-sciences-of-artificial.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S15": {
+      "lines": 2781,
+      "output_budget": 2300,
+      "sha256": "85a626b3274895bf094aff43d4d93eb75901a5a950df3a233e9b978c0da4343e",
+      "reference": "references/reference-winograd-flores-computers-and-cognition.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S16": {
+      "lines": 3485,
+      "output_budget": 3300,
+      "sha256": "b84d02b905a7c1c8f746e5c136f93fe3ff6b8f4dbc9a1d7bce978ad1e72fae6a",
+      "reference": "references/reference-meadows-thinking-in-systems.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S17": {
+      "lines": 5285,
+      "output_budget": 3400,
+      "sha256": "05549d9ff040e9eb6ce17fe138c16aa35af77b0b7c4cbf37163115f2e0df2302",
+      "reference": "references/reference-meadows-randers-limits-to-growth.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S18": {
+      "lines": 2102,
+      "output_budget": 3000,
+      "sha256": "213650abc5a10d313183ea5fe51137ad5a6d9627241bef25571118690770624a",
+      "reference": "references/reference-bessis-mathematica.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S19": {
+      "lines": 6306,
+      "output_budget": 3100,
+      "sha256": "fa569e8497e693e059998911db795269c024c9c9f9161da8226af0308054cbe2",
+      "reference": "references/reference-hadamard-mathematicians-mind.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S20": {
+      "lines": 1785,
+      "output_budget": 4500,
+      "sha256": "2b5852d71b25c8cbfb626dc6ad4c977722ae232d9c80e7f8ffcda8066889a3a6",
+      "reference": "references/reference-arthur-nature-of-technology.md",
+      "language": "English",
+      "coordinate_system": "Original supplied Markdown, split into lines."
+    },
+    "S21": {
+      "lines": 12141,
+      "output_budget": 5200,
+      "sha256": "fb12572281cda8373387c32b6c11a35fcc535a07baa60342786851454a4d6d0f",
+      "reference": "references/reference-arthur-increasing-returns.md",
+      "language": "English",
+      "coordinate_system": "Original Markdown lines followed by selected native PDF text pages, trimmed and split into lines, in physical page order.",
+      "original_markdown_sha256": "747e592527670d8dc0f78e1bed0206dba3d5f5ea3752c1ceb4717cfafea2e728",
+      "original_markdown_lines": 10262,
+      "pdf_sha256": "e476d39fef1b34aef3b63dbb52de3b89eee56d4e51c6eee07706ad7c102fb7ef",
+      "pdf_page_line_map": {
+        "5": [
+          10263,
+          10292
+        ],
+        "30": [
+          10293,
+          10309
+        ],
+        "41": [
+          10310,
+          10350
+        ],
+        "45": [
+          10351,
+          10399
+        ],
+        "47": [
+          10400,
+          10439
+        ],
+        "48": [
+          10440,
+          10487
+        ],
+        "49": [
+          10488,
+          10531
+        ],
+        "51": [
+          10532,
+          10573
+        ],
+        "52": [
+          10574,
+          10612
+        ],
+        "53": [
+          10613,
+          10646
+        ],
+        "59": [
+          10647,
+          10689
+        ],
+        "60": [
+          10690,
+          10717
+        ],
+        "85": [
+          10718,
+          10756
+        ],
+        "86": [
+          10757,
+          10798
+        ],
+        "87": [
+          10799,
+          10840
+        ],
+        "95": [
+          10841,
+          10883
+        ],
+        "97": [
+          10884,
+          10925
+        ],
+        "99": [
+          10926,
+          10969
+        ],
+        "104": [
+          10970,
+          11014
+        ],
+        "109": [
+          11015,
+          11053
+        ],
+        "110": [
+          11054,
+          11093
+        ],
+        "112": [
+          11094,
+          11128
+        ],
+        "131": [
+          11129,
+          11166
+        ],
+        "146": [
+          11167,
+          11200
+        ],
+        "147": [
+          11201,
+          11242
+        ],
+        "148": [
+          11243,
+          11288
+        ],
+        "149": [
+          11289,
+          11343
+        ],
+        "150": [
+          11344,
+          11378
+        ],
+        "151": [
+          11379,
+          11428
+        ],
+        "166": [
+          11429,
+          11470
+        ],
+        "169": [
+          11471,
+          11518
+        ],
+        "174": [
+          11519,
+          11562
+        ],
+        "175": [
+          11563,
+          11604
+        ],
+        "176": [
+          11605,
+          11646
+        ],
+        "180": [
+          11647,
+          11690
+        ],
+        "198": [
+          11691,
+          11727
+        ],
+        "201": [
+          11728,
+          11821
+        ],
+        "202": [
+          11822,
+          11865
+        ],
+        "203": [
+          11866,
+          11908
+        ],
+        "209": [
+          11909,
+          11957
+        ],
+        "211": [
+          11958,
+          12016
+        ],
+        "214": [
+          12017,
+          12063
+        ],
+        "221": [
+          12064,
+          12103
+        ],
+        "222": [
+          12104,
+          12141
+        ]
+      },
+      "pdf_pages_read": [
+        5,
+        30,
+        41,
+        47,
+        48,
+        49,
+        59,
+        60,
+        85,
+        86,
+        87,
+        95,
+        99,
+        104,
+        109,
+        110,
+        112,
+        131,
+        147,
+        148,
+        149,
+        150,
+        151,
+        169,
+        174,
+        175,
+        201,
+        202,
+        203,
+        211,
+        214,
+        221,
+        222
+      ]
+    }
+  },
+  "reads": [
+    {
+      "source": "S03",
+      "start": 1,
+      "end": 39,
+      "tokens": 220,
+      "reason": "Edition, modeling purpose and historical objections to claims of unrestricted generality"
+    },
+    {
+      "source": "S03",
+      "start": 158,
+      "end": 216,
+      "tokens": 842,
+      "reason": "Edition, modeling purpose and historical objections to claims of unrestricted generality",
+      "question": "Which substantive passages survive the page-marker-only conversion?",
+      "resolution": "OCR from the matched 1976 PDF supplied the selected introduction, machine, model, reverse-check and judgment passages. Uninspected pages and uncertain glyphs remain outside this review."
+    },
+    {
+      "source": "S03",
+      "start": 587,
+      "end": 626,
+      "tokens": 557,
+      "reason": "Edition, modeling purpose and historical objections to claims of unrestricted generality"
+    },
+    {
+      "source": "S03",
+      "start": 667,
+      "end": 708,
+      "tokens": 585,
+      "reason": "Edition, modeling purpose and historical objections to claims of unrestricted generality"
+    },
+    {
+      "source": "S03",
+      "start": 874,
+      "end": 913,
+      "tokens": 564,
+      "reason": "Edition, modeling purpose and historical objections to claims of unrestricted generality"
+    },
+    {
+      "source": "S03",
+      "start": 217,
+      "end": 257,
+      "tokens": 589,
+      "reason": "Limits on inference from similarity, physical intervention and independent testing"
+    },
+    {
+      "source": "S03",
+      "start": 627,
+      "end": 666,
+      "tokens": 612,
+      "reason": "Limits on inference from similarity, physical intervention and independent testing"
+    },
+    {
+      "source": "S03",
+      "start": 709,
+      "end": 746,
+      "tokens": 446,
+      "reason": "Limits on inference from similarity, physical intervention and independent testing"
+    },
+    {
+      "source": "S03",
+      "start": 98,
+      "end": 138,
+      "tokens": 549,
+      "reason": "Limits on inference from similarity, physical intervention and independent testing"
+    },
+    {
+      "source": "S01",
+      "start": 8663,
+      "end": 8707,
+      "tokens": 578,
+      "reason": "Failure of dependency transfer and the limits of parallel activity in Pengi"
+    },
+    {
+      "source": "S01",
+      "start": 12716,
+      "end": 12764,
+      "tokens": 657,
+      "reason": "Failure of dependency transfer and the limits of parallel activity in Pengi"
+    },
+    {
+      "source": "S01",
+      "start": 11754,
+      "end": 11821,
+      "tokens": 1053,
+      "reason": "Test cube geometry and failure of transfer on altered role assignments"
+    },
+    {
+      "source": "S01",
+      "start": 12765,
+      "end": 12795,
+      "tokens": 348,
+      "reason": "Test cube geometry and failure of transfer on altered role assignments"
+    },
+    {
+      "source": "S01",
+      "start": 8708,
+      "end": 8755,
+      "tokens": 300,
+      "reason": "Test cube geometry and failure of transfer on altered role assignments"
+    },
+    {
+      "source": "S01",
+      "start": 11608,
+      "end": 11650,
+      "tokens": 534,
+      "reason": "Resolve the actions in the worked example and compare dependency update to its original chain"
+    },
+    {
+      "source": "S01",
+      "start": 5491,
+      "end": 5512,
+      "tokens": 263,
+      "reason": "Resolve the actions in the worked example and compare dependency update to its original chain"
+    },
+    {
+      "source": "S02",
+      "start": 6206,
+      "end": 6240,
+      "tokens": 609,
+      "reason": "Check update guarantees, epistemic actions, hidden-state limits and the coordination criterion"
+    },
+    {
+      "source": "S02",
+      "start": 24844,
+      "end": 24877,
+      "tokens": 480,
+      "reason": "Check update guarantees, epistemic actions, hidden-state limits and the coordination criterion"
+    },
+    {
+      "source": "S02",
+      "start": 24986,
+      "end": 25045,
+      "tokens": 714,
+      "reason": "Check update guarantees, epistemic actions, hidden-state limits and the coordination criterion"
+    },
+    {
+      "source": "S02",
+      "start": 38600,
+      "end": 38634,
+      "tokens": 412,
+      "reason": "Check update guarantees, epistemic actions, hidden-state limits and the coordination criterion"
+    },
+    {
+      "source": "S02",
+      "start": 34946,
+      "end": 34967,
+      "tokens": 256,
+      "reason": "Check update guarantees, epistemic actions, hidden-state limits and the coordination criterion"
+    },
+    {
+      "source": "S02",
+      "start": 6241,
+      "end": 6272,
+      "tokens": 435,
+      "reason": "Which states need updating or discriminating, and which changes still allow stated goals?"
+    },
+    {
+      "source": "S02",
+      "start": 38568,
+      "end": 38599,
+      "tokens": 494,
+      "reason": "Which states need updating or discriminating, and which changes still allow stated goals?"
+    },
+    {
+      "source": "S02",
+      "start": 35848,
+      "end": 35875,
+      "tokens": 194,
+      "reason": "Which states need updating or discriminating, and which changes still allow stated goals?"
+    },
+    {
+      "source": "S02",
+      "start": 24941,
+      "end": 24969,
+      "tokens": 442,
+      "reason": "Which states need updating or discriminating, and which changes still allow stated goals?"
+    },
+    {
+      "source": "S02",
+      "start": 21182,
+      "end": 21209,
+      "tokens": 375,
+      "reason": "Which states need updating or discriminating, and which changes still allow stated goals?"
+    },
+    {
+      "source": "S02",
+      "start": 35800,
+      "end": 35847,
+      "tokens": 584,
+      "reason": "Formal goal quantifiers, cross-time limitation and the status of Kirsh’s rotation hypothesis"
+    },
+    {
+      "source": "S02",
+      "start": 38635,
+      "end": 38668,
+      "tokens": 338,
+      "reason": "Formal goal quantifiers, cross-time limitation and the status of Kirsh’s rotation hypothesis"
+    },
+    {
+      "source": "S02",
+      "start": 24887,
+      "end": 24915,
+      "tokens": 272,
+      "reason": "Formal goal quantifiers, cross-time limitation and the status of Kirsh’s rotation hypothesis"
+    },
+    {
+      "source": "S04",
+      "start": 1440,
+      "end": 1444,
+      "tokens": 605,
+      "reason": "Verify alignment of copier history, changed instructions and repair by users versus system"
+    },
+    {
+      "source": "S04",
+      "start": 1584,
+      "end": 1584,
+      "tokens": 701,
+      "reason": "Verify alignment of copier history, changed instructions and repair by users versus system"
+    },
+    {
+      "source": "S04",
+      "start": 2194,
+      "end": 2203,
+      "tokens": 175,
+      "reason": "Verify alignment of copier history, changed instructions and repair by users versus system"
+    },
+    {
+      "source": "S04",
+      "start": 2219,
+      "end": 2219,
+      "tokens": 213,
+      "reason": "Verify alignment of copier history, changed instructions and repair by users versus system"
+    },
+    {
+      "source": "S04",
+      "start": 2323,
+      "end": 2329,
+      "tokens": 429,
+      "reason": "Verify alignment of copier history, changed instructions and repair by users versus system"
+    },
+    {
+      "source": "S04",
+      "start": 2425,
+      "end": 2425,
+      "tokens": 579,
+      "reason": "Verify alignment of copier history, changed instructions and repair by users versus system"
+    },
+    {
+      "source": "S04",
+      "start": 2515,
+      "end": 2521,
+      "tokens": 602,
+      "reason": "Verify alignment of copier history, changed instructions and repair by users versus system"
+    },
+    {
+      "source": "S04",
+      "start": 2531,
+      "end": 2532,
+      "tokens": 671,
+      "reason": "Limits of tutoring diagnosis and what users infer from a generic explanation"
+    },
+    {
+      "source": "S04",
+      "start": 2513,
+      "end": 2513,
+      "tokens": 82,
+      "reason": "Limits of tutoring diagnosis and what users infer from a generic explanation"
+    },
+    {
+      "source": "S04",
+      "start": 2331,
+      "end": 2331,
+      "tokens": 10,
+      "reason": "Limits of tutoring diagnosis and what users infer from a generic explanation"
+    },
+    {
+      "source": "S04",
+      "start": 2962,
+      "end": 2962,
+      "tokens": 597,
+      "reason": "Distinguish visibility and dependency in later reconstruction from the original empirical study"
+    },
+    {
+      "source": "S04",
+      "start": 3564,
+      "end": 3564,
+      "tokens": 694,
+      "reason": "Distinguish visibility and dependency in later reconstruction from the original empirical study"
+    },
+    {
+      "source": "S05",
+      "start": 1288,
+      "end": 1290,
+      "tokens": 440,
+      "reason": "Check Zeno location and whether simple uniqueness justifies constructive execution"
+    },
+    {
+      "source": "S05",
+      "start": 1310,
+      "end": 1310,
+      "tokens": 83,
+      "reason": "Check Zeno location and whether simple uniqueness justifies constructive execution"
+    },
+    {
+      "source": "S05",
+      "start": 2914,
+      "end": 2922,
+      "tokens": 647,
+      "reason": "Check Zeno location and whether simple uniqueness justifies constructive execution"
+    },
+    {
+      "source": "S05",
+      "start": 3174,
+      "end": 3174,
+      "tokens": 490,
+      "reason": "Check Zeno location and whether simple uniqueness justifies constructive execution"
+    },
+    {
+      "source": "S05",
+      "start": 1413,
+      "end": 1417,
+      "tokens": 367,
+      "reason": "Audit determinism, bouncing ball geometry and schedulability bounds"
+    },
+    {
+      "source": "S05",
+      "start": 2005,
+      "end": 2009,
+      "tokens": 275,
+      "reason": "Audit determinism, bouncing ball geometry and schedulability bounds"
+    },
+    {
+      "source": "S05",
+      "start": 2049,
+      "end": 2055,
+      "tokens": 171,
+      "reason": "Audit determinism, bouncing ball geometry and schedulability bounds"
+    },
+    {
+      "source": "S05",
+      "start": 2288,
+      "end": 2289,
+      "tokens": 224,
+      "reason": "Audit determinism, bouncing ball geometry and schedulability bounds"
+    },
+    {
+      "source": "S05",
+      "start": 6097,
+      "end": 6100,
+      "tokens": 447,
+      "reason": "Audit determinism, bouncing ball geometry and schedulability bounds"
+    },
+    {
+      "source": "S05",
+      "start": 6194,
+      "end": 6194,
+      "tokens": 94,
+      "reason": "Audit determinism, bouncing ball geometry and schedulability bounds"
+    },
+    {
+      "source": "S05",
+      "start": 6247,
+      "end": 6247,
+      "tokens": 404,
+      "reason": "Audit determinism, bouncing ball geometry and schedulability bounds"
+    },
+    {
+      "source": "S05",
+      "start": 2035,
+      "end": 2048,
+      "tokens": 128,
+      "reason": "Ground contact guard, recurrence and limits on period and deadline assumptions"
+    },
+    {
+      "source": "S05",
+      "start": 6101,
+      "end": 6114,
+      "tokens": 119,
+      "reason": "Ground contact guard, recurrence and limits on period and deadline assumptions"
+    },
+    {
+      "source": "S05",
+      "start": 6195,
+      "end": 6200,
+      "tokens": 206,
+      "reason": "Ground contact guard, recurrence and limits on period and deadline assumptions"
+    },
+    {
+      "source": "S05",
+      "start": 6248,
+      "end": 6258,
+      "tokens": 136,
+      "reason": "Ground contact guard, recurrence and limits on period and deadline assumptions"
+    },
+    {
+      "source": "S05",
+      "start": 5973,
+      "end": 5979,
+      "tokens": 27,
+      "reason": "Ground contact guard, recurrence and limits on period and deadline assumptions"
+    },
+    {
+      "source": "S05",
+      "start": 2252,
+      "end": 2255,
+      "tokens": 111,
+      "reason": "Ground contact guard, recurrence and limits on period and deadline assumptions"
+    },
+    {
+      "source": "S05",
+      "start": 2010,
+      "end": 2034,
+      "tokens": 204,
+      "reason": "Distinguish balanced counts from executable scheduling and verify finite-time guard"
+    },
+    {
+      "source": "S05",
+      "start": 3052,
+      "end": 3058,
+      "tokens": 289,
+      "reason": "Distinguish balanced counts from executable scheduling and verify finite-time guard"
+    },
+    {
+      "source": "S05",
+      "start": 3073,
+      "end": 3085,
+      "tokens": 529,
+      "reason": "Distinguish balanced counts from executable scheduling and verify finite-time guard"
+    },
+    {
+      "source": "S05",
+      "start": 5980,
+      "end": 5993,
+      "tokens": 261,
+      "reason": "Distinguish balanced counts from executable scheduling and verify finite-time guard"
+    },
+    {
+      "source": "S05",
+      "start": 6115,
+      "end": 6124,
+      "tokens": 68,
+      "reason": "Distinguish balanced counts from executable scheduling and verify finite-time guard"
+    },
+    {
+      "source": "S05",
+      "start": 3059,
+      "end": 3072,
+      "tokens": 288,
+      "reason": "Verify SDF figure number and justifiable utilization bound direction"
+    },
+    {
+      "source": "S05",
+      "start": 6125,
+      "end": 6133,
+      "tokens": 125,
+      "reason": "Verify SDF figure number and justifiable utilization bound direction"
+    },
+    {
+      "source": "S06",
+      "start": 2276,
+      "end": 2276,
+      "tokens": 357,
+      "reason": "Trace the VIPER hardware design record, LCF encapsulation and separate mathematical surveyability question"
+    },
+    {
+      "source": "S06",
+      "start": 2286,
+      "end": 2286,
+      "tokens": 693,
+      "reason": "Trace the VIPER hardware design record, LCF encapsulation and separate mathematical surveyability question"
+    },
+    {
+      "source": "S06",
+      "start": 2292,
+      "end": 2292,
+      "tokens": 699,
+      "reason": "Trace the VIPER hardware design record, LCF encapsulation and separate mathematical surveyability question"
+    },
+    {
+      "source": "S06",
+      "start": 2298,
+      "end": 2298,
+      "tokens": 699,
+      "reason": "Trace the VIPER hardware design record, LCF encapsulation and separate mathematical surveyability question"
+    },
+    {
+      "source": "S06",
+      "start": 2304,
+      "end": 2304,
+      "tokens": 686,
+      "reason": "Trace the VIPER hardware design record, LCF encapsulation and separate mathematical surveyability question"
+    },
+    {
+      "source": "S06",
+      "start": 2529,
+      "end": 2529,
+      "tokens": 685,
+      "reason": "Trace the VIPER hardware design record, LCF encapsulation and separate mathematical surveyability question"
+    },
+    {
+      "source": "S06",
+      "start": 1257,
+      "end": 1257,
+      "tokens": 136,
+      "reason": "Trace the VIPER hardware design record, LCF encapsulation and separate mathematical surveyability question"
+    },
+    {
+      "source": "S06",
+      "start": 2513,
+      "end": 2513,
+      "tokens": 274,
+      "reason": "Compare the user-level automation argument to trusted inference and the human side of the four-color proof"
+    },
+    {
+      "source": "S06",
+      "start": 2519,
+      "end": 2519,
+      "tokens": 511,
+      "reason": "Compare the user-level automation argument to trusted inference and the human side of the four-color proof"
+    },
+    {
+      "source": "S06",
+      "start": 2523,
+      "end": 2523,
+      "tokens": 130,
+      "reason": "Compare the user-level automation argument to trusted inference and the human side of the four-color proof"
+    },
+    {
+      "source": "S06",
+      "start": 1263,
+      "end": 1265,
+      "tokens": 377,
+      "reason": "Compare the user-level automation argument to trusted inference and the human side of the four-color proof"
+    },
+    {
+      "source": "S07",
+      "start": 1131,
+      "end": 1131,
+      "tokens": 634,
+      "reason": "Role of actual tools over time, learned fluency and mediated presence"
+    },
+    {
+      "source": "S07",
+      "start": 1091,
+      "end": 1091,
+      "tokens": 407,
+      "reason": "Role of actual tools over time, learned fluency and mediated presence"
+    },
+    {
+      "source": "S07",
+      "start": 347,
+      "end": 347,
+      "tokens": 672,
+      "reason": "Role of actual tools over time, learned fluency and mediated presence"
+    },
+    {
+      "source": "S07",
+      "start": 351,
+      "end": 351,
+      "tokens": 480,
+      "reason": "Role of actual tools over time, learned fluency and mediated presence"
+    },
+    {
+      "source": "S07",
+      "start": 937,
+      "end": 937,
+      "tokens": 226,
+      "reason": "Role of actual tools over time, learned fluency and mediated presence"
+    },
+    {
+      "source": "S07",
+      "start": 254,
+      "end": 254,
+      "tokens": 651,
+      "reason": "Check the precise flight-deck contrast and whether neighborhood filtering also enables discovery"
+    },
+    {
+      "source": "S07",
+      "start": 260,
+      "end": 260,
+      "tokens": 311,
+      "reason": "Check the precise flight-deck contrast and whether neighborhood filtering also enables discovery"
+    },
+    {
+      "source": "S07",
+      "start": 1433,
+      "end": 1433,
+      "tokens": 606,
+      "reason": "Check the precise flight-deck contrast and whether neighborhood filtering also enables discovery"
+    },
+    {
+      "source": "S08",
+      "start": 2705,
+      "end": 2752,
+      "tokens": 2880,
+      "reason": "Check conditions of collision order, failed joint transition and the scope of incompleteness"
+    },
+    {
+      "source": "S08",
+      "start": 2753,
+      "end": 2764,
+      "tokens": 24,
+      "reason": "Inspect continuous contact variant, limits to transitive abstraction and zero probability of outcomes"
+    },
+    {
+      "source": "S08",
+      "start": 832,
+      "end": 832,
+      "tokens": 152,
+      "reason": "Inspect continuous contact variant, limits to transitive abstraction and zero probability of outcomes"
+    },
+    {
+      "source": "S08",
+      "start": 858,
+      "end": 858,
+      "tokens": 175,
+      "reason": "Inspect continuous contact variant, limits to transitive abstraction and zero probability of outcomes"
+    },
+    {
+      "source": "S08",
+      "start": 882,
+      "end": 882,
+      "tokens": 379,
+      "reason": "Inspect continuous contact variant, limits to transitive abstraction and zero probability of outcomes"
+    },
+    {
+      "source": "S08",
+      "start": 2977,
+      "end": 2981,
+      "tokens": 660,
+      "reason": "Inspect continuous contact variant, limits to transitive abstraction and zero probability of outcomes"
+    },
+    {
+      "source": "S08",
+      "start": 2795,
+      "end": 2809,
+      "tokens": 1636,
+      "reason": "Find the alternative continuous treatment and distinguish its sensitivity from nonuniqueness"
+    },
+    {
+      "source": "S09",
+      "start": 748,
+      "end": 748,
+      "tokens": 691,
+      "reason": "Check timing and the precise benefits and costs of negative feedback"
+    },
+    {
+      "source": "S09",
+      "start": 756,
+      "end": 756,
+      "tokens": 397,
+      "reason": "Check timing and the precise benefits and costs of negative feedback"
+    },
+    {
+      "source": "S09",
+      "start": 772,
+      "end": 778,
+      "tokens": 440,
+      "reason": "Check timing and the precise benefits and costs of negative feedback"
+    },
+    {
+      "source": "S09",
+      "start": 802,
+      "end": 813,
+      "tokens": 611,
+      "reason": "Separate training from continuous feedback, identify portrait chain and test design versus selection"
+    },
+    {
+      "source": "S09",
+      "start": 1565,
+      "end": 1579,
+      "tokens": 1030,
+      "reason": "Separate training from continuous feedback, identify portrait chain and test design versus selection"
+    },
+    {
+      "source": "S09",
+      "start": 2612,
+      "end": 2612,
+      "tokens": 436,
+      "reason": "Separate training from continuous feedback, identify portrait chain and test design versus selection"
+    },
+    {
+      "source": "S09",
+      "start": 2614,
+      "end": 2620,
+      "tokens": 759,
+      "reason": "Check conditions for intervention under coevolution and Lee’s proposed response"
+    },
+    {
+      "source": "S09",
+      "start": 834,
+      "end": 834,
+      "tokens": 314,
+      "reason": "Check timing-dependent failure of correction and definition of digital creationism"
+    },
+    {
+      "source": "S09",
+      "start": 899,
+      "end": 899,
+      "tokens": 814,
+      "reason": "Check timing-dependent failure of correction and definition of digital creationism"
+    },
+    {
+      "source": "S09",
+      "start": 2538,
+      "end": 2538,
+      "tokens": 423,
+      "reason": "Check timing-dependent failure of correction and definition of digital creationism"
+    },
+    {
+      "source": "S10",
+      "start": 1122,
+      "end": 1122,
+      "tokens": 552,
+      "reason": "Recover the division of design authority and cases for collaborative exceptions"
+    },
+    {
+      "source": "S10",
+      "start": 1136,
+      "end": 1144,
+      "tokens": 350,
+      "reason": "Recover the division of design authority and cases for collaborative exceptions"
+    },
+    {
+      "source": "S10",
+      "start": 1254,
+      "end": 1254,
+      "tokens": 572,
+      "reason": "Recover the division of design authority and cases for collaborative exceptions"
+    },
+    {
+      "source": "S10",
+      "start": 1262,
+      "end": 1262,
+      "tokens": 106,
+      "reason": "Recover the division of design authority and cases for collaborative exceptions"
+    },
+    {
+      "source": "S10",
+      "start": 1764,
+      "end": 1764,
+      "tokens": 192,
+      "reason": "Recover budget migration, how inches of view governed actual choices and the piling error"
+    },
+    {
+      "source": "S10",
+      "start": 1774,
+      "end": 1794,
+      "tokens": 842,
+      "reason": "Recover budget migration, how inches of view governed actual choices and the piling error"
+    },
+    {
+      "source": "S10",
+      "start": 3657,
+      "end": 3675,
+      "tokens": 332,
+      "reason": "Recover budget migration, how inches of view governed actual choices and the piling error"
+    },
+    {
+      "source": "S10",
+      "start": 3779,
+      "end": 3779,
+      "tokens": 110,
+      "reason": "Recover budget migration, how inches of view governed actual choices and the piling error"
+    },
+    {
+      "source": "S10",
+      "start": 3893,
+      "end": 3903,
+      "tokens": 294,
+      "reason": "Recover budget migration, how inches of view governed actual choices and the piling error"
+    },
+    {
+      "source": "S10",
+      "start": 3961,
+      "end": 3979,
+      "tokens": 638,
+      "reason": "Recover budget migration, how inches of view governed actual choices and the piling error"
+    },
+    {
+      "source": "S10",
+      "start": 4009,
+      "end": 4023,
+      "tokens": 160,
+      "reason": "Check the remaining six case headings and identify distinctions worth transferring beyond the beach house"
+    },
+    {
+      "source": "S10",
+      "start": 4329,
+      "end": 4346,
+      "tokens": 159,
+      "reason": "Check the remaining six case headings and identify distinctions worth transferring beyond the beach house"
+    },
+    {
+      "source": "S10",
+      "start": 4667,
+      "end": 4693,
+      "tokens": 287,
+      "reason": "Check the remaining six case headings and identify distinctions worth transferring beyond the beach house"
+    },
+    {
+      "source": "S10",
+      "start": 4967,
+      "end": 4982,
+      "tokens": 144,
+      "reason": "Check the remaining six case headings and identify distinctions worth transferring beyond the beach house"
+    },
+    {
+      "source": "S10",
+      "start": 5154,
+      "end": 5178,
+      "tokens": 157,
+      "reason": "Check the remaining six case headings and identify distinctions worth transferring beyond the beach house"
+    },
+    {
+      "source": "S10",
+      "start": 5327,
+      "end": 5345,
+      "tokens": 160,
+      "reason": "Check the remaining six case headings and identify distinctions worth transferring beyond the beach house"
+    },
+    {
+      "source": "S10",
+      "start": 4984,
+      "end": 4997,
+      "tokens": 426,
+      "reason": "Follow through to the contrast between the software, book and organizational designs"
+    },
+    {
+      "source": "S10",
+      "start": 5194,
+      "end": 5217,
+      "tokens": 348,
+      "reason": "Follow through to the contrast between the software, book and organizational designs"
+    },
+    {
+      "source": "S10",
+      "start": 5347,
+      "end": 5357,
+      "tokens": 350,
+      "reason": "Follow through to the contrast between the software, book and organizational designs"
+    },
+    {
+      "source": "S11",
+      "start": 1,
+      "end": 23,
+      "tokens": 99,
+      "reason": "Ground edition, elevator causal contrast, and distinction between altered response and policy"
+    },
+    {
+      "source": "S11",
+      "start": 146,
+      "end": 154,
+      "tokens": 1830,
+      "reason": "Ground edition, elevator causal contrast, and distinction between altered response and policy"
+    },
+    {
+      "source": "S11",
+      "start": 264,
+      "end": 264,
+      "tokens": 627,
+      "reason": "Ground edition, elevator causal contrast, and distinction between altered response and policy"
+    },
+    {
+      "source": "S11",
+      "start": 268,
+      "end": 268,
+      "tokens": 673,
+      "reason": "Ground edition, elevator causal contrast, and distinction between altered response and policy"
+    },
+    {
+      "source": "S11",
+      "start": 860,
+      "end": 878,
+      "tokens": 431,
+      "reason": "Recover publication details, conditions on learning and the passages behind the goal and interference claims"
+    },
+    {
+      "source": "S11",
+      "start": 272,
+      "end": 272,
+      "tokens": 661,
+      "reason": "Recover publication details, conditions on learning and the passages behind the goal and interference claims"
+    },
+    {
+      "source": "S11",
+      "start": 628,
+      "end": 628,
+      "tokens": 370,
+      "reason": "Recover publication details, conditions on learning and the passages behind the goal and interference claims"
+    },
+    {
+      "source": "S11",
+      "start": 698,
+      "end": 698,
+      "tokens": 661,
+      "reason": "Recover publication details, conditions on learning and the passages behind the goal and interference claims"
+    },
+    {
+      "source": "S11",
+      "start": 710,
+      "end": 710,
+      "tokens": 125,
+      "reason": "Recover publication details, conditions on learning and the passages behind the goal and interference claims"
+    },
+    {
+      "source": "S11",
+      "start": 684,
+      "end": 686,
+      "tokens": 45,
+      "reason": "Confirm which claims belong in chapters X and XI and recover the purpose distinction"
+    },
+    {
+      "source": "S11",
+      "start": 702,
+      "end": 704,
+      "tokens": 613,
+      "reason": "Confirm which claims belong in chapters X and XI and recover the purpose distinction"
+    },
+    {
+      "source": "S11",
+      "start": 630,
+      "end": 638,
+      "tokens": 469,
+      "reason": "Resolve the chapter boundary and whether active opposition defines the final chapter"
+    },
+    {
+      "source": "S11",
+      "start": 714,
+      "end": 718,
+      "tokens": 26,
+      "reason": "Resolve the chapter boundary and whether active opposition defines the final chapter"
+    },
+    {
+      "source": "S11",
+      "start": 720,
+      "end": 724,
+      "tokens": 1056,
+      "reason": "Verify the nonspecific claim on active opposition against the chapter’s own account"
+    },
+    {
+      "source": "S11",
+      "start": 728,
+      "end": 728,
+      "tokens": 663,
+      "reason": "Verify the nonspecific claim on active opposition against the chapter’s own account"
+    },
+    {
+      "source": "S12",
+      "start": 680,
+      "end": 772,
+      "tokens": 918,
+      "reason": "Check staffing example against all original alternatives and second-system symptoms"
+    },
+    {
+      "source": "S12",
+      "start": 1463,
+      "end": 1463,
+      "tokens": 321,
+      "reason": "Check staffing example against all original alternatives and second-system symptoms"
+    },
+    {
+      "source": "S12",
+      "start": 5449,
+      "end": 5464,
+      "tokens": 186,
+      "reason": "Repair broken table ordering and figures in Markdown from corresponding native PDF pages. Check edition, two staffing assumptions, specialist pairing and pilot distinction"
+    },
+    {
+      "source": "S12",
+      "start": 5465,
+      "end": 5634,
+      "tokens": 1126,
+      "reason": "Repair broken table ordering and figures in Markdown from corresponding native PDF pages. Check edition, two staffing assumptions, specialist pairing and pilot distinction",
+      "question": "Does the 1975 scheduling illustration distinguish the two remaining-work estimates and the cost of teaching new staff?",
+      "resolution": "The 1975 PDF’s staffing discussion and diagrams distinguish nine and eighteen person-months and the month spent training two new people."
+    },
+    {
+      "source": "S12",
+      "start": 5635,
+      "end": 5735,
+      "tokens": 1025,
+      "reason": "Repair broken table ordering and figures in Markdown from corresponding native PDF pages. Check edition, two staffing assumptions, specialist pairing and pilot distinction"
+    },
+    {
+      "source": "S12",
+      "start": 5828,
+      "end": 5872,
+      "tokens": 493,
+      "reason": "Repair broken table ordering and figures in Markdown from corresponding native PDF pages. Check edition, two staffing assumptions, specialist pairing and pilot distinction"
+    },
+    {
+      "source": "S12",
+      "start": 5922,
+      "end": 6082,
+      "tokens": 1485,
+      "reason": "Recover precise conditions for incremental debugging and evidence of progress without suppressing reporting"
+    },
+    {
+      "source": "S12",
+      "start": 6083,
+      "end": 6186,
+      "tokens": 987,
+      "reason": "Recover precise conditions for incremental debugging and evidence of progress without suppressing reporting"
+    },
+    {
+      "source": "S12",
+      "start": 6187,
+      "end": 6238,
+      "tokens": 512,
+      "reason": "Recover precise conditions for incremental debugging and evidence of progress without suppressing reporting"
+    },
+    {
+      "source": "S13",
+      "start": 1014,
+      "end": 1024,
+      "tokens": 644,
+      "reason": "Check constitutive standards and the limits of a purely mechanical description of judgment"
+    },
+    {
+      "source": "S13",
+      "start": 1125,
+      "end": 1125,
+      "tokens": 375,
+      "reason": "Check constitutive standards and the limits of a purely mechanical description of judgment"
+    },
+    {
+      "source": "S13",
+      "start": 1166,
+      "end": 1177,
+      "tokens": 867,
+      "reason": "Check constitutive standards and the limits of a purely mechanical description of judgment"
+    },
+    {
+      "source": "S13",
+      "start": 1183,
+      "end": 1183,
+      "tokens": 395,
+      "reason": "Check constitutive standards and the limits of a purely mechanical description of judgment"
+    },
+    {
+      "source": "S13",
+      "start": 276,
+      "end": 281,
+      "tokens": 677,
+      "reason": "Examine the app, four forms of commitment, and whether machine judgment is precluded"
+    },
+    {
+      "source": "S13",
+      "start": 1058,
+      "end": 1067,
+      "tokens": 318,
+      "reason": "Examine the app, four forms of commitment, and whether machine judgment is precluded"
+    },
+    {
+      "source": "S13",
+      "start": 1094,
+      "end": 1094,
+      "tokens": 323,
+      "reason": "Examine the app, four forms of commitment, and whether machine judgment is precluded"
+    },
+    {
+      "source": "S13",
+      "start": 1221,
+      "end": 1234,
+      "tokens": 1097,
+      "reason": "Examine the app, four forms of commitment, and whether machine judgment is precluded"
+    },
+    {
+      "source": "S13",
+      "start": 1305,
+      "end": 1310,
+      "tokens": 57,
+      "reason": "Examine the app, four forms of commitment, and whether machine judgment is precluded"
+    },
+    {
+      "source": "S13",
+      "start": 1201,
+      "end": 1217,
+      "tokens": 834,
+      "reason": "Test scope of human–machine comparison and the source’s actual remedy for entrusting decisions"
+    },
+    {
+      "source": "S13",
+      "start": 1348,
+      "end": 1355,
+      "tokens": 365,
+      "reason": "Test scope of human–machine comparison and the source’s actual remedy for entrusting decisions"
+    },
+    {
+      "source": "S13",
+      "start": 1372,
+      "end": 1378,
+      "tokens": 389,
+      "reason": "Test scope of human–machine comparison and the source’s actual remedy for entrusting decisions"
+    },
+    {
+      "source": "S13",
+      "start": 1385,
+      "end": 1389,
+      "tokens": 34,
+      "reason": "Identify exactly how chapter 12 extends reference, including caveats on use"
+    },
+    {
+      "source": "S13",
+      "start": 1406,
+      "end": 1413,
+      "tokens": 487,
+      "reason": "Identify exactly how chapter 12 extends reference, including caveats on use"
+    },
+    {
+      "source": "S13",
+      "start": 1433,
+      "end": 1438,
+      "tokens": 51,
+      "reason": "Identify exactly how chapter 12 extends reference, including caveats on use"
+    },
+    {
+      "source": "S13",
+      "start": 1383,
+      "end": 1383,
+      "tokens": 338,
+      "reason": "Connect the three applications to the concluding practical distinction"
+    },
+    {
+      "source": "S13",
+      "start": 1397,
+      "end": 1397,
+      "tokens": 188,
+      "reason": "Connect the three applications to the concluding practical distinction"
+    },
+    {
+      "source": "S13",
+      "start": 1440,
+      "end": 1440,
+      "tokens": 14,
+      "reason": "Connect the three applications to the concluding practical distinction"
+    },
+    {
+      "source": "S14",
+      "start": 1818,
+      "end": 1834,
+      "tokens": 1362,
+      "reason": "Check the watchmaker calculation, what it actually shows, and the near-decomposability example"
+    },
+    {
+      "source": "S14",
+      "start": 1846,
+      "end": 1846,
+      "tokens": 511,
+      "reason": "Check the watchmaker calculation, what it actually shows, and the near-decomposability example"
+    },
+    {
+      "source": "S14",
+      "start": 1880,
+      "end": 1886,
+      "tokens": 1054,
+      "reason": "Check the watchmaker calculation, what it actually shows, and the near-decomposability example"
+    },
+    {
+      "source": "S14",
+      "start": 347,
+      "end": 353,
+      "tokens": 784,
+      "reason": "Ground symbol systems claim, endogenous aspiration adjustment and the evolution of social aims"
+    },
+    {
+      "source": "S14",
+      "start": 413,
+      "end": 419,
+      "tokens": 912,
+      "reason": "Ground symbol systems claim, endogenous aspiration adjustment and the evolution of social aims"
+    },
+    {
+      "source": "S14",
+      "start": 1508,
+      "end": 1508,
+      "tokens": 578,
+      "reason": "Ground symbol systems claim, endogenous aspiration adjustment and the evolution of social aims"
+    },
+    {
+      "source": "S14",
+      "start": 1518,
+      "end": 1518,
+      "tokens": 518,
+      "reason": "Ground symbol systems claim, endogenous aspiration adjustment and the evolution of social aims"
+    },
+    {
+      "source": "S14",
+      "start": 1584,
+      "end": 1584,
+      "tokens": 485,
+      "reason": "Ground symbol systems claim, endogenous aspiration adjustment and the evolution of social aims"
+    },
+    {
+      "source": "S15",
+      "start": 1,
+      "end": 24,
+      "tokens": 87,
+      "reason": "Check imprint, conversation paths, organizational extension and limits of representing commitments"
+    },
+    {
+      "source": "S15",
+      "start": 942,
+      "end": 968,
+      "tokens": 1295,
+      "reason": "Check imprint, conversation paths, organizational extension and limits of representing commitments"
+    },
+    {
+      "source": "S15",
+      "start": 1975,
+      "end": 1985,
+      "tokens": 1518,
+      "reason": "Check imprint, conversation paths, organizational extension and limits of representing commitments"
+    },
+    {
+      "source": "S15",
+      "start": 1991,
+      "end": 1999,
+      "tokens": 672,
+      "reason": "Check imprint, conversation paths, organizational extension and limits of representing commitments"
+    },
+    {
+      "source": "S15",
+      "start": 72,
+      "end": 115,
+      "tokens": 245,
+      "reason": "Identify actual chapter and section locators for breakdown, blindness and organizational commitment, and recover source examples"
+    },
+    {
+      "source": "S15",
+      "start": 1078,
+      "end": 1084,
+      "tokens": 1119,
+      "reason": "Identify actual chapter and section locators for breakdown, blindness and organizational commitment, and recover source examples"
+    },
+    {
+      "source": "S15",
+      "start": 1259,
+      "end": 1259,
+      "tokens": 59,
+      "reason": "Identify actual chapter and section locators for breakdown, blindness and organizational commitment, and recover source examples"
+    },
+    {
+      "source": "S15",
+      "start": 1269,
+      "end": 1269,
+      "tokens": 375,
+      "reason": "Identify actual chapter and section locators for breakdown, blindness and organizational commitment, and recover source examples"
+    },
+    {
+      "source": "S15",
+      "start": 1911,
+      "end": 1915,
+      "tokens": 599,
+      "reason": "Identify actual chapter and section locators for breakdown, blindness and organizational commitment, and recover source examples"
+    },
+    {
+      "source": "S15",
+      "start": 116,
+      "end": 143,
+      "tokens": 165,
+      "reason": "Verify exact section numbers and limits of programming as representation in a restricted game"
+    },
+    {
+      "source": "S15",
+      "start": 1120,
+      "end": 1127,
+      "tokens": 571,
+      "reason": "Verify exact section numbers and limits of programming as representation in a restricted game"
+    },
+    {
+      "source": "S15",
+      "start": 1275,
+      "end": 1275,
+      "tokens": 773,
+      "reason": "Verify exact section numbers and limits of programming as representation in a restricted game"
+    },
+    {
+      "source": "S16",
+      "start": 663,
+      "end": 683,
+      "tokens": 472,
+      "reason": "Check what the house and furnace actually do, the limit of their response, and two hazards of hierarchy"
+    },
+    {
+      "source": "S16",
+      "start": 715,
+      "end": 715,
+      "tokens": 152,
+      "reason": "Check what the house and furnace actually do, the limit of their response, and two hazards of hierarchy"
+    },
+    {
+      "source": "S16",
+      "start": 735,
+      "end": 751,
+      "tokens": 1516,
+      "reason": "Check what the house and furnace actually do, the limit of their response, and two hazards of hierarchy"
+    },
+    {
+      "source": "S16",
+      "start": 788,
+      "end": 788,
+      "tokens": 258,
+      "reason": "Check what the house and furnace actually do, the limit of their response, and two hazards of hierarchy"
+    },
+    {
+      "source": "S16",
+      "start": 1490,
+      "end": 1506,
+      "tokens": 1508,
+      "reason": "Check what the house and furnace actually do, the limit of their response, and two hazards of hierarchy"
+    },
+    {
+      "source": "S16",
+      "start": 41,
+      "end": 61,
+      "tokens": 250,
+      "reason": "Check edition, conditions under which shortening delays helps or hurts, missing flows of information and accountability"
+    },
+    {
+      "source": "S16",
+      "start": 1038,
+      "end": 1038,
+      "tokens": 627,
+      "reason": "Check edition, conditions under which shortening delays helps or hurts, missing flows of information and accountability"
+    },
+    {
+      "source": "S16",
+      "start": 1094,
+      "end": 1098,
+      "tokens": 402,
+      "reason": "Check edition, conditions under which shortening delays helps or hurts, missing flows of information and accountability"
+    },
+    {
+      "source": "S16",
+      "start": 1114,
+      "end": 1114,
+      "tokens": 515,
+      "reason": "Check edition, conditions under which shortening delays helps or hurts, missing flows of information and accountability"
+    },
+    {
+      "source": "S16",
+      "start": 2387,
+      "end": 2393,
+      "tokens": 141,
+      "reason": "Check edition, conditions under which shortening delays helps or hurts, missing flows of information and accountability"
+    },
+    {
+      "source": "S16",
+      "start": 2657,
+      "end": 2669,
+      "tokens": 874,
+      "reason": "Check edition, conditions under which shortening delays helps or hurts, missing flows of information and accountability"
+    },
+    {
+      "source": "S16",
+      "start": 2100,
+      "end": 2106,
+      "tokens": 530,
+      "reason": "Test whether assistance is always harmful, information alone suffices, and rules and goals fail in distinct ways"
+    },
+    {
+      "source": "S16",
+      "start": 2150,
+      "end": 2166,
+      "tokens": 382,
+      "reason": "Test whether assistance is always harmful, information alone suffices, and rules and goals fail in distinct ways"
+    },
+    {
+      "source": "S16",
+      "start": 2186,
+      "end": 2186,
+      "tokens": 321,
+      "reason": "Test whether assistance is always harmful, information alone suffices, and rules and goals fail in distinct ways"
+    },
+    {
+      "source": "S16",
+      "start": 2228,
+      "end": 2228,
+      "tokens": 414,
+      "reason": "Test whether assistance is always harmful, information alone suffices, and rules and goals fail in distinct ways"
+    },
+    {
+      "source": "S16",
+      "start": 2395,
+      "end": 2398,
+      "tokens": 614,
+      "reason": "Test whether assistance is always harmful, information alone suffices, and rules and goals fail in distinct ways"
+    },
+    {
+      "source": "S16",
+      "start": 2671,
+      "end": 2671,
+      "tokens": 254,
+      "reason": "Test whether assistance is always harmful, information alone suffices, and rules and goals fail in distinct ways"
+    },
+    {
+      "source": "S17",
+      "start": 1,
+      "end": 37,
+      "tokens": 105,
+      "reason": "Confirm title, intervention timing and modeled tradeoffs comparing scenarios 7–10"
+    },
+    {
+      "source": "S17",
+      "start": 3631,
+      "end": 3634,
+      "tokens": 627,
+      "reason": "Confirm title, intervention timing and modeled tradeoffs comparing scenarios 7–10"
+    },
+    {
+      "source": "S17",
+      "start": 3654,
+      "end": 3658,
+      "tokens": 675,
+      "reason": "Confirm title, intervention timing and modeled tradeoffs comparing scenarios 7–10"
+    },
+    {
+      "source": "S17",
+      "start": 3682,
+      "end": 3684,
+      "tokens": 278,
+      "reason": "Confirm title, intervention timing and modeled tradeoffs comparing scenarios 7–10"
+    },
+    {
+      "source": "S17",
+      "start": 3707,
+      "end": 3709,
+      "tokens": 628,
+      "reason": "Confirm title, intervention timing and modeled tradeoffs comparing scenarios 7–10"
+    },
+    {
+      "source": "S17",
+      "start": 3715,
+      "end": 3715,
+      "tokens": 638,
+      "reason": "Confirm title, intervention timing and modeled tradeoffs comparing scenarios 7–10"
+    },
+    {
+      "source": "S17",
+      "start": 3725,
+      "end": 3729,
+      "tokens": 502,
+      "reason": "Confirm title, intervention timing and modeled tradeoffs comparing scenarios 7–10"
+    },
+    {
+      "source": "S17",
+      "start": 3751,
+      "end": 3755,
+      "tokens": 546,
+      "reason": "Confirm title, intervention timing and modeled tradeoffs comparing scenarios 7–10"
+    },
+    {
+      "source": "S17",
+      "start": 2791,
+      "end": 2791,
+      "tokens": 618,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 2799,
+      "end": 2801,
+      "tokens": 454,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 2824,
+      "end": 2824,
+      "tokens": 364,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 3273,
+      "end": 3273,
+      "tokens": 618,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 3283,
+      "end": 3287,
+      "tokens": 508,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 3328,
+      "end": 3328,
+      "tokens": 682,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 3334,
+      "end": 3336,
+      "tokens": 561,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 3359,
+      "end": 3359,
+      "tokens": 540,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 3383,
+      "end": 3385,
+      "tokens": 549,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 3761,
+      "end": 3761,
+      "tokens": 590,
+      "reason": "Recover displaced constraints in the earlier runs and distinguish timing from a higher consumption goal"
+    },
+    {
+      "source": "S17",
+      "start": 2797,
+      "end": 2797,
+      "tokens": 91,
+      "reason": "Verify simultaneous changes to the resource case, Scenario 6’s result and the actual revisions in World3-03"
+    },
+    {
+      "source": "S17",
+      "start": 3409,
+      "end": 3411,
+      "tokens": 514,
+      "reason": "Verify simultaneous changes to the resource case, Scenario 6’s result and the actual revisions in World3-03"
+    },
+    {
+      "source": "S17",
+      "start": 4101,
+      "end": 4116,
+      "tokens": 575,
+      "reason": "Verify simultaneous changes to the resource case, Scenario 6’s result and the actual revisions in World3-03"
+    },
+    {
+      "source": "S17",
+      "start": 2793,
+      "end": 2795,
+      "tokens": 14,
+      "reason": "Verify the Scenario 2 comparison assumptions and any explicit qualification on optimism"
+    },
+    {
+      "source": "S17",
+      "start": 2802,
+      "end": 2807,
+      "tokens": 158,
+      "reason": "Verify the Scenario 2 comparison assumptions and any explicit qualification on optimism"
+    },
+    {
+      "source": "S17",
+      "start": 3425,
+      "end": 3427,
+      "tokens": 100,
+      "reason": "Verify the Scenario 2 comparison assumptions and any explicit qualification on optimism"
+    },
+    {
+      "source": "S18",
+      "start": 13,
+      "end": 93,
+      "tokens": 541,
+      "reason": "Check translated edition, exact wording of the ball relation, the mental operation and the author’s proposed transfer mechanism"
+    },
+    {
+      "source": "S18",
+      "start": 931,
+      "end": 939,
+      "tokens": 501,
+      "reason": "Check translated edition, exact wording of the ball relation, the mental operation and the author’s proposed transfer mechanism"
+    },
+    {
+      "source": "S18",
+      "start": 949,
+      "end": 955,
+      "tokens": 967,
+      "reason": "Check translated edition, exact wording of the ball relation, the mental operation and the author’s proposed transfer mechanism"
+    },
+    {
+      "source": "S18",
+      "start": 974,
+      "end": 974,
+      "tokens": 458,
+      "reason": "Check translated edition, exact wording of the ball relation, the mental operation and the author’s proposed transfer mechanism"
+    },
+    {
+      "source": "S18",
+      "start": 1085,
+      "end": 1085,
+      "tokens": 182,
+      "reason": "Check translated edition, exact wording of the ball relation, the mental operation and the author’s proposed transfer mechanism"
+    },
+    {
+      "source": "S18",
+      "start": 941,
+      "end": 948,
+      "tokens": 284,
+      "reason": "Restore the first four training actions, personal experience and precise Serre exchange"
+    },
+    {
+      "source": "S18",
+      "start": 1119,
+      "end": 1119,
+      "tokens": 651,
+      "reason": "Restore the first four training actions, personal experience and precise Serre exchange"
+    },
+    {
+      "source": "S18",
+      "start": 1131,
+      "end": 1131,
+      "tokens": 362,
+      "reason": "Restore the first four training actions, personal experience and precise Serre exchange"
+    },
+    {
+      "source": "S18",
+      "start": 1139,
+      "end": 1139,
+      "tokens": 654,
+      "reason": "Restore the first four training actions, personal experience and precise Serre exchange"
+    },
+    {
+      "source": "S18",
+      "start": 1167,
+      "end": 1167,
+      "tokens": 4,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1171,
+      "end": 1171,
+      "tokens": 12,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1191,
+      "end": 1191,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1199,
+      "end": 1199,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1207,
+      "end": 1207,
+      "tokens": 4,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1219,
+      "end": 1219,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1229,
+      "end": 1229,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1239,
+      "end": 1239,
+      "tokens": 10,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1257,
+      "end": 1257,
+      "tokens": 11,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1275,
+      "end": 1275,
+      "tokens": 4,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1287,
+      "end": 1287,
+      "tokens": 13,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1297,
+      "end": 1297,
+      "tokens": 4,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1301,
+      "end": 1301,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1309,
+      "end": 1309,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1333,
+      "end": 1333,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1367,
+      "end": 1367,
+      "tokens": 4,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1402,
+      "end": 1402,
+      "tokens": 4,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1414,
+      "end": 1414,
+      "tokens": 7,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1429,
+      "end": 1429,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1441,
+      "end": 1441,
+      "tokens": 3,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1455,
+      "end": 1455,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1461,
+      "end": 1461,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1469,
+      "end": 1469,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1493,
+      "end": 1493,
+      "tokens": 9,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1507,
+      "end": 1507,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1535,
+      "end": 1535,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1543,
+      "end": 1543,
+      "tokens": 3,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1553,
+      "end": 1553,
+      "tokens": 7,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1565,
+      "end": 1565,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1579,
+      "end": 1579,
+      "tokens": 7,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1583,
+      "end": 1583,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1591,
+      "end": 1591,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1597,
+      "end": 1597,
+      "tokens": 7,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1605,
+      "end": 1605,
+      "tokens": 7,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1613,
+      "end": 1613,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1627,
+      "end": 1627,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1639,
+      "end": 1639,
+      "tokens": 11,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1641,
+      "end": 1641,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1645,
+      "end": 1645,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1657,
+      "end": 1657,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1665,
+      "end": 1665,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1675,
+      "end": 1675,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1685,
+      "end": 1685,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1689,
+      "end": 1689,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1701,
+      "end": 1701,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1709,
+      "end": 1709,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1719,
+      "end": 1719,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1725,
+      "end": 1725,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1729,
+      "end": 1729,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1737,
+      "end": 1737,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1749,
+      "end": 1749,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1761,
+      "end": 1761,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1773,
+      "end": 1773,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1781,
+      "end": 1781,
+      "tokens": 8,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1789,
+      "end": 1789,
+      "tokens": 5,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1801,
+      "end": 1801,
+      "tokens": 6,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1819,
+      "end": 1819,
+      "tokens": 2,
+      "reason": "Identify the later parts and select practice, constraints and metaphor sections that earlier coverage excluded"
+    },
+    {
+      "source": "S18",
+      "start": 1277,
+      "end": 1277,
+      "tokens": 546,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 1303,
+      "end": 1303,
+      "tokens": 60,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 1416,
+      "end": 1416,
+      "tokens": 535,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 1509,
+      "end": 1509,
+      "tokens": 198,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 1581,
+      "end": 1581,
+      "tokens": 449,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 1585,
+      "end": 1585,
+      "tokens": 120,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 1711,
+      "end": 1711,
+      "tokens": 499,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 1783,
+      "end": 1783,
+      "tokens": 297,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 1787,
+      "end": 1787,
+      "tokens": 553,
+      "reason": "Connect doubt, wonder, changes of perspective, precise terms and gestures to active learning, while delimiting neural claims"
+    },
+    {
+      "source": "S18",
+      "start": 423,
+      "end": 423,
+      "tokens": 420,
+      "reason": "Get actionable reading and touch examples and the roles of surprise, explanation and contribution"
+    },
+    {
+      "source": "S18",
+      "start": 565,
+      "end": 565,
+      "tokens": 451,
+      "reason": "Get actionable reading and touch examples and the roles of surprise, explanation and contribution"
+    },
+    {
+      "source": "S18",
+      "start": 1135,
+      "end": 1135,
+      "tokens": 259,
+      "reason": "Get actionable reading and touch examples and the roles of surprise, explanation and contribution"
+    },
+    {
+      "source": "S18",
+      "start": 1305,
+      "end": 1307,
+      "tokens": 336,
+      "reason": "Get actionable reading and touch examples and the roles of surprise, explanation and contribution"
+    },
+    {
+      "source": "S18",
+      "start": 1511,
+      "end": 1515,
+      "tokens": 36,
+      "reason": "Get actionable reading and touch examples and the roles of surprise, explanation and contribution"
+    },
+    {
+      "source": "S18",
+      "start": 603,
+      "end": 603,
+      "tokens": 0,
+      "reason": "Check touch practice and why precision and a shift in language matter, with speaker boundaries"
+    },
+    {
+      "source": "S18",
+      "start": 611,
+      "end": 611,
+      "tokens": 5,
+      "reason": "Check touch practice and why precision and a shift in language matter, with speaker boundaries"
+    },
+    {
+      "source": "S18",
+      "start": 1517,
+      "end": 1521,
+      "tokens": 223,
+      "reason": "Check touch practice and why precision and a shift in language matter, with speaker boundaries"
+    },
+    {
+      "source": "S18",
+      "start": 1593,
+      "end": 1593,
+      "tokens": 11,
+      "reason": "Check touch practice and why precision and a shift in language matter, with speaker boundaries"
+    },
+    {
+      "source": "S18",
+      "start": 593,
+      "end": 601,
+      "tokens": 534,
+      "reason": "Recover dimensional local contact sequence and distinctions from surrounding prose. Page furniture in the prior check yielded no text"
+    },
+    {
+      "source": "S18",
+      "start": 605,
+      "end": 609,
+      "tokens": 375,
+      "reason": "Recover dimensional local contact sequence and distinctions from surrounding prose. Page furniture in the prior check yielded no text"
+    },
+    {
+      "source": "S18",
+      "start": 613,
+      "end": 621,
+      "tokens": 257,
+      "reason": "Recover dimensional local contact sequence and distinctions from surrounding prose. Page furniture in the prior check yielded no text"
+    },
+    {
+      "source": "S18",
+      "start": 1595,
+      "end": 1595,
+      "tokens": 137,
+      "reason": "Recover dimensional local contact sequence and distinctions from surrounding prose. Page furniture in the prior check yielded no text"
+    },
+    {
+      "source": "S18",
+      "start": 623,
+      "end": 641,
+      "tokens": 269,
+      "reason": "Check the starting-point correction and any explicit counterexample to matching by signature"
+    },
+    {
+      "source": "S19",
+      "start": 27,
+      "end": 54,
+      "tokens": 215,
+      "reason": "Ground the edition, the omnibus narrative and a counterexample to a rigid sequence of discovery and verification"
+    },
+    {
+      "source": "S19",
+      "start": 979,
+      "end": 1051,
+      "tokens": 729,
+      "reason": "Ground the edition, the omnibus narrative and a counterexample to a rigid sequence of discovery and verification"
+    },
+    {
+      "source": "S19",
+      "start": 1930,
+      "end": 1978,
+      "tokens": 555,
+      "reason": "Ground the edition, the omnibus narrative and a counterexample to a rigid sequence of discovery and verification"
+    },
+    {
+      "source": "S19",
+      "start": 2190,
+      "end": 2250,
+      "tokens": 762,
+      "reason": "Ground the edition, the omnibus narrative and a counterexample to a rigid sequence of discovery and verification"
+    },
+    {
+      "source": "S19",
+      "start": 2848,
+      "end": 2902,
+      "tokens": 541,
+      "reason": "Ground the edition, the omnibus narrative and a counterexample to a rigid sequence of discovery and verification"
+    },
+    {
+      "source": "S19",
+      "start": 1816,
+      "end": 1869,
+      "tokens": 630,
+      "reason": "Verify predecessorship, prepared chance, a failed check, source questions and Einstein’s qualifications"
+    },
+    {
+      "source": "S19",
+      "start": 2291,
+      "end": 2345,
+      "tokens": 576,
+      "reason": "Verify predecessorship, prepared chance, a failed check, source questions and Einstein’s qualifications"
+    },
+    {
+      "source": "S19",
+      "start": 3596,
+      "end": 3658,
+      "tokens": 692,
+      "reason": "Verify predecessorship, prepared chance, a failed check, source questions and Einstein’s qualifications"
+    },
+    {
+      "source": "S19",
+      "start": 5914,
+      "end": 5965,
+      "tokens": 523,
+      "reason": "Verify predecessorship, prepared chance, a failed check, source questions and Einstein’s qualifications"
+    },
+    {
+      "source": "S19",
+      "start": 6107,
+      "end": 6183,
+      "tokens": 857,
+      "reason": "Verify predecessorship, prepared chance, a failed check, source questions and Einstein’s qualifications"
+    },
+    {
+      "source": "S19",
+      "start": 2710,
+      "end": 2795,
+      "tokens": 1046,
+      "reason": "Check whether failed calculations cancel an insight, early survey limitations and the author’s closing caveat"
+    },
+    {
+      "source": "S19",
+      "start": 4308,
+      "end": 4367,
+      "tokens": 600,
+      "reason": "Check whether failed calculations cancel an insight, early survey limitations and the author’s closing caveat"
+    },
+    {
+      "source": "S19",
+      "start": 5770,
+      "end": 5818,
+      "tokens": 608,
+      "reason": "Check whether failed calculations cancel an insight, early survey limitations and the author’s closing caveat"
+    },
+    {
+      "source": "S19",
+      "start": 860,
+      "end": 900,
+      "tokens": 422,
+      "reason": "Check whether failed calculations cancel an insight, early survey limitations and the author’s closing caveat"
+    },
+    {
+      "source": "S19",
+      "start": 901,
+      "end": 930,
+      "tokens": 284,
+      "reason": "Check the scope of recalled failures, verify provenance and locate calculation contrast"
+    },
+    {
+      "source": "S19",
+      "start": 223,
+      "end": 240,
+      "tokens": 142,
+      "reason": "Check the scope of recalled failures, verify provenance and locate calculation contrast"
+    },
+    {
+      "source": "S19",
+      "start": 2990,
+      "end": 3022,
+      "tokens": 400,
+      "reason": "Check the scope of recalled failures, verify provenance and locate calculation contrast"
+    },
+    {
+      "source": "S19",
+      "start": 123,
+      "end": 162,
+      "tokens": 430,
+      "reason": "Disambiguate the 1996 prefacer’s vocabulary and VII’s case of geometric intuition"
+    },
+    {
+      "source": "S19",
+      "start": 2695,
+      "end": 2709,
+      "tokens": 153,
+      "reason": "Disambiguate the 1996 prefacer’s vocabulary and VII’s case of geometric intuition"
+    },
+    {
+      "source": "S19",
+      "start": 4598,
+      "end": 4644,
+      "tokens": 452,
+      "reason": "Disambiguate the 1996 prefacer’s vocabulary and VII’s case of geometric intuition"
+    },
+    {
+      "source": "S19",
+      "start": 1131,
+      "end": 1151,
+      "tokens": 231,
+      "reason": "Check Wallas attribution, requirements on symmetry and disagreement over whether incubation exists"
+    },
+    {
+      "source": "S19",
+      "start": 4530,
+      "end": 4570,
+      "tokens": 477,
+      "reason": "Check Wallas attribution, requirements on symmetry and disagreement over whether incubation exists"
+    },
+    {
+      "source": "S19",
+      "start": 2021,
+      "end": 2047,
+      "tokens": 315,
+      "reason": "Check Wallas attribution, requirements on symmetry and disagreement over whether incubation exists"
+    },
+    {
+      "source": "S19",
+      "start": 2048,
+      "end": 2074,
+      "tokens": 355,
+      "reason": "Preserve Hadamard’s specific response to Wallas about aesthetic selection"
+    },
+    {
+      "source": "S20",
+      "start": 1,
+      "end": 23,
+      "tokens": 447,
+      "reason": "Check edition, base principle, recursion and how modularity can fail or incur costs"
+    },
+    {
+      "source": "S20",
+      "start": 250,
+      "end": 256,
+      "tokens": 784,
+      "reason": "Check edition, base principle, recursion and how modularity can fail or incur costs"
+    },
+    {
+      "source": "S20",
+      "start": 268,
+      "end": 272,
+      "tokens": 1090,
+      "reason": "Check edition, base principle, recursion and how modularity can fail or incur costs"
+    },
+    {
+      "source": "S20",
+      "start": 314,
+      "end": 314,
+      "tokens": 394,
+      "reason": "Check edition, base principle, recursion and how modularity can fail or incur costs"
+    },
+    {
+      "source": "S20",
+      "start": 324,
+      "end": 324,
+      "tokens": 559,
+      "reason": "Check edition, base principle, recursion and how modularity can fail or incur costs"
+    },
+    {
+      "source": "S20",
+      "start": 646,
+      "end": 646,
+      "tokens": 315,
+      "reason": "Check the printer’s engineering sequence and the differences among deepening, replacement and adaptive stretch"
+    },
+    {
+      "source": "S20",
+      "start": 700,
+      "end": 706,
+      "tokens": 1094,
+      "reason": "Check the printer’s engineering sequence and the differences among deepening, replacement and adaptive stretch"
+    },
+    {
+      "source": "S20",
+      "start": 802,
+      "end": 802,
+      "tokens": 536,
+      "reason": "Check the printer’s engineering sequence and the differences among deepening, replacement and adaptive stretch"
+    },
+    {
+      "source": "S20",
+      "start": 812,
+      "end": 812,
+      "tokens": 281,
+      "reason": "Check the printer’s engineering sequence and the differences among deepening, replacement and adaptive stretch"
+    },
+    {
+      "source": "S20",
+      "start": 838,
+      "end": 838,
+      "tokens": 357,
+      "reason": "Check the printer’s engineering sequence and the differences among deepening, replacement and adaptive stretch"
+    },
+    {
+      "source": "S20",
+      "start": 848,
+      "end": 848,
+      "tokens": 561,
+      "reason": "Check the printer’s engineering sequence and the differences among deepening, replacement and adaptive stretch"
+    },
+    {
+      "source": "S20",
+      "start": 858,
+      "end": 858,
+      "tokens": 476,
+      "reason": "Check the printer’s engineering sequence and the differences among deepening, replacement and adaptive stretch"
+    },
+    {
+      "source": "S20",
+      "start": 916,
+      "end": 916,
+      "tokens": 568,
+      "reason": "Recover the mechanism of redomaining, the author’s definition of an active repertoire and feedback from prices"
+    },
+    {
+      "source": "S20",
+      "start": 920,
+      "end": 920,
+      "tokens": 531,
+      "reason": "Recover the mechanism of redomaining, the author’s definition of an active repertoire and feedback from prices"
+    },
+    {
+      "source": "S20",
+      "start": 924,
+      "end": 924,
+      "tokens": 534,
+      "reason": "Recover the mechanism of redomaining, the author’s definition of an active repertoire and feedback from prices"
+    },
+    {
+      "source": "S20",
+      "start": 1052,
+      "end": 1068,
+      "tokens": 997,
+      "reason": "Recover the mechanism of redomaining, the author’s definition of an active repertoire and feedback from prices"
+    },
+    {
+      "source": "S20",
+      "start": 1070,
+      "end": 1078,
+      "tokens": 489,
+      "reason": "Recover the mechanism of redomaining, the author’s definition of an active repertoire and feedback from prices"
+    },
+    {
+      "source": "S20",
+      "start": 1202,
+      "end": 1202,
+      "tokens": 557,
+      "reason": "Recover the mechanism of redomaining, the author’s definition of an active repertoire and feedback from prices"
+    },
+    {
+      "source": "S20",
+      "start": 446,
+      "end": 450,
+      "tokens": 1053,
+      "reason": "Check differences between grammatical fit and performance, and qualifications on final human purpose"
+    },
+    {
+      "source": "S20",
+      "start": 1278,
+      "end": 1286,
+      "tokens": 867,
+      "reason": "Check differences between grammatical fit and performance, and qualifications on final human purpose"
+    },
+    {
+      "source": "S20",
+      "start": 486,
+      "end": 486,
+      "tokens": 554,
+      "reason": "Check what the engineering search does when requirements conflict and how the author weighs human purposes"
+    },
+    {
+      "source": "S20",
+      "start": 534,
+      "end": 540,
+      "tokens": 793,
+      "reason": "Check what the engineering search does when requirements conflict and how the author weighs human purposes"
+    },
+    {
+      "source": "S20",
+      "start": 564,
+      "end": 570,
+      "tokens": 771,
+      "reason": "Check what the engineering search does when requirements conflict and how the author weighs human purposes"
+    },
+    {
+      "source": "S20",
+      "start": 588,
+      "end": 588,
+      "tokens": 214,
+      "reason": "Check what the engineering search does when requirements conflict and how the author weighs human purposes"
+    },
+    {
+      "source": "S20",
+      "start": 594,
+      "end": 598,
+      "tokens": 469,
+      "reason": "Check what the engineering search does when requirements conflict and how the author weighs human purposes"
+    },
+    {
+      "source": "S20",
+      "start": 1292,
+      "end": 1296,
+      "tokens": 943,
+      "reason": "Check what the engineering search does when requirements conflict and how the author weighs human purposes"
+    },
+    {
+      "source": "S21",
+      "start": 29,
+      "end": 108,
+      "tokens": 515,
+      "reason": "Confirm exact publication and credits, four outcome properties and urn illustration with its precise conditions"
+    },
+    {
+      "source": "S21",
+      "start": 1410,
+      "end": 1450,
+      "tokens": 550,
+      "reason": "Confirm exact publication and credits, four outcome properties and urn illustration with its precise conditions"
+    },
+    {
+      "source": "S21",
+      "start": 1630,
+      "end": 1682,
+      "tokens": 713,
+      "reason": "Confirm exact publication and credits, four outcome properties and urn illustration with its precise conditions"
+    },
+    {
+      "source": "S21",
+      "start": 2541,
+      "end": 2590,
+      "tokens": 454,
+      "reason": "Confirm exact publication and credits, four outcome properties and urn illustration with its precise conditions"
+    },
+    {
+      "source": "S21",
+      "start": 10263,
+      "end": 10292,
+      "tokens": 282,
+      "reason": "Corroborate the printing and restore text interleaved in Markdown. Check urn limit, flexibility and market sharing under increasing returns"
+    },
+    {
+      "source": "S21",
+      "start": 10310,
+      "end": 10350,
+      "tokens": 704,
+      "reason": "Corroborate the printing and restore text interleaved in Markdown. Check urn limit, flexibility and market sharing under increasing returns"
+    },
+    {
+      "source": "S21",
+      "start": 10400,
+      "end": 10531,
+      "tokens": 2168,
+      "reason": "Corroborate the printing and restore text interleaved in Markdown. Check urn limit, flexibility and market sharing under increasing returns"
+    },
+    {
+      "source": "S21",
+      "start": 10647,
+      "end": 10717,
+      "tokens": 1119,
+      "reason": "Corroborate the printing and restore text interleaved in Markdown. Check urn limit, flexibility and market sharing under increasing returns",
+      "question": "Which initial counts support the uniform limiting share when the Markdown interleaves the formulas?",
+      "resolution": "The native PDF prose on printed pages 36–37 gives one ball of each color and one extra matching ball per draw. Other initial counts need a different law. Damaged symbolic detail has been left out."
+    },
+    {
+      "source": "S21",
+      "start": 10718,
+      "end": 10840,
+      "tokens": 1949,
+      "reason": "Separate spatial shadows from switching costs, find information constriction versus contagion and bound the location model"
+    },
+    {
+      "source": "S21",
+      "start": 10926,
+      "end": 10969,
+      "tokens": 795,
+      "reason": "Separate spatial shadows from switching costs, find information constriction versus contagion and bound the location model"
+    },
+    {
+      "source": "S21",
+      "start": 10970,
+      "end": 11014,
+      "tokens": 532,
+      "reason": "Separate spatial shadows from switching costs, find information constriction versus contagion and bound the location model"
+    },
+    {
+      "source": "S21",
+      "start": 11015,
+      "end": 11093,
+      "tokens": 1040,
+      "reason": "Separate spatial shadows from switching costs, find information constriction versus contagion and bound the location model"
+    },
+    {
+      "source": "S21",
+      "start": 11129,
+      "end": 11166,
+      "tokens": 430,
+      "reason": "Separate spatial shadows from switching costs, find information constriction versus contagion and bound the location model"
+    },
+    {
+      "source": "S21",
+      "start": 11201,
+      "end": 11288,
+      "tokens": 1409,
+      "reason": "Check switching, limits on the learning evidence and the pricing mechanism behind long-lived dominance"
+    },
+    {
+      "source": "S21",
+      "start": 11379,
+      "end": 11428,
+      "tokens": 714,
+      "reason": "Check switching, limits on the learning evidence and the pricing mechanism behind long-lived dominance"
+    },
+    {
+      "source": "S21",
+      "start": 11471,
+      "end": 11518,
+      "tokens": 320,
+      "reason": "Check switching, limits on the learning evidence and the pricing mechanism behind long-lived dominance"
+    },
+    {
+      "source": "S21",
+      "start": 11519,
+      "end": 11604,
+      "tokens": 1504,
+      "reason": "Check switching, limits on the learning evidence and the pricing mechanism behind long-lived dominance"
+    },
+    {
+      "source": "S21",
+      "start": 11728,
+      "end": 11908,
+      "tokens": 925,
+      "reason": "Check switching, limits on the learning evidence and the pricing mechanism behind long-lived dominance"
+    },
+    {
+      "source": "S21",
+      "start": 10293,
+      "end": 10309,
+      "tokens": 216,
+      "reason": "Verify the setup for sampled information, the illustrative industry example and readable conditions for the general strong-law conclusions"
+    },
+    {
+      "source": "S21",
+      "start": 10841,
+      "end": 10883,
+      "tokens": 766,
+      "reason": "Verify the setup for sampled information, the illustrative industry example and readable conditions for the general strong-law conclusions"
+    },
+    {
+      "source": "S21",
+      "start": 11958,
+      "end": 12016,
+      "tokens": 372,
+      "reason": "Verify the setup for sampled information, the illustrative industry example and readable conditions for the general strong-law conclusions"
+    },
+    {
+      "source": "S21",
+      "start": 12017,
+      "end": 12063,
+      "tokens": 278,
+      "reason": "Verify the setup for sampled information, the illustrative industry example and readable conditions for the general strong-law conclusions"
+    },
+    {
+      "source": "S21",
+      "start": 12064,
+      "end": 12141,
+      "tokens": 963,
+      "reason": "Verify the setup for sampled information, the illustrative industry example and readable conditions for the general strong-law conclusions"
+    },
+    {
+      "source": "S21",
+      "start": 11094,
+      "end": 11128,
+      "tokens": 477,
+      "reason": "Check information variants and when a switching market can remain in one state for a long time without absorption"
+    },
+    {
+      "source": "S21",
+      "start": 11289,
+      "end": 11378,
+      "tokens": 919,
+      "reason": "Check information variants and when a switching market can remain in one state for a long time without absorption"
+    },
+    {
+      "source": "S02",
+      "start": 38669,
+      "end": 38734,
+      "tokens": 874,
+      "reason": "Recover the alternative to immediate sensing and why stored history can change the selected action"
+    },
+    {
+      "source": "S08",
+      "start": 2944,
+      "end": 2944,
+      "tokens": 133,
+      "reason": "Separate the probability-zero illustration from the assumptions in the case against digital physics"
+    },
+    {
+      "source": "S08",
+      "start": 2967,
+      "end": 2967,
+      "tokens": 468,
+      "reason": "Separate the probability-zero illustration from the assumptions in the case against digital physics"
+    },
+    {
+      "source": "S08",
+      "start": 2985,
+      "end": 2985,
+      "tokens": 469,
+      "reason": "Separate the probability-zero illustration from the assumptions in the case against digital physics"
+    },
+    {
+      "source": "S02",
+      "start": 38735,
+      "end": 38792,
+      "tokens": 639,
+      "reason": "Check the temporal window condition and whether the other architectures require explicit predictions"
+    },
+    {
+      "source": "S08",
+      "start": 2987,
+      "end": 2987,
+      "tokens": 3,
+      "reason": "Check the printed illustrative prior odds and what could change a belief about computational cognition"
+    },
+    {
+      "source": "S08",
+      "start": 2989,
+      "end": 2989,
+      "tokens": 0,
+      "reason": "Check the printed illustrative prior odds and what could change a belief about computational cognition"
+    },
+    {
+      "source": "S08",
+      "start": 2990,
+      "end": 2994,
+      "tokens": 221,
+      "reason": "Check what remains legible after two formula fragments yielded no usable likelihood comparison"
+    },
+    {
+      "source": "S08",
+      "start": 2997,
+      "end": 2997,
+      "tokens": 283,
+      "reason": "Check what remains legible after two formula fragments yielded no usable likelihood comparison"
+    },
+    {
+      "source": "S09",
+      "start": 1563,
+      "end": 1563,
+      "tokens": 5,
+      "reason": "Verify section heading beside the picture rather than inferring its title from the narrative"
+    },
+    {
+      "source": "S02",
+      "start": 6170,
+      "end": 6205,
+      "tokens": 421,
+      "reason": "Separate conditions on the scheduler of trial starting states from properties of RTDP itself and distinguish discounted from shortest-path conclusions"
+    },
+    {
+      "source": "S02",
+      "start": 6273,
+      "end": 6305,
+      "tokens": 607,
+      "reason": "Separate conditions on the scheduler of trial starting states from properties of RTDP itself and distinguish discounted from shortest-path conclusions"
+    },
+    {
+      "source": "S02",
+      "start": 6306,
+      "end": 6346,
+      "tokens": 646,
+      "reason": "Check admissible initialization, proper policies and trial-start conditions on the restricted guarantee in theorem 3"
+    },
+    {
+      "source": "S02",
+      "start": 5964,
+      "end": 5991,
+      "tokens": 411,
+      "reason": "Confirm what makes a policy proper in the stochastic shortest-path formulation"
+    },
+    {
+      "source": "S02",
+      "start": 6221,
+      "end": 6272,
+      "tokens": 820,
+      "reason": "verification",
+      "question": "Must every RTDP run initialize all states repeatedly, or does that condition concern the full discounted guarantee for the trial-based variant?",
+      "resolution": "Repeated starts at every state define the unrestricted trial-based variant. Theorem 1 gives its discounted result. Ordinary RTDP can ensure coverage by other means. In the shortest-path setting theorem 3 permits designated starts under separate assumptions and guarantees optimality on relevant states."
+    }
+  ]
+}

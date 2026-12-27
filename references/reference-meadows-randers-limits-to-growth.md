@@ -1,6 +1,6 @@
 # Limits to Growth: The 30-Year Update — Donella Meadows, Jorgen Randers, and Dennis Meadows
 **Format**: md | **Sections**: 8 | **Depth**: study | **Type**: text
-**Edition**: Supplied English 30-Year Update (2004), using World3-03. Historical observations, scenario dates, and assumptions belong to that edition. Locators use chapters 1–8 and appendices 1–2. This reference neither executes World3 nor reproduces its full equations.
+**Edition**: Earthscan UK, 2005, reprinted 2006, copyright 2004, ISBN 978-1-84407-144-9. Chapters 1–8 and appendices 1–2 use World3-03. Dates in the runs are features of the modeled scenarios.
 
 ## Mental Model (read first)
 
@@ -12,7 +12,7 @@
 
 - [M1,M4] **Overshoot** combines growth or rapid change, a limit, and error or delay in detecting and responding to it. Identify the growing quantity, the relevant constraint, and the feedback failure. Temporary exceedance, oscillation, decline, and irreversible loss are different outcomes; name the additional conditions needed for each.
 - [M1,M3] **Ecological footprint and carrying capacity** concern physical demand relative to sustaining capacity. A system can temporarily maintain output by depleting stored resources or degrading regenerative capacity. Present output alone therefore cannot establish sustainability. Capacity is itself dynamic and uncertain, not an eternally fixed number.
-- [M1,M3] The book's claim that humanity had entered overshoot is its historical assessment using then-available evidence. Applying that diagnosis to a present region, technology, or date requires fresh measurements and a specified boundary; World3's global curves do not supply local estimates.
+- [M1,M3] On the indicators available for this update, global demand had already exceeded sustainable limits. That historical assessment rests on the data and assumptions of the edition. World3’s global curves supply no local estimate for a particular region.
 
 ### 2. The Driving Force: Exponential Growth
 
@@ -31,7 +31,7 @@
 - [M1,M3,M4] **World3 structure** couples population, productive capital, agriculture/food, nonrenewable resources, and persistent pollution through stocks, flows, feedback, and delays. Ask which sectors are aggregated, how investment is allocated, and which technological or policy changes are assumed. Matching a historical pattern does not uniquely identify the real mechanism.
 - [M1,M4] **Four behavior modes**: continuous growth requires sufficiently distant or expanding limits; sigmoid accommodation requires timely adjustment or deliberate restraint; overshoot and oscillation can arise with delay and recoverable limits; overshoot and collapse can arise when exceedance erodes capacity. These are conditional model behaviors, not four exhaustive destinies of every real system.
 - [M1,M3] **Scenario versus prediction**: Scenario 1 is a reference point for comparison, not the most probable future. The scenarios investigate broad behavior under alternative assumptions and vary uncertain inputs, including resource estimates. A plotted year is explicitly not a predicted date of an industrial downturn. No scenario probabilities follow from the ordering or numbering of runs.
-- [M1,M3] **Model adequacy questions**: identify the policy purpose, structural assumptions, uncertain values, sensitivity, and omitted mechanisms. Ask whether the proposed inference survives changed assumptions. Agreement with one output series is weaker evidence than discriminating tests of mechanisms and alternatives. The latter testing requirement is the colleague's application of the model–reality distinction.
+- [M1,M3] **Model adequacy questions**: Scenario 1 diverts investment to extraction until maintaining industry becomes difficult. Agriculture depends on industrial inputs, so the decline spreads. Scenario 2 (fig. 4-12) both doubles the assumed nonrenewable endowment and postpones the rise in extraction costs through technical progress. Industry expands longer, pollution damages fertility and agriculture draws capital away from industry. The broad outcome recurs through a different constraint. The comparison changes two assumptions together.
 
 ### 5. Back from Beyond the Limits: The Ozone Story
 
@@ -40,33 +40,37 @@
 
 ### 6. Technology, Markets, and Overshoot
 
-- [M1,M3,M4] **Layers of limits**: raising one constraint while preserving growth can expose another. Efficiency, pollution control, land protection, and yield improvements can enlarge feasible welfare, but their development and deployment consume capital and time. Count implementation, maintenance, and side effects rather than substituting an invention announcement for installed capacity.
-- [M1,M3,M4] **Ability to cope** can become the binding limit before stocks are exhausted. World3 represents it chiefly through available industrial output for investment. Additional real-world capacities—trained people, institutions, political attention, management, and sustained commitment—are explicitly identified but poorly captured by the model. Do not claim World3 directly measures human understanding.
+- [M1,M3,M4] **Layers of limits**: subsequent runs use Scenario 2’s more favorable resource assumptions. In Scenario 3, pollution control reduces emissions per unit, yet growth and implementation delays let pollution rise for decades. More inputs compensate for loss of fertility for a time. In Scenario 4, raising yields intensifies land use, accelerating erosion. With less land remaining, the pressure to farm it harder increases.
+
+- [M1,M3,M4] Scenario 5 adds land protection, assumed to require better practice without an additional capital charge. Costs elsewhere still compete with the rising cost of extraction. Scenario 6 adds resource efficiency. The abrupt collapse of Scenario 5 is avoided, yet welfare declines as protection, services and investment compete for output. These runs distinguish avoiding a collapse from sustaining living standards.
+- [M1,M3,M4] **Ability to cope** can become the binding limit before stocks are exhausted. World3 represents it chiefly through available industrial output for investment. Additional real-world capacities—trained people, institutions, political attention, management, and sustained commitment—are explicitly identified but poorly captured by the model.
 - [M1,M3] **Some Disclaimers**: the world is aggregated, so scarcity and response capacity are pooled across unequal regions. Political decisions, functioning markets, and technologies receive optimistic simplifications; wars and many disruptions are absent. Critics may also dispute technological or resource limits in the other direction. Preserve both possibilities: optimism in some assumptions does not certify the whole model as a guaranteed upper bound.
-- [M1,M3] **Goals, costs, and delays** limit what technology and markets can accomplish alone. They serve selected purposes and time horizons. A price can arrive after ecological damage or fail to include it; a useful technology can arrive too slowly. The claim is conditional adequacy of tools within an arrangement, not that innovation or markets have no value.
+- [M1,M3] **Goals, costs, and delays**: for built-in adjustments World3 assumes that scarcity signals reach the investment decision instantly and perfectly, without an explicit price mechanism. The model still requires available output to pay for the response. Additional adaptive technologies involve a development and installation delay. Their availability on paper can therefore coexist with continuing damage.
 
 ### 7. Transitions to a Sustainable System
 
-- [M1,M3] **Constraints on growth plus improved technologies**: Scenario 9 combines restrained population and material-output goals with resource efficiency, pollution reduction, erosion control, and yield improvement. Its assumed implementation costs and development delay matter. This is a modeled policy bundle; it does not establish which element alone caused the result or authorize imposing demographic policy.
-- [M1,M3,M4] **The Difference 20 Years Can Make**: Scenario 10 moves the same bundle earlier than Scenario 9. The modeled result preserves more resources and room to adjust. It tests timing within the chosen structure, not the observed history of an alternative world. Historical start dates cannot simply be shifted forward to create a contemporary forecast.
+- [M1,M3] **Constraints on growth plus improved technologies**: in Scenario 7, a two-child goal and effective birth control still leave a generation of population growth from the age structure. Capital growth keeps raising pollution. Scenario 8 also sets an industrial output goal per person and lengthens equipment lifetimes. Lower replacement needs free output for consumption at first. Pollution still undermines agriculture. Scenario 9 combines restraint with the technology program of Scenario 6.
+- [M1,M3,M4] **The Difference 20 Years Can Make**: delay changes the initial conditions a policy will face. More people require larger flows of food and services, accumulated pollution has had longer to damage land, and fewer resources remain to finance adjustment.
 - [M1,M3] A sustainable society's purposes need not reduce to frozen consumption or deprivation. Material expansion differs from welfare and room for human development. Evaluate distribution and access separately from global averages; a high average does not show that every group benefits.
 
 ### 8. Tools for the Transition to Sustainability; appendices
 
 - [M3] **Visioning, Networking, Truth-Telling, Learning, Loving** are the authors' practical and normative commitments for collective change. Make goals explicit, share knowledge, report unwelcome evidence, experiment and revise, and widen concern. These are not extra mechanisms proven by World3 simulation.
 - [M1,M3] **Learning** treats policy as an experiment whose effects can contradict expectations. Urgency does not justify gambling where failure is unaffordable; patience does not justify ignoring accumulating damage. Build feedback and revision into action.
-- [M1,M3] **World3-03 revisions** (appendix 1) charge technological capital costs according to implemented rather than merely available technology and adjust a population response. Added welfare/footprint indicators and display changes do not all alter behavior. Distinguish a changed model equation from a changed reporting indicator. The exact equation set and technical reproduction are outside this reference.
+- [M1,M3] **World3-03 revisions** (appendices 1–2): in resources, pollution and agriculture, capital costs now follow technology actually implemented. Desired family size responds more strongly to high industrial output per person. The human welfare index and ecological footprint summarize outcomes. Adding these indicators and changing graph scales leaves the model’s behavior unchanged.
 
 ## Worked Example
 
-[M1,M3,M4] **Reconstructed from ch. 7: Scenarios 9 and 10.** Hold the combined goals and technology package constant and change its modeled start from 2002 to 1982. The earlier run leaves less accumulated pressure and more resources for adaptation. This isolates the timing change within World3, while retaining the rest of its assumptions. It supports investigating delays and remaining room to respond; it supplies neither a predicted collapse date nor a causal estimate for a present policy. No new simulation was run to construct this reference.
+[M1,M3,M4] **Ch. 7, figs. 7-3 and 7-4.** Scenario 9 begins in 2002. Slower growth leaves capital to pay for resource efficiency, emissions control, erosion control and higher yields. With a twenty-year development delay, earlier emissions still harm yields for a time. Eventually pollution falls, yields recover and the major stocks approach balance. Replacement and innovation continue. Scenario 10 changes only the policy start to 1982. Pollution peaks lower and earlier, interferes less with agriculture and leaves more room for adjustment.
+
+[M1,M3,M4] Another run delays Scenario 9’s policies by twenty years. That delay compounds the time needed to install the technologies. Pollution now depresses yields enough for food per person to fall and the outcome deteriorates. A separate experiment keeps the 2002 start and doubles the desired industrial output per person. The higher goal competes with repair for capital and also fails to hold. These comparisons expose sensitivity to timing and aspiration. They supply no precise threshold for actual world consumption or deadline for action.
 
 ## Decision Rules & Judgment
 
 - [M1,M3] For a technological proposal, specify total activity, input intensity, resource renewal, waste assimilation, deployment costs and delays, and who can respond. Measure absolute burden as well as efficiency.
 - [M1,M4] If overshoot is alleged, identify the limit and delay; if collapse is alleged, identify how capacity is damaged and whether it can recover. Neither follows merely from an upward curve.
 - [M1,M3] Compare technology-only, altered demand/goals, and combined interventions under explicit assumptions. Vary response delays and the next binding constraint; do not assign probabilities without evidence.
-- [M1,M3] Keep four records separate: historical observation, assumed model structure, conditional simulated result, and current evidence. Never recycle the scenario calendar as a prediction.
+- [M1,M3] The historical data constrain the starting point. Equations and scenario assumptions generate the subsequent curves. A date on a curve locates an event in that run.
 - [M3,M4] Treat human capacity to detect, interpret, challenge, and implement change as a possible response constraint. Test it directly rather than smuggling it into a single investment variable.
 
 ## Key Takeaways

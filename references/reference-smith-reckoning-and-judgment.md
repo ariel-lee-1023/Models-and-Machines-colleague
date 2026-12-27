@@ -4,7 +4,7 @@
 
 ## Mental Model (read first)
 
-[M1,M3] Effective calculation within established representations differs from judgment that is accountable to the world those representations concern. The distinction does not divide all humans from all machines. Its point is to establish a demanding standard for cognition and appropriate use: dealing with a description is not yet taking responsibility for whether it gets reality right.
+[M1,M3] A finite knower needs representations in order to deal with things beyond immediate reach. The very act of representing leaves things out. Judgment requires remaining answerable to the thing represented even when the terms in which one first understood it cease to fit. A system can carry out powerful calculations while its users supply that commitment.
 
 ## Frameworks & Structure
 
@@ -22,31 +22,31 @@
 
 ### Chapters 8–9: Objects and world
 
-- [M1] **Registration** (ch. 8): an entity is encountered and sustained as something that can be tracked, thought about, and held to constitutive conditions. Recognizing an object involves both its worldly persistence and the norms of the practice identifying it. Label classification is insufficient evidence of the full achievement Smith is discussing.
-- [M1,M3] **Objects and Constitutive Standards** (ch. 8): an object is not simply a momentary bundle of features. Its identity can persist across changes while some changes undermine the relevant identification. Ask what makes a label answerable to its object and what evidence would require revising it.
-- [M1,M3] **World as World** (ch. 9): the world is the inexhaustible ground to which representations and their constitutive standards are accountable. A closed ontology cannot simply decree all conditions of its own correctness. This is a philosophical account of answerability, not the assertion that useful bounded models are impossible.
+- [M1] **Registration** (ch. 8): an entity is encountered and sustained as something that can be tracked, thought about, and held to constitutive conditions. Recognizing an object involves both its worldly persistence and the norms of the practice identifying it. Assigning a label alone cannot show whether the object survives a change in how it appears or what would count as having mistaken it.
+- [M1,M3] **Objects and Constitutive Standards** (ch. 8): to take an object as an object one must distinguish its appearance from how it really is and care about getting that distinction right. The demand for commitment, developed with John Haugeland’s work in view, reaches the knower as well as the object. A device can get a route wrong for its users. The harder question is what it would take for the error to matter to the device itself.
+- [M1,M3] **World as World** (ch. 9, “Four-fold Commitment”): the object must belong to a world that can accommodate it. We and our relation to that object must belong to the very same world, which must also accommodate us and the relation. These reciprocal demands can govern a socially learned practice without being consciously recited. A dream can pass from one incompatible scene to another without prompting the search for an explanation that a similar rupture would provoke when awake.
 
 ### Chapters 10–11: The central distinction
 
 - [M1,M3] **Reckoning** (ch. 10): calculation and effective performance can proceed within an established representational and normative frame. Reckoning is powerful and valuable. Its adequacy for a task depends on whether people have justified the frame and can handle circumstances it fails to represent.
-- [M1,M3] **Judgment** (ch. 10): judgment involves commitment to what is real, true, and appropriate, including recognition of the limitations of one's understanding. It is not merely confidence, explanation fluency, or another output score. Its crucial demand is the capacity and obligation to let the world correct one's framing.
-- [M1,M3] **Human vs. Machine** (ch. 11): Synthesized systems might develop judgment; that possibility remains open, and much human cognition is reckoning. Avoid claiming that judgment is definitionally biological or that this book proves an eternal machine limitation.
-- [M1,M3] **Accountability Beyond Each Local Move** (ch. 11): people need not deliberate explicitly at every instant to be held accountable for what they do. Conversely, attaching a human name to a workflow does not establish meaningful judgment. The library's design application is to inspect whether that person can understand, challenge, and alter the framing.
+- [M1,M3] **Judgment** (ch. 10): judgment names a capacity. A sitter who followed every instruction might still have failed the child when something unforeseen happened. The responsibility reaches the child in all the circumstances that arise. Even a perfectly accurate report of compliance could miss that failure.
+- [M1,M3] **Human vs. Machine** (ch. 11): much human cognition consists of reckoning. Whether a synthesized system could develop judgment remains open. A difference between existing systems and people leaves that question undecided.
+- [M1,M3] **Accountability Beyond Each Local Move** (ch. 11, §§1–2): an adult can be accountable for hurried or habitual actions because deliberation may be called for when circumstances require it. Whether a whole assembly of people, machines and institutions could have judgment that belongs to none of its members remains open.
 
 ### Chapters 12–13: Applying the distinction
 
-- [M1,M3] **Application; Conclusion** (chs. 12–13): put the strengths of reckoning to work where their contribution can be understood and governed. Preserve responsibility for interpretation and use. The book's 2019 assessments are historical; a contemporary system must be evaluated using present evidence, while the reckoning–judgment distinction supplies questions rather than an automatic verdict.
+- [M1,M3] **Application; Conclusion** (chs. 12–13): reference reaches beyond the idealization used to identify something (§12a). To erase a painted rectangle one may need to remove paint outside the ideal rectangle’s boundary. Context requires attention to pertinent circumstances outside the immediate representation while excluding countless merely conceivable distractions (§12b). The choice of what counts as an object or relation therefore belongs among the capacities intelligence must explain (§12c). Those objects can be real even when the ways of drawing distinctions have a social history.
 
 ## Worked Example
 
-[M1] **Reconstructed from ch. 2: a phone that detects being thought about.** Smith asks students to imagine an application that announces whenever somebody thinks about its owner. Instrumenting brains and transmitting messages would create causal signals, but that changes the setup: being the object of thought does not itself send a signal to the referent. The example separates a semantic relation from a communication channel. It does not prove that thoughts have no neural realization or that empirical inference about them is impossible. In model critique, inspect whether a proposed observable actually measures the relation named in the claim.
+[M1] **Ch. 2, notes 14–15.** Imagine a phone that beeps whenever someone thinks about its owner. Adding sensors to the thinker and transmitting a message would explain the beep by building a causal channel. But the owner may already be the subject of a thought without anything arriving at the phone. Conversely, asking for the salt can cause it to be passed. A meaningful act can have consequences without the relation of being about something requiring causal contact with its object.
 
 ## Decision Rules & Judgment
 
 - [M1,M3] If benchmark success is offered as evidence of judgment, ask what shows responsibility for the benchmark's categories and failures.
-- [M3] If a human reviewer is proposed, specify what they can inspect, contest, and change. This is an application, not a source-tested oversight protocol.
+- [M3] For a person entrusted with judgment, ask what would call for setting aside an instruction in light of the circumstances it failed to anticipate.
 - [M1] If an explanation equates aboutness with a physical signal, separate the semantic claim from the causal mechanism.
-- [M1,M3] If machine judgment is asserted impossible or imminent, preserve Smith's open possibility and return to criteria and evidence.
+- [M1,M3] Success on a prescribed task can show competence at reckoning. Judgment also requires a relation to what is at stake when the terms of the task themselves fail.
 
 ## Key Takeaways
 

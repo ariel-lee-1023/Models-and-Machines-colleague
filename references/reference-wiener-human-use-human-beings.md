@@ -1,6 +1,6 @@
 # The Human Use of Human Beings: Cybernetics and Society — Norbert Wiener
 **Format**: md | **Sections**: 11 | **Depth**: study | **Type**: text
-**Edition**: Supplied modern reissue of the revised text, with a later foreword. Claims below are attributed to Wiener's main text, not that foreword. Locators use its eleven named chapters and Preface.
+**Edition**: August 2025 digital edition, revised text (copyright 1950, 1954), ISBN 978-0-06-342320-6. Locators refer to Wiener’s Preface and eleven chapters. Brian Christian’s 2025 foreword is a separate contribution.
 
 ## Mental Model (read first)
 
@@ -10,31 +10,33 @@
 
 ### Preface and chapters I–II: Contingency and feedback
 
-- [M1,M2] **The Idea of a Contingent Universe** (Preface): statistical description shifts inquiry from a completely specified trajectory to structured uncertainty. Probability and entropy depend on the alternatives considered and questions asked. This is a connection to the user's model-relative lens; it should not be retroactively attributed to Wiener as Lee's exact M2 thesis.
+- [M1,M2] **The Idea of a Contingent Universe** (Preface): a statistical account of nature in the tradition of Gibbs directs attention to distributions of possibilities. In a contingent world the consequences of an action can carry information that the original command could never supply.
 - [M1,M3,M4] **Cybernetics in History; Feedback** (ch. I): control can use actual performance to correct subsequent action instead of relying solely on the expected effect of a command. Identify the information channel, the observed variable, and the action it changes. A sensor that does not track the relevant condition cannot provide the required corrective loop.
 - [M1,M3] **Progress and Entropy** (ch. II): local organization is maintained against tendencies toward disorder. Messages and organisms are considered in terms of patterns as well as material. Keep statistical information, semantic meaning, and social value distinct; the analogy does not permit numerical social conclusions without an explicit model.
 
 ### Chapters III–V: Learning, language, and pattern
 
-- [M1,M3,M4] **Rigidity and Learning: Two Patterns of Communicative Behavior** (ch. III): learning changes policies on the basis of experience, whereas a rigid response corrects within a fixed organization. Distinguish a controller changing an output from one revising how it responds. Neither kind of adaptation automatically establishes suitable goals.
+- [M1,M3,M4] **Rigidity and Learning: Two Patterns of Communicative Behavior** (ch. III): a failed grasp can alter the next muscular command. A failed run through a maze can instead revise the entire plan for getting through it. Both use the record of performance. Learning begins when that record changes the general method of responding.
+
+- [M1,M3,M4] In Wiener’s telephone-switching example a frequent caller can be given a more direct connection at the cost of a longer wait for a rare call. Past use must change the allocation of service. The advantage depends on recurring patterns of calls and on the savings exceeding the cost of keeping and using the record.
 - [M1,M4] **The Mechanism and History of Language** (ch. IV): communication operates through socially learned patterns and conventions. Its significance cannot be assessed by transmission machinery alone. Examine how a channel participates in a practice and which participants can learn or adapt within it.
 - [M1] **Organization as the Message** (ch. V): Identity can be explored through organization rather than persistence of the same material constituents. The speculative examples are conceptual investigations, not evidence that a person's full organization can be captured, transmitted, or recreated by an available machine.
 
 ### Chapters VI–VIII: Channels and institutions
 
-- [M1,M3] **Law and Communication** (ch. VI): intelligible and sufficiently stable conventions matter to social coordination. The chapter is a historical philosophical treatment of communication and law, not a source of current legal rules. Its engineering application is to consider whether people can know the conventions under which their actions are interpreted.
+- [M1,M3] **Law and Communication** (ch. VI): the ability to coordinate action through rules depends on people knowing which conventions will govern the interpretation of what they do. An unintelligible or constantly shifting convention weakens the channel through which it is supposed to influence conduct.
 - [M1,M3,M4] **Communication, Secrecy, and Social Policy** (ch. VII): accumulating or restricting information can conflict with communication as a living process. Treating information only as a possession can obstruct the exchanges that make inquiry productive. Consider how institutions maintain or degrade channels, not only their nominal capacity.
 - [M3] **Role of the Intellectual and the Scientist** (ch. VIII): researchers bear responsibility for the conditions and uses of their work. Organizational pressure and commercialization shape what can be said and investigated. Technical competence does not cancel the obligation to consider consequences.
 
 ### Chapters IX–XI: Automation and changing opposition
 
-- [M1,M3] **The First and the Second Industrial Revolution** (ch. IX): Substitution for muscular work differs from automation of control and routine judgment. Assess the human organization of labor and transition, rather than assuming increased productive capacity distributes its benefits. Historical expectations should not be recycled as forecasts for today's technologies.
-- [M1,M3,M4] **Some Communication Machines and Their Future** (ch. X): machines able to learn or control can pursue specified behavior in ways that differ from a person's intended purpose. The gap is a reason to examine the relation between objective, feedback, and practical consequences. A designer remains responsible for what the chosen control arrangement rewards.
-- [M1,M4] **Language, Confusion, and Jam** (ch. XI): communication can face active interference and changing opponents, not only passive noise. A useful model must distinguish the sources and organization of uncertainty. The control or communication strategy appropriate to one kind of disturbance need not survive another.
+- [M1,M3] **The First and the Second Industrial Revolution** (ch. IX): substituting machinery for muscle differs from automating control and routine judgment. An owner may profit and exit before dislocation catches up with the industry. Wiener’s qualified optimism in the revision turns on whether management accepts responsibility for converting productive gains into leisure and a richer life during the transition.
+- [M1,M3,M4] **Some Communication Machines and Their Future** (ch. X): “know-how” leaves open the question of “know-what.” An engineer who bought a player piano cared more for the clever mechanism than for the music. The same displacement of ends by means matters in institutions. A bureau can pursue a badly chosen objective with mechanical efficiency even if its decisions are all made by people.
+- [M1,M4] **Language, Confusion, and Jam** (ch. XI): a deliberate opponent may change policy in response to a speaker and listener. Inanimate nature can confound an investigator without devising a new trick in response to the experiment. Treating every difficulty as strategic opposition wastes effort and can destroy the openness that makes inquiry possible.
 
 ## Worked Example
 
-[M1,M3,M4] **Reconstructed from ch. I: the elevator door.** A command tells an elevator to move to a floor. Opening the door merely because enough time has elapsed relies on an expected response. A feedback arrangement instead uses evidence of the car's actual presence before permitting the opening. The command model and the observed realization can diverge because the car is delayed. The example motivates the need for relevant feedback; it is not a complete elevator safety design, since sensor failures and other faults would require further modeling.
+[M1,M3,M4] **Ch. I, the elevator door.** A command has gone out. On the expected timetable the elevator should now be at the landing. If the car was detained, exactly the same command and elapsed time accompany an empty shaft. Make the release of the outside door depend on the car’s actual presence and those two histories can lead to different actions. This illustrates the information a control needs. The underlying policy has stayed fixed.
 
 ## Decision Rules & Judgment
 

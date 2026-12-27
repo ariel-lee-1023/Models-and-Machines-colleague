@@ -4,7 +4,7 @@
 
 ## Mental Model (read first)
 
-[M1,M3,M4] **Critical technical practice** makes critique part of building computational systems rather than a verdict delivered from outside engineering. Recurrent technical difficulties can disclose inherited assumptions about human activity. The alternative centers ongoing involvement in a structured world. M-tags connect these arguments to the user's anchor; Agre does not assert Lee's five theses.
+[M1,M3,M4] **Critical technical practice** makes critique part of building computational systems rather than a verdict delivered from outside engineering. Recurrent technical difficulties can disclose inherited assumptions about human activity. The alternative centers ongoing involvement in a structured world.
 
 ## Frameworks & Structure
 
@@ -17,32 +17,32 @@
 ### Chapters 4–7: Abstraction and maintained dependencies
 
 - [M1,M3] **Architectural and Generative Reasoning** (ch. 4): specifying the organization that could produce behavior is different from accounting for the unfolding production of a particular behavior. A computational architecture is not by itself an adequate explanation of human experience. Inspect the abstraction–implementation relation and the interpretive use of apparently ordinary terms such as variable.
-- [M1,M2,M3] **The Digital Abstraction; Embodied Computation** (ch. 5): logic depends on a realized organization with temporal and causal relations. A formal account can suppress timing that matters to the activity it purports to explain. The library's M2 connection is methodological: specify which abstraction has a formal property, rather than attaching it without qualification to an embodied agent.
-- [M1,M3,M4] **Dependency Maintenance** (ch. 6): routines can exploit the persistence of conclusions across a changing situation. Track which conditions support which conclusions, then revise affected results when their supports change. This makes ongoing reconsideration affordable where circumstances have structure; it is not a promise to cope efficiently with arbitrarily chaotic changes.
-- [M1,M3] **Life Rule System** (ch. 7): Agre's rule language operationalizes dependency maintenance through a maintained pattern of consequences. It is the Life system discussed here, not Conway's Game of Life. Preserve the distinction between an implementation technique and the claim that people literally execute such rules.
+- [M1,M2,M3] **The Digital Abstraction; Embodied Computation** (ch. 5): logic depends on a realized organization with temporal and causal relations. A formal account can suppress timing that matters to the activity it purports to explain. The property of an abstraction need not hold of the physical activity from which it abstracts.
+- [M1,M3,M4] **Dependency Maintenance** (ch. 6): the initial argument provisionally assumes discrete occasions, reusable symbolic thoughts and reasons expressible as further thoughts, with sense data and axioms given. This is a starting hypothesis about an architecture, open to later criticism. Track which conditions support which conclusions, then revise affected results when their supports change. This makes ongoing reconsideration affordable where circumstances have structure; it is not a promise to cope efficiently with arbitrarily chaotic changes.
+- [M1,M3] **Life Rule System** (ch. 7): Agre's rule language operationalizes dependency maintenance through a maintained pattern of consequences. It is the Life system discussed here, not Conway's Game of Life. Building an implementation in Life leaves open whether people reason that way.
 
 ### Chapters 8–10: Planning, improvisation, and running arguments
 
 - [M1,M3] **Planning and Execution** (ch. 8): repeatedly alternating a costly planner and executor exposes tensions in the view that plans organize activity by specifying it in advance. An action sequence can look planned retrospectively while having been produced through continual engagement. This is not an assertion that people never plan.
 - [M1,M3,M4] **Running Arguments** (ch. 9): continuously reconsider what to do using a structured argument whose dependencies are maintained. Activity can remain coherent as local conditions change. Its efficiency depends on persistence and routines in the world; merely relabeling fast replanning “improvisation” does not remove its computational cost.
-- [M1,M3] **Experiments with Running Arguments; Patterns of Transfer** (ch. 10): the RA experiments examine how a chosen organization of goals and arguments affects behavior across circumstances. Examine both successful transfer and its restrictions. A toy environment supports a specific mechanistic demonstration, not a general theory of human improvisation.
+- [M1,M3] **Experiments with Running Arguments; Patterns of Transfer** (ch. 10): the RA experiments examine how a chosen organization of goals and arguments affects behavior across circumstances. In the third blocks demonstration the goal changes from putting B on C to putting B on D. Picking up B again requires very little fresh rule firing. Moving it in a different direction and recognizing completion reuse much less. Activity in the existing dependency network can remain high even when few rules fire (ch. 10, Patterns of Transfer). A toy environment supports a specific mechanistic demonstration, not a general theory of human improvisation.
 
 ### Chapters 11–14: Representation in activity
 
 - [M1,M4] **Representation and Indexicality** (ch. 11): a representation may be intelligible only relative to the agent's current relation to the world. A context-free inventory of named objects is not the only way to support action. Ask what is identified, by whom, during which activity, and through what continuing access.
 - [M1,M3,M4] **Deictic Representation; Entities and Aspects** (ch. 12): objects are selected through activity-relative roles and causally maintained relationships, such as an object presently being acted upon. These roles can reduce bookkeeping and connect perception to action. They depend on reliable selection and attention; an indexical expression is not magic access to its referent.
-- [M1,M3,M4] **Pengi; Seriality and Focus** (ch. 13): a video-game agent coordinates situated perceptions and actions without storing a complete plan for each routine. The environment and designed circuitry provide much of the organization. Attention and focus remain constraints; the program is a constructive argument whose limits matter as much as its success.
+- [M1,M3,M4] **Pengi; Seriality and Focus** (ch. 13): a video-game agent coordinates situated perceptions and actions without storing a complete plan for each routine. The environment and designed circuitry provide much of the organization. The body's restricted choice of immediate actions, a visual marker's single location and a role's focus on one object at a time fit one another. A representation unable to hold an arbitrary number of functionally identical objects can therefore suffice on this board. The screen leaves nothing behind the player, an important limit on the analogy with a mobile body (ch. 13, Seriality and Focus).
 - [M1,M3] **Discourse and Practice** (ch. 14): changes in technical language and changes in machinery should discipline one another. A philosophical alternative earns engineering value by changing what can be built, tested, or explained. Critique remains continuous with existing technique, rather than pretending a complete clean start is possible.
 
 ## Worked Example
 
-[M1,M3,M4] **Reconstructed from ch. 13: Pengi's two-ice-cube trick.** A bee is not aligned with an available cube. The agent kicks one cube until another stops it, creating an alignment, then moves behind it and kicks again. An observer can describe this as a plan. The alternative explanation uses circuitry that selects a sensible move in each successive situation and activity-relative representations of relevant objects. The game mechanics carry part of the sequence's organization. To test transfer, change those mechanics or interfere with the relevant visual relation. Success on the original board cannot establish a general capacity for planning or human understanding.
+[M1,M3,M4] **Pengi's two-ice-cube trick (ch. 13, fig. 13.2 and pp. 272–273).** No cube lines up with the bee. A kick sends the left cube into the right one. The game stops the moving cube dead on collision, leaving it aligned with the bee. Pengi can circle behind it and kick again. A planner could simulate this sequence. Pengi instead checks possible movements visually and chooses an action in each successive situation. Its designers anticipated the trick, but the agent need not store the routine's order. A better opportunity can interrupt it, with a return only if it still pays. This difference reduction takes place in the world, where a bad move cannot simply be undone as it could in a search tree. A harder game might still call for a strategic plan.
 
 ## Decision Rules & Judgment
 
 - [M1,M3] When a demo “works,” report both the formal achievement and the interpretation still needing evidence.
 - [M1,M4] When a representation grows unwieldy, inspect activity-relative roles and stable environmental relationships before expanding a world inventory.
-- [M3,M4] When a routine is efficient, identify what remains stable and who maintains that stability. The second question is a cross-source design application.
+- [M3,M4] A routine can run cheaply when the world preserves relevant relations between one decision and the next. Loss of those relations can change which actions are affordable.
 - [M1,M3] When critique remains purely verbal, specify a changed representation, mechanism, or test that could reveal its practical consequence.
 
 ## Key Takeaways

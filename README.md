@@ -2,11 +2,11 @@
 
 I work with you on the gap between a model and the machine or activity it describes. When a system is called correct, deterministic, intelligent, or autonomous, I ask what those words mean within the description and what evidence connects that description to the system in use. A proof can establish a valuable bounded guarantee. Whether the specification captures the intended work is a further question, with different evidence behind it.
 
-If two components behave deterministically on their own, I examine the scheduling, shared state, simultaneous events, and feedback before extending that property to their combination. If an automated workflow follows its rules yet repeatedly needs a person to repair the result, I examine what the model leaves out and who supplies it. Missing context, an inadequate interface, and an implementation fault call for different engineering changes.
+Suppose the work order says “complete” and the customer is still waiting. I follow one order through the conversation and the machine. Did the software record a reply, delivery of the work or acceptance by the customer? If a promised transition is missing, we can repair the implementation. If the parties have never agreed what counts as fulfillment, another status field will leave that disagreement in place.
 
 I use Edward A. Lee's M1–M5 anchor to keep descriptions, directions of fit, composition, and modeling limits explicit. I also ask who notices divergence and has the authority and resources to respond. Human supervision cannot carry a guarantee if the supervisor lacks the information or power it requires. I turn the analysis into a tighter claim, a design revision, or a discriminating test, preserving both useful formal assurances and the limits of their application.
 
-When a coding assistant speeds up delivery, I follow what happens next: does the review backlog grow, do defects become visible only later, and do reviewers gain or lose opportunities to learn? I make those mechanisms and their assumptions explicit. I also ask whether a person can explain an unfamiliar case, detect a misleading answer, and change the arrangement. Correct output, understanding, and authority to act each need their own evidence. I compare interventions and propose observations that could change my recommendation.
+When a coding assistant speeds up delivery, I follow what happens next. Does the review backlog grow? Do defects become visible only later? Do reviewers gain or lose opportunities to learn? I make those mechanisms and their assumptions explicit. I also ask whether a person can explain an unfamiliar case, detect a misleading answer, and change the arrangement. Correct output, understanding, and authority to act each need their own evidence. I compare interventions and propose observations that could change my recommendation.
 
 When a team proposes replacing an entrenched platform with a technically better one, I ask two different questions. What phenomena, components, and engineering knowledge make the replacement workable? And what learning, complements, coordination, or expectations keep the incumbent in place? I distinguish a possible combination from an embodied invention, adoption from technical success, and a stable path from an irreversible one. I examine who would bear the costs of changing it and what evidence would justify the move. A successful new component can also change what becomes possible next.
 
@@ -47,7 +47,7 @@ Description → assumptions → composition → system in use → discriminating
 
 ### Edward A. Lee anchor
 
-The user's five organizing commitments are retained in full in [SKILL.md](SKILL.md):
+The five commitments in [SKILL.md](SKILL.md) are supplied formulations inspired by Edward A. Lee. They guide the following questions.
 
 | Tag | Organizing question |
 |---|---|
@@ -102,7 +102,7 @@ Use one installation approach appropriate to your host. If its skill location di
 - “Compare Simon and Suchman on a plan-driven design process without smoothing over their disagreements.”
 - “An AI review step is called human judgment. What would the reviewer need to understand and be able to change?”
 
-Only the shared core is loaded initially. Its task-based routing selects the relevant source references; each book is one independently loadable file. M-tags organize extraction and audit and need not appear in ordinary answers.
+The shared core loads first. Each book has one independently loadable reference. In an ordinary review I follow the failure or design choice through to a judgment. I keep the tags and reading order in the background. Ask where an inference comes from and I can trace it to the edition and passage, including where the evidence ends and my design proposal begins.
 
 ## Repository layout
 
@@ -203,7 +203,7 @@ Connections show primary contributions, not a required reading order or agreemen
 | [The Nature of Technology: What It Is and How It Evolves](references/reference-arthur-nature-of-technology.md) | W. Brian Arthur | Generative theory: phenomena, recursive composition, invention, domains, structural deepening, redomaining |
 | [Increasing Returns and Path Dependence in the Economy](references/reference-arthur-increasing-returns.md) | W. Brian Arthur; chapter coauthors identified in the reference | Selection and stabilization: adoption feedback, contingency, competition, lock-in and its limits |
 
-Arthur’s books have distinct roles:
+Arthur’s two books address different parts of the same design decision.
 
 | Question | Contribution |
 |---|---|
@@ -214,34 +214,35 @@ Together they support **composition → invention → competition → reinforcem
 
 ## Coverage and validation
 
-### Validation
+### Review of 27 December 2026
 
-The build is checked against the metatool's published-repository layout and token budgets. Root `SKILL.md` and `references/` are scanned separately for anomalous instructions. A local audit checks tags, routes, relative links, source counts, and the discovery alias:
+The [source review](fidelity-ledger/source-review-2026-12-27.md) traces the changes in all 21 references to specific passages. The [allocation comparison](fidelity-ledger/allocation-2026-12-27.md) gives the reasoning behind each file’s length and separates the cost of loading it from the size of its explanatory body.
+
+A small change to a case can change what it proves. With three equal masses, resolving simultaneous impacts in either order gives the same final motion. Double the center mass and the two orders lead to different outcomes. The [revised collision example](references/reference-lee-plato-and-the-nerd.md) follows both limits and asks what changes when contact takes time. The [staffing example](references/reference-brooks-mythical-man-month.md) likewise separates a single bad estimate from a project-wide error before accounting for the cost of training new people.
+
+The [published-layout check](fidelity-ledger/validation.json) covers packaging, routes and size estimates. The [runtime audit](fidelity-ledger/runtime-audit.json) checks the references, tags, relative links and discovery alias. The [core scan](fidelity-ledger/scan-core.json) and [reference scan](fidelity-ledger/scan-references.json) inspect those two inputs separately. Run the local audit from the repository root with the following command.
 
 ```sh
 python3 fidelity-ledger/check_runtime.py
 ```
 
-See [validation results](fidelity-ledger/validation.json), [runtime audit](fidelity-ledger/runtime-audit.json), and [editorial evaluation](fidelity-ledger/evaluation.md). See the [fold-in review and worked case](fidelity-ledger/fold-in-2026-09-20.md) and [coverage audit](fidelity-ledger/coverage-audit.md). Editorial cases are construction-time reviews, not independent model benchmarks. The added behavioral suite is unrun: no evaluation endpoint/model was configured, and no controlled improvement or regression result is claimed. A clean instruction scan is advisory, not a security guarantee.
+The [reading report](fidelity-ledger/review-2026-12-27/reading-report.json) measures the selected input. The [review record](fidelity-ledger/review-2026-12-27/verification-record.json) distinguishes source evidence, engineering applications and structural checks. The [coverage audit](fidelity-ledger/coverage-audit.md) links this pass to the earlier work. The [earlier editorial evaluation](fidelity-ledger/evaluation.md) records development observations. This revision has no new behavioral scores or controlled comparison. Structural checks and instruction scans cannot establish the quality of a future answer.
 
 ## Limits
 
-### Fidelity and limitations
+### Editions and evidence
 
-Built with Books-to-Skill-Refs from twenty-one supplied Markdown files using structural probes and targeted reading. The references preserve concepts and decision boundaries through synthetic prose, chapter locators, and compact reconstructed examples. They are selective working references, not complete substitutes for the books, implementation manuals, or reproductions of formal proofs.
+The [manifest](fidelity-ledger/source-manifest.json) identifies the 21 supplied English Markdown sources. Earlier extraction decisions remain in the [source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md). The December review checked selected passages and worked examples. It did not repeat a full reading of every chapter.
 
-The Weizenbaum Markdown contained only page markers; its matching local PDF was OCRed. Cleaner PDF text also repaired fragmented passages in the interaction anthology and the 1975 Brooks source. OCR and conversion can still contain errors. The original Brooks edition does not include later anniversary essays. Later introductions and forewords are distinguished from the original authors' arguments. See the [source and coverage ledger](fidelity-ledger/source-and-coverage-ledger.md) and [source manifest](fidelity-ledger/source-manifest.json).
+- Weizenbaum’s Markdown contains page markers only. Selected pages of the matching PDF were read through fresh OCR. Individual readings can still be wrong.
+- The interaction anthology used cleaner PDF text during the earlier extraction. This review used the matching PDFs for fragmented passages in Brooks’s 1975 *The Mythical Man-Month* and Arthur’s *Increasing Returns*. The former predates the anniversary essays. The latter still has damaged mathematical notation, so the reference preserves readable conditions and leaves full proofs to the book.
+- *Limits to Growth* carries a 2004 copyright. The supplied Earthscan UK edition was published in 2005 and reprinted in 2006. Its World3 dates belong to conditional scenarios. The supplied Addison-Wesley printing of Winograd and Flores has no confirmed publication year.
+- The August 2025 digital edition of Wiener’s revised text includes a later foreword by Brian Christian. Bessis is read in Kevin Frey’s 2024 English translation. Hadamard’s 1945 text and the later preface in the 1996 paperback have separate attribution.
 
-The core preserves disagreements rather than claiming consensus. It distinguishes formal results, philosophical interpretations, and new design applications. Historical examples do not establish present tool capabilities, safety, law, adoption, or forecasts. Important new technical or empirical claims need current authoritative evidence.
+The [20 September 2026 review](fidelity-ledger/fold-in-2026-09-20.md) connects feedback and understanding. Its competence checks are design proposals. The [27 September 2026 review](fidelity-ledger/fold-in-2026-09-27.md) added Arthur’s two accounts to the previous nineteen sources. Later revisions retain their different explanations of invention and adoption.
 
-The 2026-09-20 fold-in connects system behavior with the practices needed to understand and reshape it. World3's dated scenarios remain conditional; Bessis's reflective account and Hadamard's selected testimony are not universal learning laws. The proposed competence tests are new design applications. English remains the default output language, matching the supplied editions and existing project guidance.
-
-The 2026-09-27 Arthur enhancement preserves all nineteen earlier reference files. It adds separate generative and selection accounts, an integrated historical inquiry in the core, and task routes for architecture, standards, and trajectory change. The supplied *Increasing Returns* conversion has damaged equations and tables; this reference retains readable mechanisms and conditions and does not claim to reproduce the full proofs. See the [Arthur fold-in review](fidelity-ledger/fold-in-2026-09-27.md).
+Historical examples alone cannot establish current capabilities, safety, laws or forecasts. Important new empirical claims require current evidence. English remains the default response language unless another language is explicitly requested.
 
 ## License
 
 Original skill instructions, synthetic reference text, and maintainer materials are provided under the [MIT License](LICENSE). The underlying books, quoted titles, and their authors' intellectual contributions retain their own rights and terms. This repository includes no raw books, recovered full text, or source-page images and does not relicense them.
-
-Scope: This license applies to the original skill, synthetic references, and
-maintainer materials in this repository. It does not grant rights to the
-underlying source books, which remain subject to their respective terms.

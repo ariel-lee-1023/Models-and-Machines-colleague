@@ -102,3 +102,7 @@ Coordinates below are one-based lines in the supplied Markdown, not printed page
 | Increasing Returns 10131–10143 (strong laws conclusion) | Recheck formal scope where conversion is damaged | Limiting function/Lyapunov/continuity/accessibility conditions retained as scope; complete S-property and theorem details explicitly deferred to clean source |
 
 Nature emitted roughly four times its planning budget; broad reading ended after an expenditure review. Final reads were limited to the phenomenon-to-invention and generative-economy claims. Two large tool outputs were truncated; the reading ledger counts emission as an upper bound, and critical missing material received smaller checks. PDF cleanup sometimes lost table fragments; critical formal and exception passages were rechecked with blanks-only cleanup. This limits source fidelity claims and is not hidden by structural validation.
+
+## Source review · 27 December 2026
+
+The [review of all 21 references](source-review-2026-12-27.md) records the editions, source checks, corrections, direct-statement findings and body allocations for this revision. Its [reading intervals](review-2026-12-27/reading-ledger.json) belong to this pass alone. The earlier inventories and assessment records remain historical.

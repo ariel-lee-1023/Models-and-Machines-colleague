@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-27",
+  "profile": "published-repo",
+  "source_count": 21,
+  "revised_references": 21,
+  "core_language": "English, with explicit language requests taking priority for their stated scope.",
+  "core_review": "The default response rule agrees with AGENTS.md and the supplied editions. The core and README follow the work order through delivery and acceptance. The original five M formulations and all three README diagrams remain unchanged. Diagram source compared directly. No new rendered assessment.",
+  "editorial_checks": [
+    {
+      "question": "What would separate an impossible periodic schedule from a balanced one that can run?",
+      "result": "The core follows token availability through an entire period and checks the return to the starting counts. S05 gives the feedback-token counterexample in example 6.14."
+    },
+    {
+      "question": "What if the service record says complete and the customer disagrees?",
+      "result": "The core distinguishes a missing transition from unsettled conditions of acceptance. This application draws on S04, S13 and S15. The work order and two-write trace are editorial illustrations."
+    },
+    {
+      "question": "What would establish the provenance of a disputed claim?",
+      "result": "The core directs a source inquiry to the edition, passage and contributor. The S02 trial-start distinction and S19 disagreement preserve the identity and scope of the arguments."
+    },
+    {
+      "question": "Can a historical adoption trajectory date the arrival of a technology?",
+      "result": "The core keeps generation and stabilization separate, asks what the specified mechanisms would permit and declines a date forecast."
+    }
+  ],
+  "measurement": "The published-layout validator infers type from formatting. The source comparison uses the type recorded in the inspected source manifest and matching file header. Four technical works have prose references and can therefore receive different advisory estimates.",
+  "review_limits": "Editorial and mechanical checks only. No behavioral cases were run, rescored or changed.",
+  "validation": {
+    "published_layout_errors": 0,
+    "published_layout_warnings": 0,
+    "body_tokens": 4370,
+    "core_scan_findings": 0,
+    "reference_scan_findings": 0,
+    "reading_sources": 21,
+    "reading_alerts": 0,
+    "repeated_reading_lines": 52,
+    "installed_host_check": "The runtime copied into the lowercase installation directory passes all three host lenses. A plain export under the mixed-case repository name triggers a directory-name advisory because checkout metadata is absent. The published discovery alias preserves the lowercase slug.",
+    "section_links": 7,
+    "runtime": {
+      "passed": true,
+      "tagged_units": 610,
+      "routes": 21,
+      "discovery_alias": ".agents/skills/models-and-machines-colleague -> ../..",
+      "relative_links": "passed"
+    }
+  },
+  "runtime_sha256": {
+    "SKILL.md": "4b2dec10337278131cd9cabbb213eb192deeb8f3d2331e5df4d72a11df4dde88",
+    "references/reference-agre-computation-and-human-experience.md": "6d653143c21d13d0df38abafbca2bd6769c31a5fda09857c48b053199ddf7299",
+    "references/reference-agre-rosenschein-interaction-agency.md": "4f9b6e6433208650ef91ff38fcf56303faddbad0564c326e861b5aaeeaa61264",
+    "references/reference-arthur-increasing-returns.md": "5c187380f2ed7d2f9dbf1c9081a58ba05d0511c58d9ffc00c2f206d0c24fceb2",
+    "references/reference-arthur-nature-of-technology.md": "74c3c4a172ed34cb92db63f445272ba290d1159eadd4927450ca8b501e528d90",
+    "references/reference-bessis-mathematica.md": "ff1196b7699d5e24ab3a72d1aaa4d3e445f86e688e4d8b2b98f963cef1737844",
+    "references/reference-brooks-design-of-design.md": "22cccef925e51bc8987b8842a4bd2afecb3f137a7666fc6b07bd0d79ad5da207",
+    "references/reference-brooks-mythical-man-month.md": "fa3cfb4198419f36e8e61d3c36ec697116a35161178733681377dc1035bcde6d",
+    "references/reference-clark-natural-born-cyborgs.md": "f2e1a34933951bd83547c139be23fd136dd883b5b2e416fe055f882767b52c9d",
+    "references/reference-hadamard-mathematicians-mind.md": "6fcf479adcaeadd2925152d997ff928979019411565c5f1fd42e5fc2ab948aa7",
+    "references/reference-lee-coevolution.md": "ff7c42b5a9693d7d795f88d83dacf34f0535417cc4337ad94545f616d94cb7e3",
+    "references/reference-lee-plato-and-the-nerd.md": "c1ca86209f1cc6a8b430cebf8290ab0a9d703f9c43446f76abf2b38e6f1dd997",
+    "references/reference-lee-seshia-embedded-systems.md": "ed0525f09c8b651caf6c58752987093a80b1829ad9d5dd41b90176390bb8c9b9",
+    "references/reference-mackenzie-mechanizing-proof.md": "111094866ae67d88d10f11d90f0ba9f5489057327d591294c5bf5f35a5918a00",
+    "references/reference-meadows-randers-limits-to-growth.md": "97b876af97f70396c211457f7017a3a63c8f394a7a25d934c8f5c82c25efaafa",
+    "references/reference-meadows-thinking-in-systems.md": "7382178f6f0a6304d38310f7c2ac8bc764f2bee3a21acff0ac635c04ab2c6546",
+    "references/reference-simon-sciences-of-artificial.md": "aa56659cd2dd456531d5aa3789cbbe93418b39f1d65161a48c75784d57a8373e",
+    "references/reference-smith-reckoning-and-judgment.md": "1a0ca155ded5d4860eaeea72568674e59bbe1cd868cbcee440d0edd77cdd51cb",
+    "references/reference-suchman-human-machine-reconfigurations.md": "e273ffc44ff1fd94de903fb69ff10fcec5e858e51a453ba2a0f1d71788ae54ea",
+    "references/reference-weizenbaum-computer-power-human-reason.md": "03bb0fe38c8bd76ec0d39c331ec9b6b229844ea02fc2898eb5c3fbf95fc2df8d",
+    "references/reference-wiener-human-use-human-beings.md": "438e37e300e0da41e183b2713971ce491aea3f249e5c6111a3dbfe18286cca1c",
+    "references/reference-winograd-flores-computers-and-cognition.md": "e3e7f2379b7d42855004acc04406ae865efbb22374b64e121085a7660d4a6785"
+  },
+  "tool_sha256": {
+    "validate_library.py": "a04303addb84d98491b9e09f10b69560de1160d8a9174054ad74ca8d24e4a022",
+    "validate_skill.py": "b6b462e24841f9df695656e7ed50d742ca01eb4d83ac56ee5c30010bb3388a46",
+    "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f",
+    "reading_audit.py": "4ab101e3e1b52faf1ca0171c50fcedcad7a9ce64db8b33e9bba24e7ddff17b83"
+  },
+  "history": "previous/ retains the superseded layout, scan and tag reports. The earlier root reading report, source manifest, budget, verification and publication checks remain records of the builds they describe."
+}

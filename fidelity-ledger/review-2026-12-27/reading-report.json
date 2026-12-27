@@ -1,0 +1,170 @@
+{
+  "S01": {
+    "unique_lines": 306,
+    "repeated_lines": 0,
+    "input_tokens": 3733,
+    "unresolved": [],
+    "coverage_fraction": 0.018500604594921404,
+    "budget_alert": false
+  },
+  "S02": {
+    "unique_lines": 708,
+    "repeated_lines": 52,
+    "input_tokens": 10023,
+    "unresolved": [],
+    "coverage_fraction": 0.015512028394899435,
+    "budget_alert": false
+  },
+  "S03": {
+    "unique_lines": 380,
+    "repeated_lines": 0,
+    "input_tokens": 4964,
+    "unresolved": [],
+    "coverage_fraction": 0.35217794253938833,
+    "budget_alert": false
+  },
+  "S04": {
+    "unique_lines": 38,
+    "repeated_lines": 0,
+    "input_tokens": 5358,
+    "unresolved": [],
+    "coverage_fraction": 0.009593536985609694,
+    "budget_alert": false
+  },
+  "S05": {
+    "unique_lines": 187,
+    "repeated_lines": 0,
+    "input_tokens": 6133,
+    "unresolved": [],
+    "coverage_fraction": 0.017466841023725015,
+    "budget_alert": false
+  },
+  "S06": {
+    "unique_lines": 13,
+    "repeated_lines": 0,
+    "input_tokens": 5247,
+    "unresolved": [],
+    "coverage_fraction": 0.002600520104020804,
+    "budget_alert": false
+  },
+  "S07": {
+    "unique_lines": 8,
+    "repeated_lines": 0,
+    "input_tokens": 3987,
+    "unresolved": [],
+    "coverage_fraction": 0.002722940776038121,
+    "budget_alert": false
+  },
+  "S08": {
+    "unique_lines": 94,
+    "repeated_lines": 0,
+    "input_tokens": 7483,
+    "unresolved": [],
+    "coverage_fraction": 0.027151935297515885,
+    "budget_alert": false
+  },
+  "S09": {
+    "unique_lines": 48,
+    "repeated_lines": 0,
+    "input_tokens": 5920,
+    "unresolved": [],
+    "coverage_fraction": 0.016789087093389297,
+    "budget_alert": false
+  },
+  "S10": {
+    "unique_lines": 253,
+    "repeated_lines": 0,
+    "input_tokens": 6179,
+    "unresolved": [],
+    "coverage_fraction": 0.036805353505964505,
+    "budget_alert": false
+  },
+  "S11": {
+    "unique_lines": 83,
+    "repeated_lines": 0,
+    "input_tokens": 8349,
+    "unresolved": [],
+    "coverage_fraction": 0.0912087912087912,
+    "budget_alert": false
+  },
+  "S12": {
+    "unique_lines": 743,
+    "repeated_lines": 0,
+    "input_tokens": 7053,
+    "unresolved": [],
+    "coverage_fraction": 0.11910868868226995,
+    "budget_alert": false
+  },
+  "S13": {
+    "unique_lines": 116,
+    "repeated_lines": 0,
+    "input_tokens": 7453,
+    "unresolved": [],
+    "coverage_fraction": 0.07263619286161553,
+    "budget_alert": false
+  },
+  "S14": {
+    "unique_lines": 42,
+    "repeated_lines": 0,
+    "input_tokens": 6204,
+    "unresolved": [],
+    "coverage_fraction": 0.018134715025906734,
+    "budget_alert": false
+  },
+  "S15": {
+    "unique_lines": 166,
+    "repeated_lines": 0,
+    "input_tokens": 7478,
+    "unresolved": [],
+    "coverage_fraction": 0.05969075871988493,
+    "budget_alert": false
+  },
+  "S16": {
+    "unique_lines": 136,
+    "repeated_lines": 0,
+    "input_tokens": 9230,
+    "unresolved": [],
+    "coverage_fraction": 0.03902439024390244,
+    "budget_alert": false
+  },
+  "S17": {
+    "unique_lines": 115,
+    "repeated_lines": 0,
+    "input_tokens": 10935,
+    "unresolved": [],
+    "coverage_fraction": 0.021759697256385997,
+    "budget_alert": false
+  },
+  "S18": {
+    "unique_lines": 238,
+    "repeated_lines": 0,
+    "input_tokens": 11524,
+    "unresolved": [],
+    "coverage_fraction": 0.11322549952426261,
+    "budget_alert": false
+  },
+  "S19": {
+    "unique_lines": 1102,
+    "repeated_lines": 0,
+    "input_tokens": 11995,
+    "unresolved": [],
+    "coverage_fraction": 0.17475420234697114,
+    "budget_alert": false
+  },
+  "S20": {
+    "unique_lines": 120,
+    "repeated_lines": 0,
+    "input_tokens": 16234,
+    "unresolved": [],
+    "coverage_fraction": 0.06722689075630252,
+    "budget_alert": false
+  },
+  "S21": {
+    "unique_lines": 1649,
+    "repeated_lines": 0,
+    "input_tokens": 20114,
+    "unresolved": [],
+    "coverage_fraction": 0.13582077258874886,
+    "budget_alert": false
+  }
+}
